@@ -57720,7 +57720,10 @@
         }
       ],
       "total_recebido": "2.002.356,00",
-      "ultimo_ingresso_federal": {}
+      "ultimo_ingresso_federal": {
+        "data": "18/11/2026",
+        "valor": "1.529.884,80"
+      }
     },
     "967987": {
       "objeto": "ELABORAÇÃO DE ESTUDOS E PROJETOS PARA CONSTRUÇÃO DA ADUTORA DE SÃO RAIMUNDO NONATO COM CAPTAÇÃO NO RESERVATÓRIO DA BARRAGEM JENIPAPO NO MUNICIPIO DE SÃO JOÃO DO PIAUI, INCLUIDO O ABASTECIMENTO DO MUNICIPIO DE CORONEL JOSÉ DIAS NO CAMINHAMENTO DA ADUTORA",
@@ -57749,7 +57752,10 @@
         }
       ],
       "total_recebido": "1.010.000,00",
-      "ultimo_ingresso_federal": {}
+      "ultimo_ingresso_federal": {
+        "data": "16/11/2026",
+        "valor": "1.000.000,00"
+      }
     },
     "899530": {
       "objeto": "PAVIMENTACAO DE VIAS PUBLICAS NO MUNICIPIO DE MORRO DO CHAPEU DO PIAUI - PI",
@@ -57947,7 +57953,10 @@
         }
       ],
       "total_recebido": "24.366,46",
-      "ultimo_ingresso_federal": {}
+      "ultimo_ingresso_federal": {
+        "data": "25/11/2026",
+        "valor": "24.366,46"
+      }
     },
     "7AAFLM": {
       "objeto": "CONSTRUÇÃO DE PRAÇAS PÚBLICAS NO MUNICÍPIO DE OEIRAS/PI.",
@@ -57962,7 +57971,10 @@
         }
       ],
       "total_recebido": "73.099,39",
-      "ultimo_ingresso_federal": {}
+      "ultimo_ingresso_federal": {
+        "data": "25/11/2026",
+        "valor": "73.099,39"
+      }
     },
     "7AAFLN": {
       "objeto": "PAVIMENTAÇÃO DE VIAS URBANAS (TERESINA E CURIMATÁ)",
@@ -57977,7 +57989,10 @@
         }
       ],
       "total_recebido": "73.099,39",
-      "ultimo_ingresso_federal": {}
+      "ultimo_ingresso_federal": {
+        "data": "25/11/2026",
+        "valor": "73.099,39"
+      }
     },
     "908650": {
       "objeto": "OBRA DE CONSTRUCAO, ADEQUACAO DE ESTRADAS VICINAIS NO MUNICIPIO DE TERESINA-PI.",
@@ -58049,5 +58064,5 @@
       "ultimo_ingresso_federal": {}
     }
   },
-  "repasses_atualizado_em": "01/12/2026 08:49"
+  "repasses_atualizado_em": "07/12/2026 12:20"
 }

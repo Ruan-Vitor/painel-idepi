@@ -5036,7 +5036,7 @@
     {
       "numero": "781089",
       "objeto": "IMPLANTACAO DE INFRAESTRUTURA ESPORTIVA no Municipio de Monsenhor Hipolito  PI",
-      "coletado_em": "07/12/2026 08:44",
+      "coletado_em": "14/12/2026 08:32",
       "valor_global": "R$ 567.939,88",
       "valor_repasse": "R$ 487.500,00",
       "valor_contrapartida": "R$ 80.439,88",
@@ -6613,7 +6613,7 @@
     {
       "numero": "894024",
       "objeto": "1. PAVIMENTACAO EM PARALELEPIPEDO EM DIVERSAS RUAS DOS MUNICIPIOS DE AGRICOLANDIA,ALVORADA DO GURGUEIA, AVELINO LOPES, BETANIA DO PIAUI, BOCAINA, CABECEIRAS DO PIAUI, COLONIA DO PIAUI, ELESBAO VELOSO, FRANCINOPOLIS, IPIRANGA DO PIAUI, JOAO COSTA, MASSAPE DO PIAUI, MIGUEL LEAO, PASSAGEM FRANCA DO PIAUI, PAU D'ARCO DO PIAUI, PEDRO LAURENTINO, PORTO, QUEIMADA NOVA, SANTA FILOMENA, SANTANA DO PIAUI, SAO, FELIX DO PIAUI,",
-      "coletado_em": "07/12/2026 08:45",
+      "coletado_em": "14/12/2026 08:33",
       "valor_global": "R$ 8.607.200,00",
       "valor_repasse": "R$ 8.297.684,62",
       "valor_contrapartida": "R$ 309.515,38",
@@ -9837,7 +9837,7 @@
     {
       "numero": "897425",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO DE DIVERSAS VIAS PUBLICAS NO MUNICIPIO DE ESPERANTINA - PI.",
-      "coletado_em": "07/12/2026 08:49",
+      "coletado_em": "14/12/2026 08:37",
       "valor_global": "R$ 2.438.000,00",
       "valor_repasse": "R$ 2.387.500,00",
       "valor_contrapartida": "R$ 50.500,00",
@@ -11034,7 +11034,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 216957.86,
+      "saldo_rendimentos": 218104.68,
       "repasse_desembolsado": {
         "previsto": 2387500.0,
         "desembolsado": 2387500.0,
@@ -12381,7 +12381,7 @@
     {
       "numero": "900822",
       "objeto": "1a ETAPA DO MELHORAMENTO DA IMPLANTACAO E PAVIMENTACAO ASFALTICA EM TRATAMENTO SUPERFICIAL DUPLO - TSD COM BANHO DILUIDO NA PISTA DE ROLAMENTO E TRATAMENTO SUPERFICIAL SIMPLES - TSS COM BANHO DILUIDO NOS ACOSTAMENTOS, DA RODOVIA PI-213, NO TRECHO: ESPERANTINA / ENTRONC. PI-305 (VOLTA DA JUREMA), COM 75,600 KM DE EXTENSAO.",
-      "coletado_em": "07/12/2026 08:51",
+      "coletado_em": "14/12/2026 08:39",
       "valor_global": "R$ 10.830.025,00",
       "valor_repasse": "R$ 10.610.025,00",
       "valor_contrapartida": "R$ 220.000,00",
@@ -17432,7 +17432,7 @@
     {
       "numero": "838065",
       "objeto": "Implantacao de Melhorias Sanitarios Domiciliares.",
-      "coletado_em": "07/12/2026 08:52",
+      "coletado_em": "14/12/2026 08:40",
       "valor_global": "R$ 2.291.078,69",
       "valor_repasse": "R$ 2.283.948,69",
       "valor_contrapartida": "R$ 7.130,00",
@@ -18896,7 +18896,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 97527.67,
+      "saldo_rendimentos": 97890.84,
       "repasse_desembolsado": null,
       "_id_convenio": "584047",
       "_id_proposta": "",
@@ -18916,7 +18916,7 @@
     {
       "numero": "907472",
       "objeto": "IMPLANTACAO DE MELHORIAS HABITACIONAIS PARA OCONTROLE DE CHAGAS  NO MUNICIPIO DE DOM INOCENCIO - PI.",
-      "coletado_em": "07/12/2026 08:54",
+      "coletado_em": "14/12/2026 08:42",
       "valor_global": "R$ 1.000.000,00",
       "valor_repasse": "R$ 1.000.000,00",
       "valor_contrapartida": "R$ 0,00",
@@ -18955,7 +18955,7 @@
     {
       "numero": "907471",
       "objeto": "IMPLANTACAO DE MELHORIAS HABITACIONAIS PARA OCONTROLE DE CHAGAS NO MUNICIPIO DE LAGOA DE SAO FRANCISCO - PI.",
-      "coletado_em": "07/12/2026 08:56",
+      "coletado_em": "14/12/2026 08:43",
       "valor_global": "R$ 975.785,83",
       "valor_repasse": "R$ 975.785,83",
       "valor_contrapartida": "R$ 0,00",
@@ -18966,7 +18966,7 @@
       "contratos": [
         {
           "numero_contrato": "02/2023",
-          "situacao": "Contrato em Rascunho e Aditivação Concluída",
+          "situacao": "Contrato Concluído e Aditivação Concluída",
           "valor": "R$ 975.785,83",
           "valor_repasse": "R$ 975.785,83",
           "dt_inicio": "28/02/2023",
@@ -19009,7 +19009,7 @@
     {
       "numero": "907470",
       "objeto": "IMPLANTACAO DE MELHORIAS HABITACIONAIS PARA O CONTROLE DE CHAGAS NO MUNICIPIO CAMPO ALEGRE DO FIDALGO - PI.",
-      "coletado_em": "07/12/2026 08:58",
+      "coletado_em": "14/12/2026 08:45",
       "valor_global": "R$ 1.000.000,00",
       "valor_repasse": "R$ 1.000.000,00",
       "valor_contrapartida": "R$ 0,00",
@@ -19048,7 +19048,7 @@
     {
       "numero": "907469",
       "objeto": "IMPLANTACAO DE MELHORIAS HABITACIONAIS PARA O CONTROLE DE CHAGAS NO MUNICIPIO DE AROEIRAS DO ITAIM - PI.",
-      "coletado_em": "07/12/2026 08:59",
+      "coletado_em": "14/12/2026 08:47",
       "valor_global": "R$ 1.000.000,00",
       "valor_repasse": "R$ 1.000.000,00",
       "valor_contrapartida": "R$ 0,00",
@@ -19087,7 +19087,7 @@
     {
       "numero": "907008",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE CURIMATA, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:01",
+      "coletado_em": "14/12/2026 08:48",
       "valor_global": "R$ 965.607,05",
       "valor_repasse": "R$ 965.607,05",
       "valor_contrapartida": "R$ 0,00",
@@ -19227,7 +19227,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 21762.94,
+      "saldo_rendimentos": 21805.14,
       "repasse_desembolsado": {
         "previsto": 965607.05,
         "desembolsado": 196670.0,
@@ -19255,7 +19255,7 @@
     {
       "numero": "907015",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE CANTO DO BURITI, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:03",
+      "coletado_em": "14/12/2026 08:50",
       "valor_global": "R$ 964.707,77",
       "valor_repasse": "R$ 964.707,77",
       "valor_contrapartida": "R$ 0,00",
@@ -19285,7 +19285,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 8125.61,
+      "saldo_rendimentos": 8515.52,
       "repasse_desembolsado": {
         "previsto": 964707.77,
         "desembolsado": 192941.55,
@@ -19313,7 +19313,7 @@
     {
       "numero": "907031",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE MURICI DOS PORTELAS, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:04",
+      "coletado_em": "14/12/2026 08:51",
       "valor_global": "R$ 968.368,62",
       "valor_repasse": "R$ 968.368,62",
       "valor_contrapartida": "R$ 0,00",
@@ -19367,7 +19367,7 @@
     {
       "numero": "907032",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE PARNAGUA, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:06",
+      "coletado_em": "14/12/2026 08:53",
       "valor_global": "R$ 966.163,34",
       "valor_repasse": "R$ 966.163,34",
       "valor_contrapartida": "R$ 0,00",
@@ -19507,7 +19507,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 24853.26,
+      "saldo_rendimentos": 24901.46,
       "repasse_desembolsado": {
         "previsto": 966163.34,
         "desembolsado": 196784.75,
@@ -19535,7 +19535,7 @@
     {
       "numero": "907033",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE ILHA GRANDE, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:08",
+      "coletado_em": "14/12/2026 08:55",
       "valor_global": "R$ 964.708,05",
       "valor_repasse": "R$ 964.708,05",
       "valor_contrapartida": "R$ 0,00",
@@ -19589,7 +19589,7 @@
     {
       "numero": "907035",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE SIGEFREDO PACHECO, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:10",
+      "coletado_em": "14/12/2026 08:56",
       "valor_global": "R$ 953.805,79",
       "valor_repasse": "R$ 953.805,79",
       "valor_contrapartida": "R$ 0,00",
@@ -19690,7 +19690,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 12590.15,
+      "saldo_rendimentos": 12614.56,
       "repasse_desembolsado": {
         "previsto": 953805.79,
         "desembolsado": 190761.16,
@@ -19718,7 +19718,7 @@
     {
       "numero": "907037",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE UNIAO, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:11",
+      "coletado_em": "14/12/2026 08:58",
       "valor_global": "R$ 975.124,31",
       "valor_repasse": "R$ 975.124,31",
       "valor_contrapartida": "R$ 0,00",
@@ -19819,7 +19819,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 20126.7,
+      "saldo_rendimentos": 20165.73,
       "repasse_desembolsado": {
         "previsto": 975124.31,
         "desembolsado": 198634.77,
@@ -19847,7 +19847,7 @@
     {
       "numero": "907038",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE RIBEIRO GONCALVES, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:13",
+      "coletado_em": "14/12/2026 09:00",
       "valor_global": "R$ 965.322,83",
       "valor_repasse": "R$ 965.322,83",
       "valor_contrapartida": "R$ 0,00",
@@ -19877,7 +19877,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 8376.17,
+      "saldo_rendimentos": 8766.8,
       "repasse_desembolsado": {
         "previsto": 965322.83,
         "desembolsado": 193064.56,
@@ -19905,7 +19905,7 @@
     {
       "numero": "907040",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE LUIS CORREIA, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:15",
+      "coletado_em": "14/12/2026 09:02",
       "valor_global": "R$ 1.250.000,00",
       "valor_repasse": "R$ 1.250.000,00",
       "valor_contrapartida": "R$ 0,00",
@@ -19944,7 +19944,7 @@
     {
       "numero": "907045",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE SIMPLICIO MENDES, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:16",
+      "coletado_em": "14/12/2026 09:03",
       "valor_global": "R$ 965.607,05",
       "valor_repasse": "R$ 965.607,05",
       "valor_contrapartida": "R$ 0,00",
@@ -20084,7 +20084,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 24337.65,
+      "saldo_rendimentos": 24384.85,
       "repasse_desembolsado": {
         "previsto": 965607.05,
         "desembolsado": 196670.0,
@@ -20112,7 +20112,7 @@
     {
       "numero": "907050",
       "objeto": "IMPLANTACAO DE MELHORIAS SANITARIAS DOMICILIARES EM AREAS RURAIS DO MUNICIPIO DE SAO PEDRO DO PIAUI, ESTADO DO PIAUI.",
-      "coletado_em": "07/12/2026 09:18",
+      "coletado_em": "14/12/2026 09:05",
       "valor_global": "R$ 963.647,51",
       "valor_repasse": "R$ 963.647,51",
       "valor_contrapartida": "R$ 0,00",
@@ -20198,7 +20198,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 26116.35,
+      "saldo_rendimentos": 26519.48,
       "repasse_desembolsado": {
         "previsto": 963647.51,
         "desembolsado": 196265.04,
@@ -20226,7 +20226,7 @@
     {
       "numero": "737058",
       "objeto": "Construcao da Barragem Atalaia, Tipo Terra Zoneada, localizada no municipio de Sebastiao Barros, barrando o rio Paraim,  sangradouro tipo Perfil Creager. 1a ETAPA.",
-      "coletado_em": "07/12/2026 09:20",
+      "coletado_em": "14/12/2026 09:06",
       "valor_global": "R$ 141.737.835,63",
       "valor_repasse": "R$ 123.488.864,00",
       "valor_contrapartida": "R$ 13.801.928,44",
@@ -33348,7 +33348,7 @@
     {
       "numero": "887234",
       "objeto": "PAVIMENTACAO EM DIVERSAS VIAS PUBLICAS NOS MUNICIPIOS DE CAMPO ALEGRE DO FIDALGO E JOAO COSTA - PI",
-      "coletado_em": "07/12/2026 09:23",
+      "coletado_em": "14/12/2026 09:09",
       "valor_global": "R$ 776.300,00",
       "valor_repasse": "R$ 760.000,00",
       "valor_contrapartida": "R$ 16.300,00",
@@ -33374,8 +33374,8 @@
           "valor_repasse": "R$ 411.848,67",
           "dt_inicio": "25/03/2022",
           "dt_fim": "31/12/2024",
-          "cnpj": "",
-          "razao_social": ""
+          "cnpj": "04.603.664/0001-04",
+          "razao_social": "V M PESSOA FEITOSA MONTEIRO EIRELI"
         }
       ],
       "movimentacoes": [
@@ -33606,7 +33606,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 181339.47,
+      "saldo_rendimentos": 182397.86,
       "repasse_desembolsado": {
         "previsto": 760000.0,
         "desembolsado": 760000.0,
@@ -33634,7 +33634,7 @@
     {
       "numero": "902401",
       "objeto": "PAVIMENTACAO DE VIAS PUBLICAS NO MUNICIPIO DE ESPERANTINA-PI",
-      "coletado_em": "07/12/2026 09:25",
+      "coletado_em": "14/12/2026 09:11",
       "valor_global": "R$ 1.918.800,00",
       "valor_repasse": "R$ 1.879.440,00",
       "valor_contrapartida": "R$ 39.360,00",
@@ -34405,7 +34405,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 133049.16,
+      "saldo_rendimentos": 134948.67,
       "repasse_desembolsado": {
         "previsto": 1879440.0,
         "desembolsado": 1879440.0,
@@ -34433,7 +34433,7 @@
     {
       "numero": "899533",
       "objeto": "PAVIMENTACAO DE VIAS PUBLICAS NO MUNICIPIO DE UNIAO - PI.",
-      "coletado_em": "07/12/2026 09:26",
+      "coletado_em": "14/12/2026 09:13",
       "valor_global": "R$ 479.700,00",
       "valor_repasse": "R$ 469.860,00",
       "valor_contrapartida": "R$ 9.840,00",
@@ -34468,7 +34468,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 235.41,
+      "saldo_rendimentos": 254.95,
       "repasse_desembolsado": null,
       "_id_convenio": "843142",
       "_id_proposta": "1531678",
@@ -35007,7 +35007,7 @@
     {
       "numero": "900837",
       "objeto": "PAVIMENTACAO EM VIAS PUBLICAS NO MUNICIPIO DE PARNAIBA-PI",
-      "coletado_em": "07/12/2026 09:28",
+      "coletado_em": "14/12/2026 09:14",
       "valor_global": "R$ 479.700,00",
       "valor_repasse": "R$ 469.700,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -35231,7 +35231,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 86375.39,
+      "saldo_rendimentos": 87166.75,
       "repasse_desembolsado": {
         "previsto": 469700.0,
         "desembolsado": 469700.0,
@@ -35259,7 +35259,7 @@
     {
       "numero": "900840",
       "objeto": "PAVIMENTACAO DE VIAS PUBLICAS NO MUNICIPIO DE LUIS CORREIA-PI.",
-      "coletado_em": "07/12/2026 09:29",
+      "coletado_em": "14/12/2026 09:16",
       "valor_global": "R$ 487.499,74",
       "valor_repasse": "R$ 477.499,74",
       "valor_contrapartida": "R$ 10.000,00",
@@ -35483,7 +35483,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 41296.36,
+      "saldo_rendimentos": 41680.08,
       "repasse_desembolsado": {
         "previsto": 477499.74,
         "desembolsado": 477499.74,
@@ -36074,7 +36074,7 @@
     {
       "numero": "847194",
       "objeto": "IMPLANTACAO DE SISTEMAS DE ABASTECIMENTO DE AGUA EM DIVERSOS MUNICIPIOS NO ESTADO DO PIAUI",
-      "coletado_em": "07/12/2026 09:31",
+      "coletado_em": "14/12/2026 09:17",
       "valor_global": "R$ 943.463,24",
       "valor_repasse": "R$ 579.280,55",
       "valor_contrapartida": "R$ 364.182,69",
@@ -36113,7 +36113,7 @@
     {
       "numero": "920090",
       "objeto": "Pavimentacao de vias publicas no municipio de Capitao Gervasio Oliveira  PI.",
-      "coletado_em": "07/12/2026 09:33",
+      "coletado_em": "14/12/2026 09:19",
       "valor_global": "R$ 298.720,73",
       "valor_repasse": "R$ 290.032,94",
       "valor_contrapartida": "R$ 8.687,79",
@@ -36134,6 +36134,51 @@
         }
       ],
       "movimentacoes": [
+        {
+          "num": "10896003",
+          "data": "09/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 530.79,
+          "v_liq": 530.79,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "ISS",
+          "ndl": "8",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
+          "num": "10895990",
+          "data": "09/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 318.47,
+          "v_liq": 318.47,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "IR",
+          "ndl": "8",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
+          "num": "10889400",
+          "data": "07/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 26539.55,
+          "v_bruto": 26539.55,
+          "v_liq": 25690.29,
+          "v_retencao": 849.26,
+          "favorecido": "BARBOSA EMPREENDIMENTOS LTDA (54.938.651/0001-56)",
+          "cnpj": "54.938.651/0001-56",
+          "tributo": "",
+          "ndl": "8",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Conciliada"
+        },
         {
           "num": "10481979",
           "data": "06/07/2026",
@@ -36361,7 +36406,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 11805.69,
+      "saldo_rendimentos": 11851.39,
       "repasse_desembolsado": {
         "previsto": 290032.94,
         "desembolsado": 290032.94,
@@ -36377,7 +36422,7 @@
       "exec_fisica_sem_medicao": false,
       "exec_fisica_metas_parciais": false,
       "exec_fisica_valor_fora_obras": "",
-      "exec_fisica_pct_financeiro": 89.1,
+      "exec_fisica_pct_financeiro": 98.0,
       "exec_fisica_medicao_travada": false,
       "valor_global_calculado": false,
       "aio": {
@@ -38017,7 +38062,7 @@
     {
       "numero": "946258",
       "objeto": "MANUTENCAO E ADEQUACAO NAS ESTRADAS VICINAIS DO MUNICIPIO DE DEMERVAL LOBAO-PI.",
-      "coletado_em": "07/12/2026 09:35",
+      "coletado_em": "14/12/2026 09:20",
       "valor_global": "R$ 701.000,00",
       "valor_repasse": "R$ 668.500,00",
       "valor_contrapartida": "R$ 32.500,00",
@@ -38133,7 +38178,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 31700.67,
+      "saldo_rendimentos": 32015.23,
       "repasse_desembolsado": {
         "previsto": 668500.0,
         "desembolsado": 668500.0,
@@ -41635,7 +41680,7 @@
     {
       "numero": "946801",
       "objeto": "IMPLANTACAO DO SISTEMA ADUTOR NO MUNICIPIO DE CAPITAO GERVASIO OLIVEIRA-PI.",
-      "coletado_em": "07/12/2026 09:38",
+      "coletado_em": "14/12/2026 09:30",
       "valor_global": "R$ 27.990.530,45",
       "valor_repasse": "R$ 22.000.000,00",
       "valor_contrapartida": "R$ 5.990.530,45",
@@ -42066,7 +42111,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 77832.73,
+      "saldo_rendimentos": 78089.81,
       "repasse_desembolsado": {
         "previsto": 22000000.0,
         "desembolsado": 15393100.0,
@@ -42094,7 +42139,7 @@
     {
       "numero": "946378",
       "objeto": "IMPLANTACAO DO SISTEMA ADUTOR NO MUNICIPIO DE SAO LOURENCO DO PIAUI-PI.",
-      "coletado_em": "07/12/2026 09:39",
+      "coletado_em": "14/12/2026 09:31",
       "valor_global": "R$ 15.207.138,04",
       "valor_repasse": "R$ 12.000.000,00",
       "valor_contrapartida": "R$ 3.207.138,04",
@@ -42115,6 +42160,36 @@
         }
       ],
       "movimentacoes": [
+        {
+          "num": "10897464",
+          "data": "10/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 512334.36,
+          "v_bruto": 512334.36,
+          "v_liq": 502535.98,
+          "v_retencao": 9798.38,
+          "favorecido": "RM SERVICOS E EMPREENDIMENTOS LTDA (34.980.920/0001-35)",
+          "cnpj": "34.980.920/0001-35",
+          "tributo": "",
+          "ndl": "52",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
+          "num": "10897372",
+          "data": "10/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 546393.0,
+          "v_bruto": 546393.0,
+          "v_liq": 535943.24,
+          "v_retencao": 10449.76,
+          "favorecido": "RM SERVICOS E EMPREENDIMENTOS LTDA (34.980.920/0001-35)",
+          "cnpj": "34.980.920/0001-35",
+          "tributo": "",
+          "ndl": "51",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
         {
           "num": "10821184",
           "data": "16/11/2026",
@@ -42433,6 +42508,54 @@
       ],
       "notas_fiscais": [
         {
+          "num": "52",
+          "data": "07/12/2026",
+          "tipo": "NOTA FISCAL",
+          "razao": "RM SERVICOS E EMPREENDIMENTOS LTDA",
+          "v_orig": 512334.36,
+          "v_bruto": 512334.36,
+          "tributos": 9798.38,
+          "v_liq": 502535.98,
+          "status": "Ativo",
+          "id_nf": "8757068",
+          "id_item": "",
+          "origem_recurso": "Contrapartida",
+          "itens": [
+            {
+              "desc": "CONTRATAÇÃO DE EMPRESA DEENGENHARIA PARA IMPLANTAÇÃO DO SISTEMA ADUTOR NO MUNICÍPIO DE SÃO LOURENÇO DO PIAUÍ – PI, MEDIANTE O REGIME EMPREITADA POR PREÇO UNITARIO.",
+              "valor": 512334.36,
+              "id_item": "14881247",
+              "repasse": 0.0,
+              "contrapartida": 512334.36,
+              "rendimento": 0.0
+            }
+          ]
+        },
+        {
+          "num": "51",
+          "data": "07/12/2026",
+          "tipo": "NOTA FISCAL",
+          "razao": "RM SERVICOS E EMPREENDIMENTOS LTDA",
+          "v_orig": 546393.0,
+          "v_bruto": 546393.0,
+          "tributos": 10449.76,
+          "v_liq": 535943.24,
+          "status": "Ativo",
+          "id_nf": "8757059",
+          "id_item": "",
+          "origem_recurso": "Repasse",
+          "itens": [
+            {
+              "desc": "CONTRATAÇÃO DE EMPRESA DEENGENHARIA PARA IMPLANTAÇÃO DO SISTEMA ADUTOR NO MUNICÍPIO DE SÃO LOURENÇO DO PIAUÍ – PI, MEDIANTE O REGIME EMPREITADA POR PREÇO UNITARIO.",
+              "valor": 546393.0,
+              "id_item": "14881246",
+              "repasse": 546393.0,
+              "contrapartida": 0.0,
+              "rendimento": 0.0
+            }
+          ]
+        },
+        {
           "num": "48",
           "data": "11/11/2026",
           "tipo": "NOTA FISCAL",
@@ -42609,7 +42732,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 92746.89,
+      "saldo_rendimentos": 1135072.85,
       "repasse_desembolsado": {
         "previsto": 12000000.0,
         "desembolsado": 9603900.0,
@@ -42625,7 +42748,7 @@
       "exec_fisica_sem_medicao": false,
       "exec_fisica_metas_parciais": true,
       "exec_fisica_valor_fora_obras": "R$ 526.545,75 (3.5% do global nao cobre aba obras)",
-      "exec_fisica_pct_financeiro": 60.2,
+      "exec_fisica_pct_financeiro": 67.2,
       "exec_fisica_medicao_travada": false,
       "valor_global_calculado": false,
       "aio": {
@@ -42637,7 +42760,7 @@
     {
       "numero": "947580",
       "objeto": "CONSTRUCAO DE UM PARQUE DE EXPOSICOES NO MUNICIPIO DE PIO IX-PI",
-      "coletado_em": "07/12/2026 09:41",
+      "coletado_em": "14/12/2026 09:33",
       "valor_global": "R$ 1.510.214,00",
       "valor_repasse": "R$ 1.441.714,00",
       "valor_contrapartida": "R$ 68.500,00",
@@ -42855,13 +42978,13 @@
       ],
       "exec_fisica_pct": 18.452,
       "exec_fisica_str": "18.452%",
-      "exec_fisica_valor_realizado": "R$ 246.789,53",
+      "exec_fisica_valor_realizado": "R$ 551.373,78",
       "exec_fisica_valor_total": "R$ 1.378.486,52",
       "ateste_convenente": false,
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 135178.7,
+      "saldo_rendimentos": 138259.17,
       "repasse_desembolsado": {
         "previsto": 1441714.0,
         "desembolsado": 1441714.0,
@@ -42889,7 +43012,7 @@
     {
       "numero": "953168",
       "objeto": "EXECUCAO DAS OBRAS E SERVICOS DE ENGENHARIA PARA A CONSTRUCAO DA BARRAGEM DE NOVA ALGODOES NO MUNICIPIO DE COCAL - PI",
-      "coletado_em": "07/12/2026 09:42",
+      "coletado_em": "14/12/2026 09:35",
       "valor_global": "R$ 242.111.959,72",
       "valor_repasse": "R$ 240.000.000,00",
       "valor_contrapartida": "R$ 30.000,00",
@@ -42910,6 +43033,21 @@
         }
       ],
       "movimentacoes": [
+        {
+          "num": "10905273",
+          "data": "11/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 2063380.35,
+          "v_bruto": 2063380.35,
+          "v_liq": 2017985.99,
+          "v_retencao": 45394.36,
+          "favorecido": "CONSTRUTORA OTIMA LTDA (45.776.055/0001-26)",
+          "cnpj": "45.776.055/0001-26",
+          "tributo": "",
+          "ndl": "639",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
         {
           "num": "10864629",
           "data": "01/12/2026",
@@ -45253,6 +45391,30 @@
       ],
       "notas_fiscais": [
         {
+          "num": "639",
+          "data": "10/12/2026",
+          "tipo": "NOTA FISCAL",
+          "razao": "CONSTRUTORA OTIMA LTDA",
+          "v_orig": 2063380.35,
+          "v_bruto": 2063380.35,
+          "tributos": 45394.36,
+          "v_liq": 2017985.99,
+          "status": "Ativo",
+          "id_nf": "8763578",
+          "id_item": "",
+          "origem_recurso": "Repasse",
+          "itens": [
+            {
+              "desc": "Execução das Obras e Serviços de Engenharia para a Construção da Barragem de Nova Algodões no município de Cocal – PI.",
+              "valor": 2063380.35,
+              "id_item": "14892048",
+              "repasse": 2063380.35,
+              "contrapartida": 0.0,
+              "rendimento": 0.0
+            }
+          ]
+        },
+        {
           "num": "624",
           "data": "26/11/2026",
           "tipo": "NOTA FISCAL",
@@ -46861,15 +47023,15 @@
           ]
         }
       ],
-      "exec_fisica_pct": 0,
-      "exec_fisica_str": "0%",
+      "exec_fisica_pct": 50.0,
+      "exec_fisica_str": "50,00%",
       "exec_fisica_valor_realizado": "R$ 137.552.760,98",
       "exec_fisica_valor_total": "R$ 205.192.253,51",
-      "ateste_convenente": false,
+      "ateste_convenente": true,
       "ateste_concedente": false,
       "status_obra": "",
-      "tem_medicao": false,
-      "saldo_rendimentos": 112468.44,
+      "tem_medicao": true,
+      "saldo_rendimentos": 2235477.83,
       "repasse_desembolsado": {
         "previsto": 240000000.0,
         "desembolsado": 186369591.0,
@@ -46882,11 +47044,11 @@
       "perfil": "termo_compromisso",
       "concedente": "",
       "mandataria": "",
-      "exec_fisica_sem_medicao": true,
+      "exec_fisica_sem_medicao": false,
       "exec_fisica_metas_parciais": true,
       "exec_fisica_valor_fora_obras": "R$ 36.919.706,21 (15.2% do global nao cobre aba obras)",
-      "exec_fisica_pct_financeiro": 58.6,
-      "exec_fisica_medicao_travada": true,
+      "exec_fisica_pct_financeiro": 59.4,
+      "exec_fisica_medicao_travada": false,
       "valor_global_calculado": false,
       "aio": {
         "emitida": true,
@@ -47225,7 +47387,7 @@
     {
       "numero": "946039",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE TERESINA - PI.",
-      "coletado_em": "07/12/2026 10:02",
+      "coletado_em": "14/12/2026 09:37",
       "valor_global": "R$ 658.000,00",
       "valor_repasse": "R$ 633.236,00",
       "valor_contrapartida": "R$ 24.764,00",
@@ -47235,18 +47397,14 @@
       "ano": "2023",
       "contratos": [
         {
-          "numero_contrato": "—",
-          "situacao": "Inferido de 9 notas fiscais",
-          "valor": "",
-          "valor_repasse": "",
-          "dt_inicio": "",
-          "dt_fim": "",
+          "numero_contrato": "55/2025",
+          "situacao": "Contrato Concluído e Aditivação Concluída",
+          "valor": "R$ 500.767,07",
+          "valor_repasse": "R$ 500.767,37",
+          "dt_inicio": "12/02/2026",
+          "dt_fim": "31/12/2026",
           "cnpj": "35.135.052/0001-50",
-          "razao_social": "VITORIA LOCACAO E CONSTRUCAO LTDA",
-          "inferido_de": "notas fiscais",
-          "inferido_qtd": 9,
-          "inferido_total": 490221.71,
-          "inferido_periodo": "16/04/2026 a 08/10/2026"
+          "razao_social": "VITORIA LOCACAO E CONSTRUCAO LTDA"
         }
       ],
       "movimentacoes": [
@@ -47288,7 +47446,7 @@
           "v_bruto": 5403.78,
           "v_liq": 5338.94,
           "v_retencao": 64.84,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "112",
@@ -47303,7 +47461,7 @@
           "v_bruto": 138914.72,
           "v_liq": 137247.74,
           "v_retencao": 1666.98,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "111",
@@ -47333,7 +47491,7 @@
           "v_bruto": 2840.97,
           "v_liq": 2806.88,
           "v_retencao": 34.09,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "109",
@@ -47363,7 +47521,7 @@
           "v_bruto": 9699.72,
           "v_liq": 9583.33,
           "v_retencao": 116.39,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "95",
@@ -47393,7 +47551,7 @@
           "v_bruto": 62504.93,
           "v_liq": 61754.88,
           "v_retencao": 750.05,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "84",
@@ -47408,7 +47566,7 @@
           "v_bruto": 10527.66,
           "v_liq": 10401.33,
           "v_retencao": 126.33,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "83",
@@ -47438,7 +47596,7 @@
           "v_bruto": 13784.13,
           "v_liq": 13618.73,
           "v_retencao": 165.4,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "78",
@@ -47453,7 +47611,7 @@
           "v_bruto": 235565.93,
           "v_liq": 232739.14,
           "v_retencao": 2826.79,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "77",
@@ -47483,7 +47641,7 @@
           "v_bruto": 10979.87,
           "v_liq": 10848.12,
           "v_retencao": 131.75,
-          "favorecido": "",
+          "favorecido": "VITORIA LOCACAO E CONSTRUCAO LTDA (35.135.052/0001-50)",
           "cnpj": "35.135.052/0001-50",
           "tributo": "",
           "ndl": "68",
@@ -47732,7 +47890,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 57318.3,
+      "saldo_rendimentos": 57814.08,
       "repasse_desembolsado": {
         "previsto": 633236.0,
         "desembolsado": 633236.0,
@@ -47741,7 +47899,7 @@
       "_id_convenio": "1078165",
       "_id_proposta": "1905302",
       "erro": "",
-      "obs_manual": "Empresa executora inferida das notas fiscais — SPA de Instrumentos Contratuais não retornou dados.",
+      "obs_manual": "",
       "perfil": "contrato_repasse_caixa",
       "concedente": "Caixa Economica Federal (inferido)",
       "mandataria": "Caixa Economica Federal",
@@ -47760,7 +47918,7 @@
     {
       "numero": "945650",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE SAO JOAO DA CANABRAVA - PI.",
-      "coletado_em": "07/12/2026 10:08",
+      "coletado_em": "14/12/2026 09:38",
       "valor_global": "R$ 501.000,00",
       "valor_repasse": "R$ 481.104,00",
       "valor_contrapartida": "R$ 19.896,00",
@@ -48083,7 +48241,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 41221.16,
+      "saldo_rendimentos": 41444.46,
       "repasse_desembolsado": {
         "previsto": 481104.0,
         "desembolsado": 481104.0,
@@ -48111,7 +48269,7 @@
     {
       "numero": "947907",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE PAQUETA - PI.",
-      "coletado_em": "07/12/2026 10:10",
+      "coletado_em": "14/12/2026 09:40",
       "valor_global": "R$ 594.000,00",
       "valor_repasse": "R$ 571.220,00",
       "valor_contrapartida": "R$ 22.780,00",
@@ -48408,7 +48566,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 41238.0,
+      "saldo_rendimentos": 41463.7,
       "repasse_desembolsado": {
         "previsto": 571220.0,
         "desembolsado": 571220.0,
@@ -48436,7 +48594,7 @@
     {
       "numero": "946738",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO NA ORLA DA BARRAGEM CENTRAL EM JUREMA DO PIAUI-PI",
-      "coletado_em": "07/12/2026 10:13",
+      "coletado_em": "14/12/2026 09:42",
       "valor_global": "R$ 501.000,00",
       "valor_repasse": "R$ 481.104,00",
       "valor_contrapartida": "R$ 19.896,00",
@@ -48759,7 +48917,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 43136.46,
+      "saldo_rendimentos": 43523.24,
       "repasse_desembolsado": {
         "previsto": 481104.0,
         "desembolsado": 481104.0,
@@ -48787,7 +48945,7 @@
     {
       "numero": "945158",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE INHUMA - PI.",
-      "coletado_em": "07/12/2026 10:16",
+      "coletado_em": "14/12/2026 09:43",
       "valor_global": "R$ 700.700,00",
       "valor_repasse": "R$ 674.903,00",
       "valor_contrapartida": "R$ 25.797,00",
@@ -49080,7 +49238,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 44826.31,
+      "saldo_rendimentos": 45449.26,
       "repasse_desembolsado": {
         "previsto": 674903.0,
         "desembolsado": 674903.0,
@@ -49399,7 +49557,7 @@
     {
       "numero": "946367",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE PICOS - PI.",
-      "coletado_em": "07/12/2026 10:18",
+      "coletado_em": "14/12/2026 09:45",
       "valor_global": "R$ 502.500,00",
       "valor_repasse": "R$ 477.500,00",
       "valor_contrapartida": "R$ 25.000,00",
@@ -49725,7 +49883,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 42333.93,
+      "saldo_rendimentos": 42747.71,
       "repasse_desembolsado": {
         "previsto": 477500.0,
         "desembolsado": 477500.0,
@@ -49753,7 +49911,7 @@
     {
       "numero": "951016",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE PAQUETA - PI.",
-      "coletado_em": "07/12/2026 10:22",
+      "coletado_em": "14/12/2026 09:46",
       "valor_global": "R$ 520.896,00",
       "valor_repasse": "R$ 500.000,00",
       "valor_contrapartida": "R$ 20.896,00",
@@ -50202,7 +50360,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 44952.69,
+      "saldo_rendimentos": 45471.17,
       "repasse_desembolsado": {
         "previsto": 500000.0,
         "desembolsado": 500000.0,
@@ -50665,7 +50823,7 @@
     {
       "numero": "952006",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE CORRENTE - PI.",
-      "coletado_em": "07/12/2026 10:25",
+      "coletado_em": "14/12/2026 09:48",
       "valor_global": "R$ 424.993,00",
       "valor_repasse": "R$ 402.993,00",
       "valor_contrapartida": "R$ 22.000,00",
@@ -50686,6 +50844,36 @@
         }
       ],
       "movimentacoes": [
+        {
+          "num": "10905292",
+          "data": "11/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 129613.84,
+          "v_bruto": 129613.84,
+          "v_liq": 125725.42,
+          "v_retencao": 3888.42,
+          "favorecido": "ESTRUTURAR CONSTRUCOES E SERVICOS LTDA (36.432.914/0001-79)",
+          "cnpj": "36.432.914/0001-79",
+          "tributo": "",
+          "ndl": "7",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
+          "num": "10905259",
+          "data": "11/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 11966.94,
+          "v_bruto": 11966.94,
+          "v_liq": 11607.93,
+          "v_retencao": 359.01,
+          "favorecido": "ESTRUTURAR CONSTRUCOES E SERVICOS LTDA (36.432.914/0001-79)",
+          "cnpj": "36.432.914/0001-79",
+          "tributo": "",
+          "ndl": "6",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
         {
           "num": "10116206",
           "data": "20/01/2026",
@@ -50853,7 +51041,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 47316.55,
+      "saldo_rendimentos": 185346.76,
       "repasse_desembolsado": {
         "previsto": 402993.0,
         "desembolsado": 402993.0,
@@ -50869,7 +51057,7 @@
       "exec_fisica_sem_medicao": false,
       "exec_fisica_metas_parciais": true,
       "exec_fisica_valor_fora_obras": "R$ 27.227,98 (6.4% do global nao cobre aba obras)",
-      "exec_fisica_pct_financeiro": 36.7,
+      "exec_fisica_pct_financeiro": 70.0,
       "exec_fisica_medicao_travada": false,
       "valor_global_calculado": false,
       "aio": {
@@ -50881,7 +51069,7 @@
     {
       "numero": "967173",
       "objeto": "IMPLANTACAO DE SISTEMAS DE ABASTECIMENTO DE AGUA NA ZONA RURAL DO MUNICIPIO DE ESPERANTINA-PI.",
-      "coletado_em": "07/12/2026 10:28",
+      "coletado_em": "14/12/2026 09:49",
       "valor_global": "R$ 3.237.371,00",
       "valor_repasse": "R$ 3.237.371,00",
       "valor_contrapartida": "R$ 0,00",
@@ -50935,7 +51123,7 @@
     {
       "numero": "967182",
       "objeto": "IMPLANTACAO DE SISTEMAS DE ABASTECIMENTO DE AGUA NA ZONA RURAL DO MUNICIPIO DE LAGOA DO SITIO-PI.",
-      "coletado_em": "07/12/2026 10:30",
+      "coletado_em": "14/12/2026 09:51",
       "valor_global": "R$ 675.294,81",
       "valor_repasse": "R$ 587.232,90",
       "valor_contrapartida": "R$ 88.061,91",
@@ -51340,7 +51528,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 83442.1,
+      "saldo_rendimentos": 84026.25,
       "repasse_desembolsado": {
         "previsto": 587232.9,
         "desembolsado": 587232.9,
@@ -51368,7 +51556,7 @@
     {
       "numero": "945303",
       "objeto": "Construcao de um Campo Society no Municipio de Lagoa Alegre-PI.",
-      "coletado_em": "07/12/2026 10:33",
+      "coletado_em": "14/12/2026 09:52",
       "valor_global": "R$ 425.900,01",
       "valor_repasse": "R$ 382.000,00",
       "valor_contrapartida": "R$ 43.900,01",
@@ -51389,6 +51577,66 @@
         }
       ],
       "movimentacoes": [
+        {
+          "num": "10904153",
+          "data": "11/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 1256.91,
+          "v_liq": 1256.91,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "ISS",
+          "ndl": "156, 154",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
+          "num": "10904141",
+          "data": "11/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 548.47,
+          "v_liq": 548.47,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "IR",
+          "ndl": "156, 154",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
+          "num": "10897029",
+          "data": "09/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 43900.0,
+          "v_bruto": 43900.0,
+          "v_liq": 42165.95,
+          "v_retencao": 1734.05,
+          "favorecido": "BARESE CONSTRUCOES E SERVICOS LTDA (07.360.128/0001-05)",
+          "cnpj": "07.360.128/0001-05",
+          "tributo": "",
+          "ndl": "156",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Conciliada"
+        },
+        {
+          "num": "10896994",
+          "data": "09/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 1805.91,
+          "v_bruto": 1805.91,
+          "v_liq": 1734.58,
+          "v_retencao": 71.33,
+          "favorecido": "BARESE CONSTRUCOES E SERVICOS LTDA (07.360.128/0001-05)",
+          "cnpj": "07.360.128/0001-05",
+          "tributo": "",
+          "ndl": "154",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Conciliada"
+        },
         {
           "num": "10306269",
           "data": "27/04/2026",
@@ -51420,7 +51668,56 @@
           "situacao": "Movimentação Financeira Concluída"
         }
       ],
-      "notas_fiscais": [],
+      "notas_fiscais": [
+        {
+          "num": "156",
+          "data": "07/12/2026",
+          "tipo": "NOTA FISCAL",
+          "razao": "BARESE CONSTRUCOES E SERVICOS LTDA",
+          "v_orig": 43900.0,
+          "v_bruto": 43900.0,
+          "tributos": 1734.05,
+          "v_liq": 42165.95,
+          "status": "Ativo",
+          "id_nf": "8757103",
+          "id_item": "",
+          "origem_recurso": "Contrapartida",
+          "itens": [
+            {
+              "desc": "EXECUÇÃO DOS SERVIÇO DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE LAGOA ALEGRE-PI",
+              "valor": 43900.0,
+              "id_item": "14881130",
+              "repasse": 0.0,
+              "contrapartida": 43900.0,
+              "rendimento": 0.0
+            }
+          ]
+        },
+        {
+          "num": "154",
+          "data": "07/12/2026",
+          "tipo": "NOTA FISCAL",
+          "razao": "BARESE CONSTRUCOES E SERVICOS LTDA",
+          "v_orig": 1805.91,
+          "v_bruto": 1805.91,
+          "tributos": 71.33,
+          "v_liq": 1734.58,
+          "status": "Ativo",
+          "id_nf": "8757081",
+          "id_item": "",
+          "origem_recurso": "Repasse",
+          "itens": [
+            {
+              "desc": "EXECUÇÃO DOS SERVIÇO DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE LAGOA ALEGRE-PI",
+              "valor": 1805.91,
+              "id_item": "14881092",
+              "repasse": 1805.91,
+              "contrapartida": 0.0,
+              "rendimento": 0.0
+            }
+          ]
+        }
+      ],
       "exec_fisica_pct": 10.73,
       "exec_fisica_str": "10,73%",
       "exec_fisica_valor_realizado": "R$ 45.705,92",
@@ -51429,7 +51726,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 21612.02,
+      "saldo_rendimentos": 24383.78,
       "repasse_desembolsado": {
         "previsto": 382000.0,
         "desembolsado": 382000.0,
@@ -51445,7 +51742,7 @@
       "exec_fisica_sem_medicao": false,
       "exec_fisica_metas_parciais": false,
       "exec_fisica_valor_fora_obras": "",
-      "exec_fisica_pct_financeiro": 0,
+      "exec_fisica_pct_financeiro": 10.7,
       "exec_fisica_medicao_travada": false,
       "valor_global_calculado": false,
       "aio": {
@@ -51457,7 +51754,7 @@
     {
       "numero": "945299",
       "objeto": "Construcao de um Campo Society no Municipio de Pedro II-PI.",
-      "coletado_em": "07/12/2026 10:34",
+      "coletado_em": "14/12/2026 09:54",
       "valor_global": "R$ 416.700,00",
       "valor_repasse": "R$ 382.000,00",
       "valor_contrapartida": "R$ 34.700,00",
@@ -51631,7 +51928,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 20533.54,
+      "saldo_rendimentos": 21329.02,
       "repasse_desembolsado": {
         "previsto": 382000.0,
         "desembolsado": 382000.0,
@@ -51980,7 +52277,7 @@
     {
       "numero": "969555",
       "objeto": "Construcao e equipagem da Casa da Mulher Brasileira no Municipio de Parnaiba-PI.",
-      "coletado_em": "07/12/2026 10:39",
+      "coletado_em": "14/12/2026 09:56",
       "valor_global": "R$ 9.510.000,00",
       "valor_repasse": "R$ 9.500.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -52879,7 +53176,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 130830.91,
+      "saldo_rendimentos": 138423.15,
       "repasse_desembolsado": {
         "previsto": 9500000.0,
         "desembolsado": 6378500.0,
@@ -52907,7 +53204,7 @@
     {
       "numero": "973618",
       "objeto": "Implantacao da 1a Etapa do Sistema Adutor da regiao da Serra da Capivara.",
-      "coletado_em": "07/12/2026 10:44",
+      "coletado_em": "14/12/2026 09:57",
       "valor_global": "R$ 249.724.680,59",
       "valor_repasse": "R$ 249.564.680,59",
       "valor_contrapartida": "R$ 160.000,00",
@@ -52942,7 +53239,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 36902.44,
+      "saldo_rendimentos": 37336.12,
       "repasse_desembolsado": null,
       "_id_convenio": "1167026",
       "_id_proposta": "2039861",
@@ -52962,7 +53259,7 @@
     {
       "numero": "965789",
       "objeto": "ELABORACAO DE ESTUDOS E PROJETOS PARA CONSTRUCAO DA BARRAGEM DE CASTELO NO MUNICIPIO DE JUAZEIRO DO PIAUI- PI",
-      "coletado_em": "07/12/2026 10:46",
+      "coletado_em": "14/12/2026 09:59",
       "valor_global": "R$ 21.250.000,00",
       "valor_repasse": "R$ 21.240.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -53008,7 +53305,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 7427.23,
+      "saldo_rendimentos": 9668.14,
       "repasse_desembolsado": {
         "previsto": 21240000.0,
         "desembolsado": 1000000.0,
@@ -53036,7 +53333,7 @@
     {
       "numero": "992850",
       "objeto": "IMPLANTACAO DE SISTEMA DE ABASTECIMENTO DE AGUA NA ZONA RURAL DO MUNICIPIO DE BELEM DO PIAUI - PI",
-      "coletado_em": "07/12/2026 10:48",
+      "coletado_em": "14/12/2026 10:01",
       "valor_global": "R$ 4.880.521,26",
       "valor_repasse": "R$ 4.880.521,26",
       "valor_contrapartida": "R$ 0,00",
@@ -53055,7 +53352,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 10068.57,
+      "saldo_rendimentos": 10628.22,
       "repasse_desembolsado": {
         "previsto": 4880521.26,
         "desembolsado": 244026.0,
@@ -53079,7 +53376,7 @@
     {
       "numero": "992940",
       "objeto": "IMPLANTACAO DE SISTEMA DE ABASTECIMENTO DE AGUA NA ZONA RURAL DO MUNICIPIO DE CURRAL NOVO DO PIAUI - PI.",
-      "coletado_em": "07/12/2026 10:50",
+      "coletado_em": "14/12/2026 10:03",
       "valor_global": "R$ 3.411.319,48",
       "valor_repasse": "R$ 3.411.319,48",
       "valor_contrapartida": "R$ 0,00",
@@ -53098,7 +53395,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 6369.08,
+      "saldo_rendimentos": 6758.78,
       "repasse_desembolsado": {
         "previsto": 3411319.48,
         "desembolsado": 170565.97,
@@ -53122,7 +53419,7 @@
     {
       "numero": "980844",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE ALTOS-PI.",
-      "coletado_em": "07/12/2026 10:52",
+      "coletado_em": "14/12/2026 10:04",
       "valor_global": "R$ 484.686,62",
       "valor_repasse": "R$ 462.875,72",
       "valor_contrapartida": "R$ 21.810,90",
@@ -53130,18 +53427,45 @@
       "regime_simplificado": true,
       "tipo_instrumento": "Convênio",
       "ano": "2025",
-      "contratos": [],
-      "movimentacoes": [],
+      "contratos": [
+        {
+          "numero_contrato": "064/2026",
+          "situacao": "Concluído",
+          "valor": "R$ 484.686,62",
+          "valor_repasse": "R$ 484.686,63",
+          "dt_inicio": "10/06/2026",
+          "dt_fim": "31/12/2026",
+          "cnpj": "22.647.040/0001-62",
+          "razao_social": "A.L. DO NASCIMENTO ENGENHARIA LTDA"
+        }
+      ],
+      "movimentacoes": [
+        {
+          "num": "10202531",
+          "data": "05/03/2026",
+          "tipo": "INGRESSO DE CONTRAPARTIDA",
+          "v_orig": null,
+          "v_bruto": 22500.0,
+          "v_liq": 22500.0,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "09.034.960/0001-47",
+          "tributo": "",
+          "ndl": "",
+          "tdl": "",
+          "situacao": "Movimentação Financeira Concluída"
+        }
+      ],
       "notas_fiscais": [],
-      "exec_fisica_pct": 0,
-      "exec_fisica_str": "0%",
-      "exec_fisica_valor_realizado": "R$ 3.563,48",
+      "exec_fisica_pct": 62.39,
+      "exec_fisica_str": "62,39%",
+      "exec_fisica_valor_realizado": "R$ 302.398,47",
       "exec_fisica_valor_total": "R$ 484.686,63",
       "ateste_convenente": false,
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 9083.56,
+      "saldo_rendimentos": 10172.63,
       "repasse_desembolsado": {
         "previsto": 462875.72,
         "desembolsado": 462875.22,
@@ -53169,7 +53493,7 @@
     {
       "numero": "981146",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE FRANCISCO SANTOS-PI.",
-      "coletado_em": "07/12/2026 10:55",
+      "coletado_em": "14/12/2026 10:06",
       "valor_global": "R$ 400.000,00",
       "valor_repasse": "R$ 382.000,00",
       "valor_contrapartida": "R$ 18.000,00",
@@ -53204,7 +53528,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 1241.63,
+      "saldo_rendimentos": 1284.01,
       "repasse_desembolsado": null,
       "_id_convenio": "1211944",
       "_id_proposta": "2131522",
@@ -53224,7 +53548,7 @@
     {
       "numero": "983950",
       "objeto": "Execucao de obras e servicos de engenharia emestradas vicinais no Municipio de Barras - PI.",
-      "coletado_em": "07/12/2026 10:57",
+      "coletado_em": "14/12/2026 10:08",
       "valor_global": "R$ 400.000,00",
       "valor_repasse": "R$ 382.000,00",
       "valor_contrapartida": "R$ 18.000,00",
@@ -53259,7 +53583,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 1714.37,
+      "saldo_rendimentos": 1757.79,
       "repasse_desembolsado": null,
       "_id_convenio": "1218891",
       "_id_proposta": "2144089",
@@ -53279,7 +53603,7 @@
     {
       "numero": "986179",
       "objeto": "Execucao de obras e servicos de engenharia em estradas vicinais no Municipio de Sao Jose do Piaui.",
-      "coletado_em": "07/12/2026 10:59",
+      "coletado_em": "14/12/2026 10:09",
       "valor_global": "R$ 1.000.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 45.000,00",
@@ -53287,7 +53611,18 @@
       "regime_simplificado": true,
       "tipo_instrumento": "Convênio",
       "ano": "2025",
-      "contratos": [],
+      "contratos": [
+        {
+          "numero_contrato": "139/2026",
+          "situacao": "Concluído",
+          "valor": "R$ 958.260,94",
+          "valor_repasse": "R$ 958.260,95",
+          "dt_inicio": "19/10/2026",
+          "dt_fim": "31/12/2027",
+          "cnpj": "40.505.805/0001-01",
+          "razao_social": "BARROS CONSTRUCOES E SOLUCOES AMBIENTAIS LTDA"
+        }
+      ],
       "movimentacoes": [
         {
           "num": "10206451",
@@ -53314,7 +53649,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 4072.58,
+      "saldo_rendimentos": 4180.66,
       "repasse_desembolsado": null,
       "_id_convenio": "1224522",
       "_id_proposta": "2140838",
@@ -53338,7 +53673,7 @@
     {
       "numero": "986155",
       "objeto": "Execucao de obras e servicos de engenharia em estradas vicinais no Municipio de Massape do Piaui.",
-      "coletado_em": "07/12/2026 11:03",
+      "coletado_em": "14/12/2026 10:11",
       "valor_global": "R$ 600.000,00",
       "valor_repasse": "R$ 573.829,90",
       "valor_contrapartida": "R$ 26.170,10",
@@ -53373,7 +53708,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 2492.52,
+      "saldo_rendimentos": 2555.65,
       "repasse_desembolsado": null,
       "_id_convenio": "1224429",
       "_id_proposta": "2140848",
@@ -53393,7 +53728,7 @@
     {
       "numero": "985797",
       "objeto": "CONSTRUCAO DE PRACAS PUBLICAS NO MUNICIPIO DE SAO RAIMUNDO NONATO/PI.",
-      "coletado_em": "07/12/2026 11:05",
+      "coletado_em": "14/12/2026 10:12",
       "valor_global": "R$ 1.216.103,00",
       "valor_repasse": "R$ 1.168.800,00",
       "valor_contrapartida": "R$ 47.303,00",
@@ -53641,7 +53976,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 45187.02,
+      "saldo_rendimentos": 45989.31,
       "repasse_desembolsado": {
         "previsto": 1168800.0,
         "desembolsado": 1168800.0,
@@ -53669,7 +54004,7 @@
     {
       "numero": "986602",
       "objeto": "Construcao e equipagem do Centro de referencia da Mulher Brasileira no Municipio de Piripiri-PI.",
-      "coletado_em": "07/12/2026 11:07",
+      "coletado_em": "14/12/2026 10:14",
       "valor_global": "R$ 2.551.020,41",
       "valor_repasse": "R$ 2.500.000,00",
       "valor_contrapartida": "R$ 51.020,41",
@@ -53704,7 +54039,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 16329.6,
+      "saldo_rendimentos": 16753.26,
       "repasse_desembolsado": {
         "previsto": 2500000.0,
         "desembolsado": 125000.0,
@@ -53728,7 +54063,7 @@
     {
       "numero": "988101",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE SAO JOSE DO PIAUI/PI",
-      "coletado_em": "07/12/2026 11:09",
+      "coletado_em": "14/12/2026 10:15",
       "valor_global": "R$ 1.333.333,33",
       "valor_repasse": "R$ 1.273.333,33",
       "valor_contrapartida": "R$ 60.000,00",
@@ -53763,7 +54098,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 4079.31,
+      "saldo_rendimentos": 4220.45,
       "repasse_desembolsado": null,
       "_id_convenio": "1228167",
       "_id_proposta": "2154206",
@@ -53783,7 +54118,7 @@
     {
       "numero": "988500",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE IPIRANGA DO PIAUI/PI",
-      "coletado_em": "07/12/2026 11:11",
+      "coletado_em": "14/12/2026 10:17",
       "valor_global": "R$ 1.333.333,33",
       "valor_repasse": "R$ 1.273.333,33",
       "valor_contrapartida": "R$ 60.000,00",
@@ -53809,8 +54144,8 @@
           "valor_repasse": "R$ 0,00",
           "dt_inicio": "10/11/2026",
           "dt_fim": "31/12/2027",
-          "cnpj": "",
-          "razao_social": ""
+          "cnpj": "36.222.989/0001-25",
+          "razao_social": "CECY CONSTRUTORA LTDA"
         }
       ],
       "movimentacoes": [
@@ -53839,7 +54174,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 4079.31,
+      "saldo_rendimentos": 4220.45,
       "repasse_desembolsado": null,
       "_id_convenio": "1229265",
       "_id_proposta": "2154419",
@@ -53863,7 +54198,7 @@
     {
       "numero": "989250",
       "objeto": "Pavimentacao de estradas vicinais",
-      "coletado_em": "07/12/2026 11:13",
+      "coletado_em": "14/12/2026 10:19",
       "valor_global": "R$ 1.333.333,34",
       "valor_repasse": "R$ 1.273.333,34",
       "valor_contrapartida": "R$ 60.000,00",
@@ -53898,7 +54233,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 5588.81,
+      "saldo_rendimentos": 5733.27,
       "repasse_desembolsado": null,
       "_id_convenio": "1231074",
       "_id_proposta": "2154455",
@@ -53918,7 +54253,7 @@
     {
       "numero": "988784",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "07/12/2026 11:14",
+      "coletado_em": "14/12/2026 10:20",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -53953,7 +54288,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 931.47,
+      "saldo_rendimentos": 955.55,
       "repasse_desembolsado": null,
       "_id_convenio": "1229936",
       "_id_proposta": "2156706",
@@ -53973,7 +54308,7 @@
     {
       "numero": "988634",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE BARRA DALCANTARA/PI",
-      "coletado_em": "07/12/2026 11:16",
+      "coletado_em": "14/12/2026 10:22",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54008,7 +54343,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 905.02,
+      "saldo_rendimentos": 929.04,
       "repasse_desembolsado": null,
       "_id_convenio": "1229519",
       "_id_proposta": "2156809",
@@ -54028,7 +54363,7 @@
     {
       "numero": "988972",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "07/12/2026 11:17",
+      "coletado_em": "14/12/2026 10:23",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54063,7 +54398,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 931.47,
+      "saldo_rendimentos": 955.55,
       "repasse_desembolsado": null,
       "_id_convenio": "1230293",
       "_id_proposta": "2157010",
@@ -54083,7 +54418,7 @@
     {
       "numero": "988779",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "07/12/2026 11:19",
+      "coletado_em": "14/12/2026 10:25",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54118,7 +54453,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 905.02,
+      "saldo_rendimentos": 929.04,
       "repasse_desembolsado": null,
       "_id_convenio": "1229927",
       "_id_proposta": "2157022",
@@ -54138,7 +54473,7 @@
     {
       "numero": "988901",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "07/12/2026 11:20",
+      "coletado_em": "14/12/2026 10:26",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54173,7 +54508,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 910.35,
+      "saldo_rendimentos": 934.38,
       "repasse_desembolsado": null,
       "_id_convenio": "1230211",
       "_id_proposta": "2157030",
@@ -54193,7 +54528,7 @@
     {
       "numero": "998329",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "07/12/2026 11:22",
+      "coletado_em": "14/12/2026 10:28",
       "valor_global": "R$ 500.000,00",
       "valor_repasse": "R$ 477.500,00",
       "valor_contrapartida": "R$ 22.500,00",
@@ -54228,7 +54563,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 609.19,
+      "saldo_rendimentos": 660.09,
       "repasse_desembolsado": null,
       "_id_convenio": "1266541",
       "_id_proposta": "2195574",
@@ -54248,7 +54583,7 @@
     {
       "numero": "999001",
       "objeto": "CONSTRUCAO DE PEQUENAS BARRAGENS NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "07/12/2026 11:24",
+      "coletado_em": "14/12/2026 10:29",
       "valor_global": "R$ 2.865.270,00",
       "valor_repasse": "R$ 2.859.270,00",
       "valor_contrapartida": "R$ 6.000,00",
@@ -54287,7 +54622,7 @@
     {
       "numero": "999050",
       "objeto": "CONSTRUCAO DE PASSAGEM MOLHADA NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "07/12/2026 11:25",
+      "coletado_em": "14/12/2026 10:31",
       "valor_global": "R$ 1.910.180,00",
       "valor_repasse": "R$ 1.906.180,00",
       "valor_contrapartida": "R$ 4.000,00",
@@ -54326,7 +54661,7 @@
     {
       "numero": "999010",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "07/12/2026 11:27",
+      "coletado_em": "14/12/2026 10:32",
       "valor_global": "R$ 2.865.270,00",
       "valor_repasse": "R$ 2.859.270,00",
       "valor_contrapartida": "R$ 6.000,00",
@@ -54365,7 +54700,7 @@
     {
       "numero": "999021",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "07/12/2026 11:28",
+      "coletado_em": "14/12/2026 10:34",
       "valor_global": "R$ 955.090,00",
       "valor_repasse": "R$ 953.090,00",
       "valor_contrapartida": "R$ 2.000,00",
@@ -54404,7 +54739,7 @@
     {
       "numero": "7AAALY",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "07/12/2026 11:30",
+      "coletado_em": "14/12/2026 10:35",
       "valor_global": "R$ 7.656.000,00",
       "valor_repasse": "R$ 7.640.000,00",
       "valor_contrapartida": "R$ 16.000,00",
@@ -54482,7 +54817,7 @@
     {
       "numero": "7AAFJY",
       "objeto": "Pavimentacao de vias publicas na zona urbana do municipio.",
-      "coletado_em": "07/12/2026 11:32",
+      "coletado_em": "14/12/2026 10:37",
       "valor_global": "R$ 500.000,00",
       "valor_repasse": "R$ 487.329,29",
       "valor_contrapartida": "R$ 12.670,71",
@@ -54501,7 +54836,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 63.15,
+      "saldo_rendimentos": 116.95,
       "repasse_desembolsado": {
         "previsto": 487329.29,
         "desembolsado": 24366.46,
@@ -54525,7 +54860,7 @@
     {
       "numero": "7AAFLM",
       "objeto": "Qualificacao Viaria com Implantacao de Eixo de Pedestres e Tratamento Urbanistico na Zona Urbana do Municipio.",
-      "coletado_em": "07/12/2026 11:33",
+      "coletado_em": "14/12/2026 10:39",
       "valor_global": "R$ 1.500.000,00",
       "valor_repasse": "R$ 1.461.987,85",
       "valor_contrapartida": "R$ 38.012,15",
@@ -54544,7 +54879,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 189.44,
+      "saldo_rendimentos": 350.86,
       "repasse_desembolsado": {
         "previsto": 1461987.85,
         "desembolsado": 73099.39,
@@ -54568,7 +54903,7 @@
     {
       "numero": "7AAFLN",
       "objeto": "Pavimentacao de vias publicas na zona urbana",
-      "coletado_em": "07/12/2026 11:35",
+      "coletado_em": "14/12/2026 10:40",
       "valor_global": "R$ 1.500.000,00",
       "valor_repasse": "R$ 1.461.987,85",
       "valor_contrapartida": "R$ 38.012,15",
@@ -54587,7 +54922,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 189.44,
+      "saldo_rendimentos": 350.86,
       "repasse_desembolsado": {
         "previsto": 1461987.85,
         "desembolsado": 73099.39,
@@ -55342,7 +55677,7 @@
       "aio": null
     }
   ],
-  "exec_atualizado_em": "07/12/2026 11:36",
+  "exec_atualizado_em": "14/12/2026 10:42",
   "historico_repasses": {
     "969555": {
       "objeto": "Construção e equipagem da Casa da Mulher Brasileira no Município de Parnaiba-PI",

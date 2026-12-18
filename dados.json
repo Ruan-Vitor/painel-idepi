@@ -56250,9 +56250,14 @@
           "data": "10/02/2026",
           "valor": "60.000,00",
           "tipo": "C"
+        },
+        {
+          "data": "17/12/2026",
+          "valor": "1.240.722,23",
+          "tipo": "F"
         }
       ],
-      "total_recebido": "60.000,00",
+      "total_recebido": "1.300.722,23",
       "ultimo_ingresso_federal": {}
     },
     "920090": {
@@ -58404,5 +58409,5 @@
       "ultimo_ingresso_federal": {}
     }
   },
-  "repasses_atualizado_em": "16/12/2026 08:48"
+  "repasses_atualizado_em": "18/12/2026 08:48"
 }

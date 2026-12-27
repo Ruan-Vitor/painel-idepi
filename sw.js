@@ -333,7 +333,8 @@
                  para baixo (v60 a v62, das 12:45 ate agora). */
 /* v73 - 27/12/2026 - Relacao de Pagamentos: resumo do mes e resumo a pagar
                  prontos para o WhatsApp, com escolha do que entra. */
-const VERSAO = 'idepi-v73';
+/* v74 - 27/12/2026 - Resumo a pagar: marcar ou desmarcar cada medicao. */
+const VERSAO = 'idepi-v74';
 const CACHE_SHELL = VERSAO + '-shell';
 const CACHE_PAGS  = VERSAO + '-paginas';
 

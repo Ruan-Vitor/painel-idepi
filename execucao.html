@@ -77,9 +77,9 @@
 /* Bloco esquerdo: teto do contrato */
 .vs-teto{background:linear-gradient(135deg,#0f2550 0%,#102a50 100%);border:1.5px solid rgba(255,255,255,.1);border-radius:12px;padding:18px 26px;color:#fff;display:flex;flex-direction:column;justify-content:center;min-width:220px}
 .vs-teto::before{content:'';position:absolute;right:-16px;bottom:-16px;width:80px;height:80px;border-radius:50%;background:rgba(255,255,255,.05)}
-.vs-teto-label{font-size:9px;font-weight:700;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.vs-teto-label{font-size:10px;font-weight:700;color:rgba(255,255,255,.66);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
 .vs-teto-val{font-family:'Sora',sans-serif;font-size:22px;font-weight:800;color:#fff;line-height:1;margin-bottom:4px}
-.vs-teto-sub{font-size:9.5px;color:rgba(255,255,255,.35);line-height:1.5}
+.vs-teto-sub{font-size:10px;color:rgba(255,255,255,.66);line-height:1.5}
 .vs-teto-empresa{font-size:10px;color:rgba(255,255,255,.55);margin-top:6px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}
 /* Bloco direito: 3 colunas de execução */
 .vs-exec-grid{background:linear-gradient(120deg,#0a3a28 0%,#0a2a1a 50%,#0f2550 100%);border:1.5px solid rgba(255,255,255,.08);border-radius:12px;display:grid;grid-template-columns:repeat(3,1fr);color:#fff}
@@ -87,13 +87,13 @@
 /* Cada coluna de execução */
 .vs-ecol{padding:14px 18px;border-right:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:0}
 .vs-ecol:last-child{border-right:none}
-.vs-ecol-header{font-size:9px;font-weight:700;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.8px;margin-bottom:2px;display:flex;align-items:center;gap:5px}
-.vs-ecol-header i{font-size:8px;opacity:.6}
+.vs-ecol-header{font-size:10px;font-weight:700;color:rgba(255,255,255,.66);text-transform:uppercase;letter-spacing:.8px;margin-bottom:2px;display:flex;align-items:center;gap:5px}
+.vs-ecol-header i{font-size:10px;opacity:.6}
 .vs-ecol-pago{font-family:'Sora',sans-serif;font-size:15px;font-weight:800;color:#4ade80;line-height:1.1;margin-bottom:2px}
 .vs-ecol-pago.v-blue{color:#93c5fd}
 .vs-ecol-pago.v-purple{color:#c4b5fd}
 .vs-ecol-divider{width:100%;height:1px;background:rgba(255,255,255,.07);margin:6px 0}
-.vs-ecol-saldo-lbl{font-size:8.5px;color:rgba(255,255,255,.35);text-transform:uppercase;letter-spacing:.6px;margin-bottom:2px}
+.vs-ecol-saldo-lbl{font-size:10px;color:rgba(255,255,255,.66);text-transform:uppercase;letter-spacing:.6px;margin-bottom:2px}
 .vs-ecol-saldo{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:rgba(255,255,255,.65);line-height:1}
 .vs-ecol-saldo.v-amber{color:#fbbf24}
 .vs-ecol-bar{height:3px;border-radius:99px;background:rgba(255,255,255,.1);margin-top:8px;clip-path:inset(0 0 0 0 round 99px)}
@@ -104,18 +104,18 @@
 .vs-item{padding:0 18px;border-right:1px solid rgba(255,255,255,.12)}
 .vs-item:first-child{padding-left:0}
 .vs-item:last-child{border-right:none}
-.vs-label{font-size:9.5px;font-weight:700;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.7px;margin-bottom:5px}
+.vs-label{font-size:10px;font-weight:700;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.7px;margin-bottom:5px}
 .vs-val{font-family:'Sora',sans-serif;font-size:17px;font-weight:800;color:#fff;line-height:1;margin-bottom:3px}
 .vs-val.v-green{color:#4ade80}
 .vs-val.v-amber{color:#fbbf24}
 .vs-val.v-red{color:#f87171}
-.vs-sub{font-size:9px;color:rgba(255,255,255,.35);line-height:1.4}
-.vs-label{font-size:9.5px;font-weight:700;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.7px;margin-bottom:5px}
+.vs-sub{font-size:10px;color:rgba(255,255,255,.66);line-height:1.4}
+.vs-label{font-size:10px;font-weight:700;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.7px;margin-bottom:5px}
 .vs-val{font-family:'Sora',sans-serif;font-size:17px;font-weight:800;color:#fff;line-height:1;margin-bottom:3px}
 .vs-val.v-green{color:#4ade80}
 .vs-val.v-amber{color:#fbbf24}
 .vs-val.v-red{color:#f87171}
-.vs-sub{font-size:9px;color:rgba(255,255,255,.35);line-height:1.4}
+.vs-sub{font-size:10px;color:rgba(255,255,255,.66);line-height:1.4}
 
 /* ── PROGRESS CARDS ROW ── */
 .prog-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex-shrink:0}
@@ -141,7 +141,7 @@
 .ateste-body{}
 .ateste-title{font-size:11.5px;font-weight:700;color:var(--text);margin-bottom:2px}
 .ateste-sub{font-size:10px;color:var(--muted);line-height:1.4}
-.ateste-badge{display:inline-flex;align-items:center;gap:4px;font-size:9.5px;font-weight:700;padding:2px 7px;border-radius:10px;border:1px solid;margin-top:4px}
+.ateste-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;padding:2px 7px;border-radius:10px;border:1px solid;margin-top:4px}
 .ateste-badge.ok{background:#f0fdf4;color:#16a34a;border-color:#86efac}
 .ateste-badge.pend{background:#fffbeb;color:#b45309;border-color:#fcd34d}
 .ateste-badge.na{background:#f8fafc;color:#64748b;border-color:#cbd5e1}
@@ -154,7 +154,7 @@
 .cc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
 .cc-item{padding:14px 18px;border-right:1px solid var(--border)}
 .cc-item:last-child{border-right:none}
-.cc-lbl{font-size:9.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin-bottom:4px}
+.cc-lbl{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin-bottom:4px}
 .cc-val{font-size:13px;font-weight:700;color:var(--text)}
 .cc-val.mono{font-family:'IBM Plex Mono',monospace;color:var(--accent)}
 
@@ -168,7 +168,7 @@
 .tbl-scroll{overflow-x:auto;overflow-y:auto;flex:1;border-radius:0 0 11px 11px}
 table{width:100%;border-collapse:collapse;font-size:12.5px}
 thead tr{background:var(--surface2);position:sticky;top:0;z-index:2}
-th{padding:9px 14px;text-align:left;font-size:9.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;border-bottom:1px solid var(--border);white-space:nowrap}
+th{padding:9px 14px;text-align:left;font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;border-bottom:1px solid var(--border);white-space:nowrap}
 td{padding:9px 14px;border-bottom:1px solid #f3f6fb;vertical-align:middle}
 tr:last-child td{border-bottom:none}
 tbody tr:hover td{background:#f5f9ff}
@@ -383,7 +383,7 @@ tbody tr:hover td{background:#f5f9ff}
 
     <!-- INSTRUMENT SELECTOR -->
     <div class="inst-bar">
-      <span class="inst-label"><i class="fa-solid fa-filter" style="font-size:9px;margin-right:3px"></i>Instrumento</span>
+      <span class="inst-label"><i class="fa-solid fa-filter" style="font-size:10px;margin-right:3px"></i>Instrumento</span>
       <div class="inst-list-wrap" id="instListWrap">
         <div class="inst-list-trigger" id="instTrigger" onclick="toggleInstDropdown()">
           <i class="fa-solid fa-file-contract" style="font-size:10px;flex-shrink:0"></i>
@@ -476,12 +476,12 @@ tbody tr:hover td{background:#f5f9ff}
 
         <!-- BLOCO ESQUERDO: Teto do Contrato -->
         <div class="vs-teto" id="vs-teto-bloco">
-          <div class="vs-teto-label"><i class="fa-solid fa-file-contract" style="font-size:8px;margin-right:4px"></i>Valor do Contrato</div>
+          <div class="vs-teto-label"><i class="fa-solid fa-file-contract" style="font-size:10px;margin-right:4px"></i>Valor do Contrato</div>
           <div class="vs-teto-val" id="vs-contrato-valor">—</div>
-          <div id="vs-contrato-pago-linha" style="font-size:9px;color:rgba(255,255,255,.45);margin-top:3px">
+          <div id="vs-contrato-pago-linha" style="font-size:10px;color:rgba(255,255,255,.66);margin-top:3px">
             pago: <span id="vs-contrato-pago" style="color:rgba(255,255,255,.75)">—</span>
           </div>
-          <div id="vs-contrato-saldo-linha" style="font-size:9px;color:rgba(255,255,255,.35);margin-top:1px">
+          <div id="vs-contrato-saldo-linha" style="font-size:10px;color:rgba(255,255,255,.66);margin-top:1px">
             saldo: <span id="vs-contrato-saldo" style="color:var(--amber)">—</span>
           </div>
           <div class="vs-teto-sub" style="margin-top:4px">Teto máximo de pagamento aprovado</div>
@@ -494,15 +494,15 @@ tbody tr:hover td{background:#f5f9ff}
           <!-- Coluna 1: Repasse Federal -->
           <div class="vs-ecol">
             <div class="vs-ecol-header"><i class="fa-solid fa-landmark"></i>Repasse Federal</div>
-            <div style="font-size:8.5px;color:rgba(255,255,255,.3);margin-bottom:6px" id="vs-rep-total-sub">Recursos do concedente</div>
+            <div style="font-size:10px;color:rgba(255,255,255,.66);margin-bottom:6px" id="vs-rep-total-sub">Recursos do concedente</div>
             <div class="vs-ecol-pago" id="vs-rep-pago">—</div>
-            <div style="font-size:9px;color:rgba(255,255,255,.3);margin-bottom:2px">pago de <span id="vs-rep-total" style="color:rgba(255,255,255,.55)">—</span></div>
+            <div style="font-size:10px;color:rgba(255,255,255,.66);margin-bottom:2px">pago de <span id="vs-rep-total" style="color:rgba(255,255,255,.55)">—</span></div>
             <!-- linha de recebido real (OBs GERCOMP) -->
-            <div id="vs-rep-recebido-row" style="display:none;font-size:8.5px;margin-bottom:4px">
-              <span style="color:rgba(255,255,255,.3)">recebido </span>
+            <div id="vs-rep-recebido-row" style="display:none;font-size:10px;margin-bottom:4px">
+              <span style="color:rgba(255,255,255,.66)">recebido </span>
               <span id="vs-rep-recebido" style="color:#4ade80;font-weight:600">—</span>
-              <span style="color:rgba(255,255,255,.25)"> de </span>
-              <span id="vs-rep-previsto" style="color:rgba(255,255,255,.4)">—</span>
+              <span style="color:rgba(255,255,255,.66)"> de </span>
+              <span id="vs-rep-previsto" style="color:rgba(255,255,255,.66)">—</span>
               <span id="vs-rep-parcial-badge" style="display:none;margin-left:4px;background:#92400e;color:#fcd34d;font-size:7.5px;font-weight:700;padding:1px 5px;border-radius:6px;vertical-align:middle">PARCIAL</span>
             </div>
             <div class="vs-ecol-divider"></div>
@@ -510,8 +510,8 @@ tbody tr:hover td{background:#f5f9ff}
             <div class="vs-ecol-saldo v-amber" id="vs-rep-saldo">—</div>
             <!-- saldo previsto separado — só aparece quando repasse_desembolsado disponível -->
             <div id="vs-rep-saldo-prev-row" style="display:none;margin-top:4px">
-              <div style="font-size:8px;color:rgba(255,255,255,.3);margin-bottom:1px">Saldo previsto (previsto − pago)</div>
-              <div style="font-size:11px;font-weight:600;color:rgba(255,255,255,.45);font-family:'IBM Plex Mono',monospace" id="vs-rep-saldo-prev">—</div>
+              <div style="font-size:10px;color:rgba(255,255,255,.66);margin-bottom:1px">Saldo previsto (previsto − pago)</div>
+              <div style="font-size:11px;font-weight:600;color:rgba(255,255,255,.66);font-family:'IBM Plex Mono',monospace" id="vs-rep-saldo-prev">—</div>
             </div>
             <div class="vs-ecol-bar" style="margin-top:6px"><div class="vs-ecol-bar-fill bf-rep" id="vs-rep-bar" style="width:0%"></div></div>
           </div>
@@ -519,16 +519,16 @@ tbody tr:hover td{background:#f5f9ff}
           <!-- Coluna 2: Contrapartida -->
           <div class="vs-ecol">
             <div class="vs-ecol-header"><i class="fa-solid fa-building-columns"></i>Contrapartida</div>
-            <div style="font-size:8.5px;color:rgba(255,255,255,.3);margin-bottom:6px">Recursos do convenente</div>
+            <div style="font-size:10px;color:rgba(255,255,255,.66);margin-bottom:6px">Recursos do convenente</div>
             <div class="vs-ecol-pago v-blue" id="vs-cp-pago">—</div>
-            <div style="font-size:9px;color:rgba(255,255,255,.3);margin-bottom:4px">pago de <span id="vs-cp-total" style="color:rgba(255,255,255,.55)">—</span></div>
+            <div style="font-size:10px;color:rgba(255,255,255,.66);margin-bottom:4px">pago de <span id="vs-cp-total" style="color:rgba(255,255,255,.55)">—</span></div>
             <div class="vs-ecol-divider"></div>
             <div class="vs-ecol-saldo-lbl">Saldo disponível</div>
             <div class="vs-ecol-saldo v-amber" id="vs-cp-saldo">—</div>
             <div id="vs-cp-dep-row" style="display:none;margin-top:4px">
-              <div style="font-size:8.5px;color:rgba(255,255,255,.3)">depositado</div>
+              <div style="font-size:10px;color:rgba(255,255,255,.66)">depositado</div>
               <div style="font-size:11px;font-weight:600;color:rgba(255,255,255,.55);font-family:'IBM Plex Mono',monospace" id="vs-cp-dep">—</div>
-              <div style="font-size:8.5px;color:var(--amber);margin-top:1px" id="vs-cp-falta">—</div>
+              <div style="font-size:10px;color:var(--amber);margin-top:1px" id="vs-cp-falta">—</div>
             </div>
             <div class="vs-ecol-bar"><div class="vs-ecol-bar-fill bf-cp" id="vs-cp-bar" style="width:0%"></div></div>
           </div>
@@ -536,17 +536,17 @@ tbody tr:hover td{background:#f5f9ff}
           <!-- Coluna 3: Rendimentos -->
           <div class="vs-ecol">
             <div class="vs-ecol-header"><i class="fa-solid fa-chart-line"></i>Rendimentos</div>
-            <div style="font-size:8.5px;color:rgba(255,255,255,.3);margin-bottom:6px">Rendimento de aplicação</div>
+            <div style="font-size:10px;color:rgba(255,255,255,.66);margin-bottom:6px">Rendimento de aplicação</div>
             <div class="vs-ecol-pago v-purple" id="vs-rend-lib">—</div>
-            <div style="font-size:9px;color:rgba(255,255,255,.3);margin-bottom:4px" id="vs-rend-lib-lbl">liberado para uso</div>
+            <div style="font-size:10px;color:rgba(255,255,255,.66);margin-bottom:4px" id="vs-rend-lib-lbl">liberado para uso</div>
             <div class="vs-ecol-divider"></div>
             <div class="vs-ecol-saldo-lbl">Disponível em conta</div>
             <div class="vs-ecol-saldo" id="vs-rend-saldo">—</div>
             <div id="vs-rend-aguarda-row" style="display:none;margin-top:4px">
-              <div style="font-size:8.5px;color:rgba(255,255,255,.3)">aguardando o concedente</div>
+              <div style="font-size:10px;color:rgba(255,255,255,.66)">aguardando o concedente</div>
               <div style="font-size:11px;font-weight:600;color:var(--amber);font-family:'IBM Plex Mono',monospace" id="vs-rend-aguarda">—</div>
             </div>
-            <div style="font-size:8.5px;color:rgba(255,255,255,.3);margin-top:3px" id="vs-rend-total">—</div>
+            <div style="font-size:10px;color:rgba(255,255,255,.66);margin-top:3px" id="vs-rend-total">—</div>
             <div class="vs-ecol-bar"><div class="vs-ecol-bar-fill bf-rend" id="vs-rend-bar" style="width:100%"></div></div>
           </div>
 
@@ -1148,7 +1148,7 @@ function avisarSemExecucao(numero){
   if(alvo){
     alvo.innerHTML =
       '<span class="inst-chip" style="background:#fef3c7;color:#92400e;border-color:#fcd34d">' +
-      '<i class="fa-solid fa-triangle-exclamation" style="font-size:9px"></i> ' +
+      '<i class="fa-solid fa-triangle-exclamation" style="font-size:10px"></i> ' +
       'Sem execução financeira coletada — os dados abaixo vêm do cadastro</span>';
   }
   var n = document.getElementById("inst-nome-num");
@@ -1222,11 +1222,11 @@ function renderInstrumento(){
 
   /* Chips */
   var meta = [];
-  if(c.situacao || c.situacao_tgov) meta.push('<span class="inst-chip ic-exec"><i class="fa-solid fa-circle-play" style="font-size:8px"></i> '+sanitize(c.situacao||c.situacao_tgov)+'</span>');
-  if(c.tipo_instrumento) meta.push('<span class="inst-chip ic-tipo"><i class="fa-solid fa-file-contract" style="font-size:8px"></i> '+sanitize(c.tipo_instrumento)+'</span>');
-  if(c.ano) meta.push('<span class="inst-chip ic-ano"><i class="fa-solid fa-calendar" style="font-size:8px"></i> '+sanitize(c.ano)+'</span>');
-  if(c.regime_simplificado) meta.push('<span class="inst-chip ic-simp"><i class="fa-solid fa-bolt" style="font-size:8px"></i> Regime Simplificado</span>');
-  if(c.mandataria) meta.push('<span class="inst-chip ic-mandataria"><i class="fa-solid fa-building-columns" style="font-size:8px"></i> '+sanitize(c.mandataria)+'</span>');
+  if(c.situacao || c.situacao_tgov) meta.push('<span class="inst-chip ic-exec"><i class="fa-solid fa-circle-play" style="font-size:10px"></i> '+sanitize(c.situacao||c.situacao_tgov)+'</span>');
+  if(c.tipo_instrumento) meta.push('<span class="inst-chip ic-tipo"><i class="fa-solid fa-file-contract" style="font-size:10px"></i> '+sanitize(c.tipo_instrumento)+'</span>');
+  if(c.ano) meta.push('<span class="inst-chip ic-ano"><i class="fa-solid fa-calendar" style="font-size:10px"></i> '+sanitize(c.ano)+'</span>');
+  if(c.regime_simplificado) meta.push('<span class="inst-chip ic-simp"><i class="fa-solid fa-bolt" style="font-size:10px"></i> Regime Simplificado</span>');
+  if(c.mandataria) meta.push('<span class="inst-chip ic-mandataria"><i class="fa-solid fa-building-columns" style="font-size:10px"></i> '+sanitize(c.mandataria)+'</span>');
 
   /* SEI e Fiscal não vêm da coleta de execução — são colunas manuais da
      planilha de vigências, trazidas pelo exec_index. Sem eles era preciso
@@ -1248,14 +1248,14 @@ function renderInstrumento(){
   if(_conc.sigla || _conc.nome)
     meta.push('<span class="inst-chip ic-conc" title="Órgão concedente'+
       (_conc.nome ? ' — '+sanitize(_conc.nome) : '')+'">'+
-      '<i class="fa-solid fa-landmark" style="font-size:8px"></i> '+
+      '<i class="fa-solid fa-landmark" style="font-size:10px"></i> '+
       sanitize(_conc.sigla || _conc.nome)+'</span>');
   if(IDEPI.isPAC(c))
     meta.push('<span class="inst-chip ic-pac" title="Novo PAC — Termo de '+
       'Compromisso, firmado direto com o ministério, sem mandatária">'+
-      '<i class="fa-solid fa-star" style="font-size:8px"></i> Novo PAC</span>');
-  if(_sei)    meta.push('<span class="inst-chip ic-sei" title="Processo SEI"><i class="fa-solid fa-folder-open" style="font-size:8px"></i> '+sanitize(_sei)+'</span>');
-  if(_fiscal) meta.push('<span class="inst-chip ic-fiscal" title="Fiscal responsável"><i class="fa-solid fa-user" style="font-size:8px"></i> '+sanitize(_fiscal)+'</span>');
+      '<i class="fa-solid fa-star" style="font-size:10px"></i> Novo PAC</span>');
+  if(_sei)    meta.push('<span class="inst-chip ic-sei" title="Processo SEI"><i class="fa-solid fa-folder-open" style="font-size:10px"></i> '+sanitize(_sei)+'</span>');
+  if(_fiscal) meta.push('<span class="inst-chip ic-fiscal" title="Fiscal responsável"><i class="fa-solid fa-user" style="font-size:10px"></i> '+sanitize(_fiscal)+'</span>');
   document.getElementById("instMeta").innerHTML = meta.join("");
 
   /* Valores */
@@ -1691,13 +1691,13 @@ function renderAteste(c){
     html +=   '<div class="ateste-body">';
     html +=     '<div class="ateste-title">Ateste do Convenente (IDEPI)</div>';
     html +=     '<div class="ateste-sub">Instrumento antigo — aba de medições não disponível no Transferegov</div>';
-    html +=     '<span class="ateste-badge na"><i class="fa-solid fa-ban" style="font-size:8px"></i> Não aplicável</span>';
+    html +=     '<span class="ateste-badge na"><i class="fa-solid fa-ban" style="font-size:10px"></i> Não aplicável</span>';
   } else {
     html +=   '<div class="ateste-icon '+(c.ateste_convenente?"ok":"pend")+'"><i class="fa-solid '+(c.ateste_convenente?"fa-check":"fa-clock")+'"></i></div>';
     html +=   '<div class="ateste-body">';
     html +=     '<div class="ateste-title">Ateste do Convenente (IDEPI)</div>';
     html +=     '<div class="ateste-sub">Responsável por atestar a execução física das medições</div>';
-    html +=     '<span class="ateste-badge '+(c.ateste_convenente?"ok":"pend")+'">'+(c.ateste_convenente?"<i class='fa-solid fa-check' style='font-size:8px'></i> Atestado":"<i class='fa-solid fa-clock' style='font-size:8px'></i> Pendente")+'</span>';
+    html +=     '<span class="ateste-badge '+(c.ateste_convenente?"ok":"pend")+'">'+(c.ateste_convenente?"<i class='fa-solid fa-check' style='font-size:10px'></i> Atestado":"<i class='fa-solid fa-clock' style='font-size:10px'></i> Pendente")+'</span>';
   }
   html +=   '</div>';
   html += '</div>';
@@ -1709,13 +1709,13 @@ function renderAteste(c){
     html +=   '<div class="ateste-body">';
     html +=     '<div class="ateste-title">Ateste do Concedente</div>';
     html +=     '<div class="ateste-sub">Instrumento antigo — aba de medições não disponível no Transferegov</div>';
-    html +=     '<span class="ateste-badge na"><i class="fa-solid fa-ban" style="font-size:8px"></i> Não aplicável</span>';
+    html +=     '<span class="ateste-badge na"><i class="fa-solid fa-ban" style="font-size:10px"></i> Não aplicável</span>';
   } else {
     html +=   '<div class="ateste-icon '+(c.ateste_concedente?"ok":"pend")+'"><i class="fa-solid '+(c.ateste_concedente?"fa-check":"fa-clock")+'"></i></div>';
     html +=   '<div class="ateste-body">';
     html +=     '<div class="ateste-title">Ateste do Concedente</div>';
     html +=     '<div class="ateste-sub">'+(c.regime_simplificado?"Regime Simplificado — ateste ocorre na prestação de contas final, não a cada medição":"Responsável pela validação final das medições")+'</div>';
-    html +=     '<span class="ateste-badge '+(c.ateste_concedente?"ok":(c.regime_simplificado?"na":"pend"))+'">'+(c.ateste_concedente?"<i class='fa-solid fa-check' style='font-size:8px'></i> Atestado":(c.regime_simplificado?"<i class='fa-solid fa-bolt' style='font-size:8px'></i> Aguardando PC Final":"<i class='fa-solid fa-clock' style='font-size:8px'></i> Pendente"))+'</span>';
+    html +=     '<span class="ateste-badge '+(c.ateste_concedente?"ok":(c.regime_simplificado?"na":"pend"))+'">'+(c.ateste_concedente?"<i class='fa-solid fa-check' style='font-size:10px'></i> Atestado":(c.regime_simplificado?"<i class='fa-solid fa-bolt' style='font-size:10px'></i> Aguardando PC Final":"<i class='fa-solid fa-clock' style='font-size:10px'></i> Pendente"))+'</span>';
   }
   html +=   '</div>';
   html += '</div>';
@@ -1807,7 +1807,7 @@ function renderContrato(c){
            + fmt(ct.valor)+'</div>';
     return '<div class="cc-lbl">Pago a esta empresa</div>'
          + '<div class="cc-val" style="font-size:'+px+'px">'+fmt(ct.inf_total)+'</div>'
-         + '<div style="font-size:9.5px;color:var(--muted);margin-top:2px">'
+         + '<div style="font-size:10px;color:var(--muted);margin-top:2px">'
          + 'soma do que saiu · não é o valor do contrato</div>';
   }
 
@@ -1818,7 +1818,7 @@ function renderContrato(c){
     var _r = ct.inf_de === 'notas fiscais' ? 'Período das notas' : 'Período dos pagamentos';
     return '<div class="cc-lbl">'+_r+'</div><div class="cc-val" style="font-size:11px">'
          + sanitize(ct.inf_periodo || "—")+'</div>'
-         + '<div style="font-size:9.5px;color:var(--muted);margin-top:2px">'
+         + '<div style="font-size:10px;color:var(--muted);margin-top:2px">'
          + 'a vigência do contrato não está no módulo</div>';
   }
 
@@ -1836,11 +1836,11 @@ function renderContrato(c){
 
   function _sitBadge(sit){
     var s = (sit||"").toLowerCase();
-    return s.includes("conclu")  ? '<span class="b b-green" style="font-size:9px">Concluído</span>'
-         : s.includes("rescind") ? '<span class="b b-red" style="font-size:9px">Rescindido</span>'
+    return s.includes("conclu")  ? '<span class="b b-green" style="font-size:10px">Concluído</span>'
+         : s.includes("rescind") ? '<span class="b b-red" style="font-size:10px">Rescindido</span>'
          : s.includes("ativo")||s.includes("vigente")||sit===""
-                                 ? '<span class="b b-blue" style="font-size:9px">Ativo</span>'
-         : sit ? '<span class="b b-slate" style="font-size:9px">'+sanitize(sit)+'</span>'
+                                 ? '<span class="b b-blue" style="font-size:10px">Ativo</span>'
+         : sit ? '<span class="b b-slate" style="font-size:10px">'+sanitize(sit)+'</span>'
          : "";
   }
 

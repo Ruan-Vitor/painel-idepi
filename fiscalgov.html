@@ -60,7 +60,7 @@
 
 @media (max-width: 480px) {
   .pg-title { font-size:14px; gap:6px; }
-  .banner-formula { font-size:9px; }
+  .banner-formula { font-size:10px; }
 }
 
 /* ── BANNER ── */
@@ -81,9 +81,9 @@
 .kpi.k-ok   {border-top-color:#22c55e}
 .kpi.k-nok  {border-top-color:#ef4444}
 .kpi.k-pct  {border-top-color:#f59e0b}
-.kpi-label{font-size:9.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin-bottom:5px}
+.kpi-label{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin-bottom:5px}
 .kpi-val{font-family:'Sora',sans-serif;font-size:28px;font-weight:800;color:var(--text);line-height:1}
-.kpi-desc{font-size:10px;color:#b0bbc8;margin-top:4px;line-height:1.4}
+.kpi-desc{font-size:10px;color:#66758a;margin-top:4px;line-height:1.4}
 .kpi.k-ok .kpi-val{color:var(--green)}
 .kpi.k-nok .kpi-val{color:var(--red)}
 .kpi.k-pct .kpi-val{color:var(--amber)}
@@ -174,7 +174,7 @@
 .fchip:hover{opacity:.8}
 .fchip.sel{box-shadow:0 0 0 2px currentColor}
 /* FIX: contador de itens no chip */
-.fchip-cnt{font-weight:400;opacity:.7;margin-left:3px;font-size:9.5px}
+.fchip-cnt{font-weight:400;opacity:.7;margin-left:3px;font-size:10px}
 
 .srch{display:flex;align-items:center;gap:8px;padding:7px 16px;border-bottom:1px solid var(--border);background:#fafbfd;flex-shrink:0}
 .srch i{color:var(--muted);font-size:12px}
@@ -184,7 +184,7 @@
 .tbl-scroll{overflow:auto;flex:1}
 table{width:100%;border-collapse:collapse;font-size:12.5px}
 thead tr{background:var(--surface2);position:sticky;top:0;z-index:2}
-th{padding:9px 14px;text-align:left;font-size:9.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;border-bottom:1px solid var(--border);white-space:nowrap}
+th{padding:9px 14px;text-align:left;font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;border-bottom:1px solid var(--border);white-space:nowrap}
 td{padding:9px 14px;border-bottom:1px solid #f3f6fb;vertical-align:middle}
 tr:last-child td{border-bottom:none}
 tbody tr:hover td{background:#f5f9ff}
@@ -208,7 +208,7 @@ tbody tr:hover td{background:#f5f9ff}
   display:inline-flex;align-items:center;gap:5px;
 }
 .num-cell:hover{text-decoration:underline;color:#2563eb}
-.num-cell .copy-icon{font-size:9px;color:#94a3b8;opacity:0;transition:opacity .15s}
+.num-cell .copy-icon{font-size:10px;color:#94a3b8;opacity:0;transition:opacity .15s}
 .num-cell:hover .copy-icon{opacity:1}
 /* Toast de cópia */
 .copy-toast{
@@ -537,7 +537,7 @@ function renderizar() {
 
     /* A data da última foto aparece sempre que existe, inclusive para quem
        não é apto: pelo critério oficial, todo vigente conta. */
-    var dataFoto = r.ultima_foto ? '<div style="font-size:9.5px;color:#64748b;margin-top:2px">última ' + IDEPI.esc(r.ultima_foto) + '</div>' : '';
+    var dataFoto = r.ultima_foto ? '<div style="font-size:10px;color:#64748b;margin-top:2px">última ' + IDEPI.esc(r.ultima_foto) + '</div>' : '';
     var fotoBadge = r._foto
       ? (r._desat
           ? '<span class="b b-desat"><i class="fa-solid fa-hourglass-end"></i> Desatualizada (' + r._diasFoto + 'd)</span>'
@@ -573,9 +573,9 @@ function renderizar() {
             esc(num) + "\")'></i></span></td>";
     html += "<td class='celula-destaque'><div class='obj-cell txt-exp'>"+esc(obj)+
             (r.situacao_tgov && r.situacao_tgov !== "—" && r.situacao_tgov !== "" ?
-              "<div style='font-size:9px;color:#64748b;margin-top:2px;'><i class='fa-solid fa-arrow-right-to-bracket' style='font-size:8px;'></i> Tgov: "+esc(r.situacao_tgov)+"</div>" : "") +
+              "<div style='font-size:10px;color:#64748b;margin-top:2px;'><i class='fa-solid fa-arrow-right-to-bracket' style='font-size:10px;'></i> Tgov: "+esc(r.situacao_tgov)+"</div>" : "") +
             "</div></td>";
-    html += "<td style='white-space:nowrap;font-size:11.5px;color:#3a4a5c'>"+(r.fiscal ? esc(r.fiscal) : '<span style="color:#b0bbc8">—</span>')+"</td>";
+    html += "<td style='white-space:nowrap;font-size:11.5px;color:#3a4a5c'>"+(r.fiscal ? esc(r.fiscal) : '<span style="color:#66758a">—</span>')+"</td>";
     html += "<td style='white-space:nowrap;color:#5a6a82;font-size:11.5px'>"+esc(vigFmt)+"</td>";
     html += "<td>"+vigBadge(r._st, r._dias)+"</td>";
     html += "<td>"+medBadge+"</td>";

@@ -45,7 +45,7 @@
 .rs-card.r-lq{border-top-color:#3b82f6}
 .rs-num{font-family:'Sora',sans-serif;font-size:24px;font-weight:800;color:var(--text);line-height:1.1;margin-bottom:4px}
 .rs-lbl{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px}
-.rs-desc{font-size:10px;color:#b0bbc8;line-height:1.4}
+.rs-desc{font-size:10px;color:#66758a;line-height:1.4}
 
 /* ── CARTÃO DA LISTA ── */
 .pg-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;flex-shrink:0}
@@ -75,8 +75,8 @@
   font-family:'IBM Plex Mono',ui-monospace,monospace}
 .pg-val{text-align:right;line-height:1.5}
 .pg-liq{font-weight:800;font-family:'Sora',sans-serif;font-size:12.5px;color:var(--text)}
-.pg-bruto{color:var(--muted);font-size:9.5px}
-.pg-tag{display:inline-block;font-size:9px;font-weight:700;padding:1px 6px;border-radius:9px;
+.pg-bruto{color:var(--muted);font-size:10px}
+.pg-tag{display:inline-block;font-size:10px;font-weight:700;padding:1px 6px;border-radius:9px;
   border:1px solid;margin-left:6px;white-space:nowrap}
 .pg-tag.ag{background:#fff7ed;color:#9a3412;border-color:#fdba74}
 .pg-tag.pc{background:#f0fdf4;color:#166534;border-color:#86efac}
@@ -108,7 +108,7 @@
 .emp-corpo{overflow-y:auto}
 .emp-sec{padding:11px 15px;border-top:1px solid var(--border)}
 .emp-sec:first-child{border-top:none}
-.emp-tit{font-size:9.5px;font-weight:700;color:var(--muted);text-transform:uppercase;
+.emp-tit{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;
   letter-spacing:.6px;margin-bottom:7px}
 .emp-forte{font-family:'Sora',sans-serif;font-size:13px;font-weight:700;color:var(--text)}
 .emp-nota{font-size:10.5px;color:var(--muted);margin-top:3px}
@@ -129,9 +129,9 @@
 .emp-tip{position:fixed;z-index:601;max-width:290px;pointer-events:none;
   background:#0b1527;color:#eef3fa;border-radius:8px;padding:7px 10px;
   font-size:10.5px;line-height:1.45;box-shadow:0 8px 22px rgba(11,21,39,.34)}
-.emp-tip b{display:block;color:#9db7de;font-size:9px;text-transform:uppercase;
+.emp-tip b{display:block;color:#9db7de;font-size:10px;text-transform:uppercase;
   letter-spacing:.5px;margin-bottom:2px}
-.emp-obra{display:none;grid-column:1/-1;color:var(--muted);font-size:9.5px;
+.emp-obra{display:none;grid-column:1/-1;color:var(--muted);font-size:10px;
   margin-top:1px}
 @media (hover:none){
   .emp-obra{display:block}
@@ -141,7 +141,7 @@
 }
 
 .emp-rod{padding:9px 15px;border-top:1px solid var(--border);background:var(--surface2);
-  font-size:9.5px;color:var(--muted);display:flex;gap:9px;align-items:center;
+  font-size:10px;color:var(--muted);display:flex;gap:9px;align-items:center;
   justify-content:space-between;flex-wrap:wrap}
 .emp-btn{background:var(--accent);color:#fff;border:none;border-radius:7px;
   padding:5px 10px;font:inherit;font-size:10px;font-weight:700;cursor:pointer;white-space:nowrap}
@@ -170,15 +170,15 @@
 .mes-item:last-child{border-bottom:none}
 .mes-item.atual{background:#f0f9ff}
 .mes-rot{font-weight:700;color:var(--text);text-transform:capitalize}
-.mes-rot small{display:block;font-weight:500;color:var(--muted);font-size:9.5px;text-transform:none}
+.mes-rot small{display:block;font-weight:500;color:var(--muted);font-size:10px;text-transform:none}
 .mes-track{background:#eef2f7;border-radius:99px;height:16px;overflow:hidden;position:relative}
 .mes-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,#1a3a6e,#3b82f6)}
 .mes-fill.liq{background:linear-gradient(90deg,#0d6e4a,#22c55e);margin-top:-16px;opacity:.85}
 .mes-val{text-align:right;font-family:'Sora',sans-serif;font-weight:700;font-size:11.5px;color:var(--text)}
-.mes-val small{display:block;font-family:'DM Sans',sans-serif;font-weight:500;color:var(--muted);font-size:9.5px}
+.mes-val small{display:block;font-family:'DM Sans',sans-serif;font-weight:500;color:var(--muted);font-size:10px}
 .mes-cab{display:grid;grid-template-columns:120px minmax(0,1fr) 150px 150px;gap:12px;
   padding:7px 20px;background:var(--surface2);border-bottom:1px solid var(--border);
-  font-size:9.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+  font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
 .mes-cab div:nth-child(3),.mes-cab div:nth-child(4){text-align:right}
 
 @media (max-width:900px){
@@ -190,6 +190,34 @@
   .mes-item .mes-track{grid-column:1/-1}
   .mes-val{text-align:left}
 }
+
+/* ── TRÊS JEITOS DE VER (27/12/2026) ── a lista em cartões não era usada: o
+   setor voltava para a planilha. Agora é tabela, com a fila primeiro. */
+.pv-seg{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden}
+.pv-seg button{border:0;background:var(--surface);padding:9px 15px;font:600 12.5px 'DM Sans',sans-serif;color:#44546a;cursor:pointer;min-height:38px}
+.pv-seg button+button{border-left:1px solid var(--border)}.pv-seg button.on{background:var(--accent);color:#fff}
+.pv-mot{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:10px;padding:14px 20px}
+.pv-mot button{text-align:left;border:1px solid var(--border);background:var(--surface);border-radius:10px;padding:11px 13px;cursor:pointer;font:12.5px 'DM Sans',sans-serif;color:#44546a}
+.pv-mot button.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}.pv-mot b{display:block;font:700 16px 'Sora',sans-serif;color:var(--text);margin:2px 0}
+.pv-av{margin:14px 20px 0;padding:11px 14px;border-radius:9px;background:#fef2f2;border:1px solid #fca5a5;color:#7f1d1d;font-size:13px;line-height:1.5}
+.pv-tb{width:100%;border-collapse:collapse;font-size:13px}
+.pv-tb th{position:sticky;top:0;background:var(--surface2);text-align:left;font-size:11.5px;color:#5b6b80;padding:9px 12px;white-space:nowrap;z-index:1}
+.pv-tb td{padding:9px 12px;border-top:1px solid var(--border);vertical-align:top;color:var(--text);line-height:1.4}
+.pv-tb .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pv-tb td small{display:block;color:#5b6b80;font-size:12px}
+.pv-tb tr.sub td{background:var(--surface2);font-weight:700}
+.pv-tb .fila td:first-child{box-shadow:inset 3px 0 0 #f97316}
+.pv-ob{border-top:1px solid var(--border)}.pv-ob summary{display:grid;grid-template-columns:minmax(0,1fr) 150px 150px;gap:14px;padding:13px 20px;cursor:pointer;align-items:center;font-size:13px;list-style:none}
+.pv-ob summary::-webkit-details-marker{display:none}.pv-ob summary:hover{background:var(--surface2)}.pv-ob summary small{display:block;color:#5b6b80;font-size:12px;margin-top:2px}
+.pv-ob summary .r{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}.pv-ob summary .r.f{color:#9a3412}
+.pv-ob[open] summary{background:var(--surface2)}
+@media(max-width:760px){
+ .pv-seg{width:100%}.pv-seg button{flex:1;padding:9px 6px}
+ .pv-mot{grid-template-columns:1fr 1fr;padding:12px 14px}.pv-av{margin:12px 14px 0}
+ .pv-ob summary{grid-template-columns:1fr 1fr;padding:13px 14px}.pv-ob summary>div:first-child{grid-column:1/-1}.pv-ob summary .r{text-align:left}
+ .pv-tb thead{display:none}.pv-tb tr{display:block;padding:11px 14px;border-top:1px solid var(--border)}
+ .pv-tb td{display:block;border:0;padding:1px 0}.pv-tb .r{text-align:left}.pv-tb td[data-l]:not(:empty)::before{content:attr(data-l) ": ";color:#5b6b80;font-size:12px}
+ .pv-tb .fila td:first-child{box-shadow:none}.pv-tb tr.fila{box-shadow:inset 3px 0 0 #f97316}}
 </style>
 </head>
 
@@ -223,7 +251,7 @@
 
   <div class="content">
 
-    <div class="pg-head-topo pg-head" style="border:none;background:transparent;padding:0">
+    <div class="pg-head-topo pg-head" style="border:none;background:transparent;padding:18px 27px 12px">
       <div>
         <div class="pg-title">Relação de Pagamentos</div>
         <div class="pg-sub">Qual medição foi paga, em que processo SEI ela tramitou e quanto saiu · controle do setor</div>
@@ -237,15 +265,15 @@
 
       <!-- RESUMO -->
       <div class="rs-grid">
-        <button class="rs-card r-pg clicavel" data-sit="pago" onclick="filtrarSituacao('pago')">
+        <button class="rs-card r-pg clicavel" data-sit="pago" onclick="trocarVer('mes')">
           <div class="rs-lbl">Pagos</div>
           <div class="rs-num" id="rs-pagos">—</div>
-          <div class="rs-desc">Com data de pagamento</div>
+          <div class="rs-desc">Toque para ver por mês</div>
         </button>
-        <button class="rs-card r-ag clicavel" data-sit="aguardando" onclick="filtrarSituacao('aguardando')">
+        <button class="rs-card r-ag clicavel" data-sit="aguardando" onclick="trocarVer('fila')">
           <div class="rs-lbl">Aguardando</div>
           <div class="rs-num" id="rs-ag">—</div>
-          <div class="rs-desc">Medição enviada, sem pagamento</div>
+          <div class="rs-desc">Toque para ver o que falta</div>
         </button>
         <div class="rs-card r-br">
           <div class="rs-lbl">Mês atual — pago</div>
@@ -256,25 +284,6 @@
           <div class="rs-lbl">Previsão do mês</div>
           <div class="rs-num" id="rs-prev">—</div>
           <div class="rs-desc" id="rs-prev-sub">—</div>
-        </div>
-      </div>
-
-      <!-- POR MÊS -->
-      <div class="pg-card" id="mesCard">
-        <div class="pg-head">
-          <div class="pg-titulo"><i class="fa-solid fa-chart-column"></i> Medições pagas por mês</div>
-          <div class="cp-resumo" id="mes-resumo"></div>
-          <div class="pg-acoes">
-            <button class="btn-fullscreen" id="btnAbrirMes" onclick="alternarMeses()">
-              <i class="fa-solid fa-chevron-down"></i> Ver por mês
-            </button>
-            <button class="btn-fullscreen" id="btnFSMes" onclick="IDEPI.toggleFullscreen('mesCard')" title="Tela cheia" hidden>
-              <i class="fa-solid fa-expand"></i> Tela cheia
-            </button>
-          </div>
-        </div>
-        <div class="mes-lista" id="mes-lista" hidden>
-          <div class="pg-vazio">Carregando…</div>
         </div>
       </div>
 
@@ -294,6 +303,11 @@
             <button class="btn-fullscreen" id="btnFSPag" onclick="IDEPI.toggleFullscreen('pgCard')" title="Tela cheia">
               <i class="fa-solid fa-expand"></i> Tela cheia
             </button>
+          </div>
+        </div>
+        <div class="pg-head" style="gap:12px">
+          <div class="pv-seg" id="pvSeg" role="group" aria-label="Jeito de ver">
+            <button data-v="fila" class="seg on">Na fila</button><button data-v="obra" class="seg">Por obra</button><button data-v="mes" class="seg">Por mês</button>
           </div>
         </div>
         <div class="pg-lista" id="lista">
@@ -385,56 +399,111 @@ function visiveis() {
   });
 }
 
-function render() {
-  var lista = visiveis();
-  IDEPI.setTxt('pg-qtd', lista.length +
-    (lista.length === 1 ? ' lançamento' : ' lançamentos') +
-    (_filtroEmp ? ' · ' + _filtroEmp.rotulo : ''));
+/* ── TRÊS JEITOS DE VER ─────────────────────────────────────────────────── */
+var _ver = 'fila', _motivo = null, _vig = {};
 
-  var box = IDEPI.$('lista');
-  if (!lista.length) {
-    box.innerHTML = '<div class="pg-vazio">Nenhum pagamento encontrado com esse filtro.</div>';
-    return;
-  }
+/** De quem depende a medição parada. Lê a coluna de prestação de contas da
+ *  planilha, que é onde o setor escreve o que falta. */
+var MOTIVOS = [
+  ['recurso', 'Falta entrar recurso', /recurso|parcela/],
+  ['caixa', 'Caixa ou Codevasf analisando', /analis|apostil/],
+  ['nota', 'Falta NF ou NL', /\bnf\b|\bnl\b/],
+  ['pagar', 'Falta pagar ou baixar', /pgto|obr|ordens|extrato|senha/],
+  ['outro', 'Outros', /./]
+];
+function motivoDe(p) {
+  var t = IDEPI.norm(p.prestacao || '');
+  for (var i = 0; i < MOTIVOS.length; i++) if (MOTIVOS[i][2].test(t)) return MOTIVOS[i][0];
+  return 'outro';
+}
+function soma(l, k) { return l.reduce(function (s, p) { return s + (p[k] || 0); }, 0); }
+function qtdTxt(n, u, v) { return n + ' ' + (n === 1 ? u : v); }
+function linkConv(p) {
+  return '<a class="pg-num" style="display:inline" href="execucao.html?num=' + encodeURIComponent(p.numero || '') + '">' + IDEPI.esc(p.numero || p.convenio) + '</a>' + IDEPI.ficha.botao(p.numero || '');
+}
+function linha(p, comObra) {
+  var fila = p.situacao === 'aguardando';
+  return '<tr class="' + (fila ? 'fila' : '') + '">' +
+    (comObra ? '<td>' + linkConv(p) + '<small>' + IDEPI.esc(p.obra || '') + '</small></td>' : '') +
+    '<td>' + IDEPI.esc(p.medicao || 'sem número') + (comObra ? '<small>' + botaoEmpresa(p) + '</small>' : '') + '</td>' +
+    '<td data-l="' + (fila ? 'Situação' : 'Pago em') + '">' + (fila ? 'Na fila' : IDEPI.esc(p.data || 'sem data')) + '</td>' +
+    '<td class="r" data-l="Bruto">' + fmtBR(p.bruto) + '</td>' +
+    '<td class="r" data-l="Líquido">' + (p.liquido ? fmtBR(p.liquido) : '') + '</td>' +
+    '<td data-l="' + (fila ? 'Falta' : 'Contas') + '">' + IDEPI.esc(p.prestacao || '') + (p.obs ? '<small>' + IDEPI.esc(p.obs) + '</small>' : '') + '</td>' +
+    '<td data-l="SEI" style="white-space:nowrap">' + IDEPI.esc(p.sei || '') + '</td></tr>';
+}
+function tabela(corpo, comObra) {
+  return '<div style="overflow-x:auto"><table class="pv-tb"><thead><tr>' + (comObra ? '<th>Convênio e obra</th>' : '') +
+    '<th>Medição</th><th>Pagamento</th><th class="r">Bruto</th><th class="r">Líquido</th><th>O que falta ou contas</th><th>Processo SEI</th></tr></thead><tbody>' + corpo + '</tbody></table></div>';
+}
 
-  /* Cabeçalho de mês, como na planilha: é assim que o setor procura. */
-  var mesAtual = null, html = '';
-  lista.forEach(function (p) {
-    if (p.mes !== mesAtual) {
-      mesAtual = p.mes;
-      if (mesAtual) html += '<div class="pg-mes">' + IDEPI.esc(mesAtual) + '</div>';
-    }
-
-    var tagSit = p.situacao === 'aguardando'
-      ? '<span class="pg-tag ag">aguardando pagamento</span>' : '';
-    var tagPC = /aprovad/i.test(p.prestacao || '')
-      ? '<span class="pg-tag pc">' + IDEPI.esc(p.prestacao) + '</span>' : '';
-
-    html += '<div class="pg-item">' +
-      '<div>' +
-        '<a class="pg-num" href="execucao.html?num=' +
-          encodeURIComponent(p.numero || '') + '" ' +
-          'title="Abrir a execução financeira deste instrumento">' +
-          IDEPI.esc(p.convenio || p.numero) + '</a>' +
-        IDEPI.ficha.botao(p.numero || '') +
-        '<span class="pg-data">' + IDEPI.esc(p.data || 'sem data') + '</span>' +
-      '</div>' +
-      '<div>' +
-        '<div class="pg-emp">' + botaoEmpresa(p) + tagSit + '</div>' +
-        '<div class="pg-obra">' + IDEPI.esc(p.obra || '') + tagPC + '</div>' +
-      '</div>' +
-      '<div>' +
-        '<span class="pg-med">' + IDEPI.esc(p.medicao || '— sem nº de medição') + '</span>' +
-        (p.sei ? '<span class="pg-sei">' + IDEPI.esc(p.sei) + '</span>' : '') +
-      '</div>' +
-      '<div class="pg-val">' +
-        '<span class="pg-liq">' + fmtBR(p.liquido || p.bruto) + '</span>' +
-        '<div class="pg-bruto">bruto ' + fmtBR(p.bruto) + '</div>' +
-      '</div>' +
-      (p.obs ? '<div class="pg-obs">' + IDEPI.esc(p.obs) + '</div>' : '') +
-    '</div>';
+/** Medição na fila de convênio que vence em até 30 dias. Depois da vigência o
+ *  Transferegov dificulta pagar: foi o caso dos R$ 172,02 do 920090. */
+function avisoVigencia(fila) {
+  var por = {};
+  fila.forEach(function (p) {
+    var v = _vig[p.numero], dias = v ? IDEPI.diasAte(IDEPI.parseDateBR(v)) : null;
+    if (dias == null || dias > 30) return;
+    (por[p.numero] = por[p.numero] || { v: v, s: 0, d: dias }).s += p.bruto || 0;
   });
-  box.innerHTML = html;
+  var k = Object.keys(por).sort(function (a, b) { return por[a].d - por[b].d; });
+  if (!k.length) return '';
+  return '<div class="pv-av"><b>Vence logo e ainda tem medição na fila:</b><br>' + k.map(function (n) {
+    return IDEPI.esc(n) + (por[n].d < 0 ? ', venceu em ' : ', vence em ') + IDEPI.esc(por[n].v) + ', com ' + fmtBR(por[n].s) + ' na fila';
+  }).join('<br>') + '</div>';
+}
+
+function verFila(lista) {
+  var fila = lista.filter(function (p) { return p.situacao === 'aguardando'; });
+  if (!fila.length) return '<div class="pg-vazio">Nenhuma medição na fila com esse filtro.</div>';
+  var chips = MOTIVOS.map(function (m) {
+    var l = fila.filter(function (p) { return motivoDe(p) === m[0]; });
+    return l.length ? '<button data-m="' + m[0] + '" class="mot' + (_motivo === m[0] ? ' on' : '') + '">' + m[1] + '<b>' + IDEPI.fmtCompacto(soma(l, 'bruto')) + '</b>' + qtdTxt(l.length, 'medição', 'medições') + '</button>' : '';
+  }).join('');
+  var l = fila.filter(function (p) { return !_motivo || motivoDe(p) === _motivo; }).sort(function (a, b) { return (b.bruto || 0) - (a.bruto || 0); });
+  return avisoVigencia(fila) + '<div class="pv-mot">' + chips + '</div>' + tabela(l.map(function (p) { return linha(p, true); }).join('') +
+    '<tr class="sub"><td colspan="3">Total na fila</td><td class="r">' + fmtBR(soma(l, 'bruto')) + '</td><td colspan="3"></td></tr>', true);
+}
+
+function verObra(lista) {
+  var g = {}, ordem = [];
+  lista.forEach(function (p) { if (!g[p.numero]) { g[p.numero] = []; ordem.push(p.numero); } g[p.numero].push(p); });
+  return ordem.map(function (n) {
+    var l = g[n], pg = l.filter(function (p) { return p.situacao === 'pago'; }), fl = l.filter(function (p) { return p.situacao === 'aguardando'; });
+    return '<details class="pv-ob"' + (ordem.length <= 3 ? ' open' : '') + '><summary><div><b>' + IDEPI.esc(n) + '</b> ' + IDEPI.esc(l[0].obra || '') +
+      '<small>' + IDEPI.esc(l[0].empresa || '') + (_vig[n] ? ', vence em ' + IDEPI.esc(_vig[n]) : '') + '</small></div>' +
+      '<div class="r">' + fmtBR(soma(pg, 'bruto')) + '<small>' + qtdTxt(pg.length, 'pagamento', 'pagamentos') + '</small></div>' +
+      '<div class="r' + (fl.length ? ' f' : '') + '">' + (fl.length ? fmtBR(soma(fl, 'bruto')) : 'Nada') + '<small>na fila</small></div></summary>' +
+      tabela(fl.concat(pg).map(function (p) { return linha(p, false); }).join(''), false) + '</details>';
+  }).join('');
+}
+
+function verMes(lista) {
+  var g = {}, ordem = [];
+  lista.filter(function (p) { return p.situacao === 'pago'; }).forEach(function (p) { var k = p.mes || 'Sem mês'; if (!g[k]) { g[k] = []; ordem.push(k); } g[k].push(p); });
+  if (!ordem.length) return '<div class="pg-vazio">Nenhum pagamento com esse filtro.</div>';
+  return ordem.map(function (k, i) {
+    var l = g[k], r = k.toLowerCase().replace(/^pagamentos (de )?/, '').replace('/', ' de ');
+    return '<details class="pv-ob"' + (i === 0 || ordem.length <= 3 ? ' open' : '') + '><summary><div><b>' + IDEPI.esc(r.charAt(0).toUpperCase() + r.slice(1)) + '</b><small>' + qtdTxt(l.length, 'pagamento', 'pagamentos') + '</small></div>' +
+      '<div class="r">' + fmtBR(soma(l, 'bruto')) + '<small>bruto</small></div><div class="r">' + fmtBR(soma(l, 'liquido')) + '<small>líquido</small></div></summary>' +
+      tabela(l.map(function (p) { return linha(p, true); }).join(''), true) + '</details>';
+  }).join('');
+}
+
+function trocarVer(v) {
+  _ver = v; _motivo = null;
+  IDEPI.$('pvSeg').querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === v); b.setAttribute('aria-pressed', b.dataset.v === v); });
+  render();
+}
+
+function render() {
+  var lista = visiveis(), termo = IDEPI.$('busca').value.trim();
+  /* Quem busca um convênio quer ver a obra inteira, paga e na fila. */
+  var ver = termo && _ver === 'fila' ? 'obra' : _ver;
+  IDEPI.setTxt('pg-qtd', qtdTxt(lista.length, 'lançamento', 'lançamentos') + (_filtroEmp ? ' · ' + _filtroEmp.rotulo : ''));
+  IDEPI.$('pvSeg').querySelectorAll('button').forEach(function (b) { b.classList.toggle('on', b.dataset.v === ver); });
+  IDEPI.$('lista').innerHTML = !lista.length ? '<div class="pg-vazio">Nenhum pagamento encontrado com esse filtro.</div>'
+    : ver === 'fila' ? verFila(lista) : ver === 'obra' ? verObra(lista) : verMes(lista);
 }
 
 /* ═══════════════════════════════════════════════════════════════════════
@@ -751,56 +820,7 @@ function limparFiltros() {
 /* O bloco por mês nasce RECOLHIDO: ele é análise, e o que a pessoa abre a
    página para ver é o pagamento do mês corrente e o que falta pagar. Aberto
    por padrão, empurrava a lista para fora da tela. */
-function alternarMeses() {
-  var lista = IDEPI.$('mes-lista'), btn = IDEPI.$('btnAbrirMes');
-  var abrindo = lista.hidden;
-  lista.hidden = !abrindo;
-  IDEPI.$('btnFSMes').hidden = !abrindo;
-  btn.innerHTML = abrindo
-    ? '<i class="fa-solid fa-chevron-up"></i> Recolher'
-    : '<i class="fa-solid fa-chevron-down"></i> Ver por mês';
-}
 
-function renderMeses() {
-  var box = IDEPI.$('mes-lista');
-  if (!_meses.length) {
-    box.innerHTML = '<div class="pg-vazio">Sem pagamentos com data para agrupar.</div>';
-    return;
-  }
-  var teto = Math.max.apply(null, _meses.map(function (m) { return m.bruto; })) || 1;
-  var hoje = ymHoje();
-
-  /* Do mês mais recente para o mais antigo: o que interessa está no fim da
-     planilha, e obrigar a rolar 42 meses para chegar nele é perder o dado. */
-  var html = '<div class="mes-cab"><div>Mês</div><div>Bruto × líquido</div>' +
-             '<div>Bruto</div><div>Líquido</div></div>';
-  _meses.slice().reverse().forEach(function (m) {
-    var ret = m.bruto - m.liquido;
-    var pctRet = m.bruto ? (ret / m.bruto * 100) : 0;
-    html += '<div class="mes-item' + (m.ym === hoje ? ' atual' : '') + '">' +
-      '<div class="mes-rot">' + IDEPI.esc(m.rotulo) +
-        '<small>' + m.qtd + (m.qtd === 1 ? ' medição' : ' medições') +
-        (m.ym === hoje ? ' · mês atual' : '') + '</small></div>' +
-      '<div class="mes-track" title="Retenção de ' + fmtBR(ret) + ' (' +
-        pctRet.toFixed(1).replace('.', ',') + '%)">' +
-        '<div class="mes-fill" style="width:' + (m.bruto / teto * 100) + '%"></div>' +
-        '<div class="mes-fill liq" style="width:' + (m.liquido / teto * 100) + '%"></div>' +
-      '</div>' +
-      '<div class="mes-val">' + fmtBR(m.bruto) + '<small>bruto</small></div>' +
-      '<div class="mes-val">' + fmtBR(m.liquido) +
-        '<small>retido ' + fmtBR(ret) + '</small></div>' +
-    '</div>';
-  });
-  box.innerHTML = html;
-
-  var somaB = _meses.reduce(function (s, m) { return s + m.bruto; }, 0);
-  var somaL = _meses.reduce(function (s, m) { return s + m.liquido; }, 0);
-  IDEPI.setHtml('mes-resumo',
-    '<span>' + _meses.length + ' meses</span>' +
-    '<span>bruto <b>' + IDEPI.fmtCompacto(somaB) + '</b></span>' +
-    '<span>líquido <b>' + IDEPI.fmtCompacto(somaL) + '</b></span>' +
-    '<span>retido <b>' + IDEPI.fmtCompacto(somaB - somaL) + '</b></span>');
-}
 
 /* ── Mês atual e previsão ───────────────────────────────────────────────
    PREVISÃO = o que já foi pago no mês + as medições enviadas e ainda não
@@ -895,7 +915,6 @@ IDEPI.dados.pagamentos()
     IDEPI.setTxt('rs-ag',    r.aguardando || 0);
     IDEPI.setTxt('hs-tot',   _pagamentos.length);
     IDEPI.setTxt('hd-ts', 'Atualizado: ' + (d.gerado_em || '—'));
-    renderMeses();
     renderMesAtual(r);
     render();
     IDEPI.esconderOverlay();
@@ -910,7 +929,11 @@ IDEPI.dados.pagamentos()
   });
 
 IDEPI.ligarBotaoFullscreen('btnFSPag');
-IDEPI.ligarBotaoFullscreen('btnFSMes');
+IDEPI.$('pvSeg').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) trocarVer(b.dataset.v); });
+IDEPI.$('lista').addEventListener('click', function (e) { var b = e.target.closest('[data-m]'); if (b) { _motivo = _motivo === b.dataset.m ? null : b.dataset.m; render(); } });
+IDEPI.dados.carregar().then(function (j) {
+  (j.convenios || []).forEach(function (c) { _vig[String(c.numero).split('/')[0]] = c.vigencia_fmt || ''; }); render();
+}).catch(function () {});
 </script>
 </body>
 </html>

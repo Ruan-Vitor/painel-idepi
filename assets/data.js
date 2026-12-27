@@ -315,6 +315,7 @@
     execInstrumento: execInstrumento,
     pcf: pcf,
     pagamentos: pagamentos,
+    idtru: function () { return docDoPainel('idtru', null); },   // publicar_idtru.py (27/12/2026)
     links: links,
     eventos: eventos,
     eventosResumo: eventosResumo,

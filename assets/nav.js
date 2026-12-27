@@ -30,7 +30,7 @@
 
     { secao: 'Desempenho IDTRU-DL' },
     { id: 'fiscalgov',  icone: 'fa-camera',               rotulo: 'FiscalGov · EX-01',     href: 'fiscalgov.html' },
-    { id: 'indice',     icone: 'fa-star',                 rotulo: 'Índice Geral',          embreve: true }
+    { id: 'indice', painel: 'fiscalgov', icone: 'fa-star',  rotulo: 'Índice Geral e Ranking', href: 'indice.html' }
   ];
 
   /* Itens que só aparecem para quem tem papel "admin". Ficam fora do MENU

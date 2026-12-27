@@ -44,7 +44,7 @@ body{font-family:'Inter',sans-serif;color:var(--text)}
 .th-info{
   display:inline-flex;align-items:center;justify-content:center;
   width:14px;height:14px;border-radius:50%;
-  background:#3b82f6;color:#fff;font-size:9px;font-weight:700;
+  background:#3b82f6;color:#fff;font-size:10px;font-weight:700;
   cursor:help;margin-left:3px;vertical-align:middle;font-style:normal;
   position:relative;
 }
@@ -141,8 +141,8 @@ table{width:100%;border-collapse:collapse;font-size:12px}
 /* SORTABLE HEADERS */
 th{position:sticky;top:0;background:var(--surface2);padding:9px 12px;text-align:left;font-weight:600;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid var(--border);z-index:1;white-space:nowrap;cursor:pointer;user-select:none;transition:background .15s}
 th:hover{background:#e8edf3;color:var(--brand)}
-th.sorted-asc::after{content:' ▲';color:var(--brand);font-size:9px}
-th.sorted-desc::after{content:' ▼';color:var(--brand);font-size:9px}
+th.sorted-asc::after{content:' ▲';color:var(--brand);font-size:10px}
+th.sorted-desc::after{content:' ▼';color:var(--brand);font-size:10px}
 th.no-sort{cursor:default}
 th.no-sort:hover{background:var(--surface2);color:var(--muted)}
 
@@ -170,14 +170,14 @@ tr.drow:hover td{background:var(--surface2);cursor:pointer}
 /* O objeto agora ocupa até 2 linhas e abre com um toque (.txt-exp, no app.css).
    Antes era uma linha só com reticências, legível apenas com o mouse em cima. */
 .obj{max-width:300px;min-width:200px}
-.sei-mais{font-size:9px;font-weight:700;padding:1px 5px;border-radius:8px;border:1px solid var(--border);background:var(--surface2);color:var(--muted);cursor:pointer;font-family:inherit;vertical-align:1px}
+.sei-mais{font-size:10px;font-weight:700;padding:1px 5px;border-radius:8px;border:1px solid var(--border);background:var(--surface2);color:var(--muted);cursor:pointer;font-family:inherit;vertical-align:1px}
 .sei-mais:hover{border-color:var(--accent);color:var(--accent)}
 .sei-lista{display:flex;flex-direction:column;gap:3px;margin-top:4px}
 .sei-item{font-family:monospace;font-size:10px;padding:2px 6px;border-radius:5px;text-align:left;border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer}
 .sei-item:hover{border-color:var(--accent);color:var(--accent)}
 .val{font-size:11px;color:var(--muted);white-space:nowrap}
 .dias-vencido{font-weight:700;font-size:11px;color:var(--v-tx);line-height:1.3;text-align:center}
-.dias-vencido small{display:block;font-weight:500;font-size:9px;opacity:.8}
+.dias-vencido small{display:block;font-weight:500;font-size:10px;opacity:.8}
 
 /* EXPAND */
 .erow{display:none;background:var(--surface2)}.erow.open{display:table-row}
@@ -248,6 +248,7 @@ tr.drow:hover td{background:var(--surface2);cursor:pointer}
   .ptitle { font-size:14px; }
 }
 
+@media(max-width:768px){.vg-rosca{display:none}}  /* repete os cartões do topo */
 </style>
 </head>
 <body data-page="vigencias">
@@ -318,12 +319,12 @@ tr.drow:hover td{background:var(--surface2);cursor:pointer}
   <div class="totals">
     <div class="titem"><label><i class="fa-solid fa-sack-dollar" style="margin-right:4px;"></i>Valor Total em Carteira</label><span id="tt">—</span></div>
     <div class="titem"><label><i class="fa-solid fa-arrow-right-to-bracket" style="margin-right:4px;"></i>Total Liberado</label><span id="tl">—</span></div>
-    <div class="titem"><label><i class="fa-solid fa-percent" style="margin-right:4px;"></i>Execução Média</label><span id="te">—</span></div>
+    <div class="titem" id="te-cx" hidden style="display:none"><label><i class="fa-solid fa-percent" style="margin-right:4px;"></i>Execução Média</label><span id="te">—</span></div>
   </div>
 
   <div class="prow">
     <!-- GRÁFICO -->
-    <div class="panel">
+    <div class="panel vg-rosca">
       <div class="phead"><div class="phtitle"><i class="fa-solid fa-chart-pie"></i>Distribuição</div></div>
       <div class="pbody">
         <div id="cWrap"><canvas id="donut" role="img" aria-label="Distribuição de status de vigência"></canvas></div>
@@ -369,7 +370,7 @@ tr.drow:hover td{background:var(--surface2);cursor:pointer}
 
       <!-- Filtros por coluna -->
       <div class="col-filters">
-        <label><i class="fa-solid fa-filter" style="font-size:9px;"></i> Filtrar:</label>
+        <label><i class="fa-solid fa-filter" style="font-size:10px;"></i> Filtrar:</label>
         <select class="col-filter-select" id="fMandataria" onchange="render()"><option value="">Mandatária</option></select>
         <select class="col-filter-select" id="fEmenda"     onchange="render()"><option value="">Emenda</option></select>
         <select class="col-filter-select" id="fSituacao"   onchange="render()"><option value="">Situação</option></select>
@@ -753,11 +754,11 @@ function render() {
       : `<span style="color:#94a3b8;font-size:11px;">—</span>`;
 
     return `<tr class="drow" onclick="exp(${i})">
-      <td style="text-align:center;"><i class="fa-solid fa-chevron-right" id="ic${i}" style="font-size:9px;color:#94a3b8;transition:transform .2s;"></i></td>
+      <td style="text-align:center;"><i class="fa-solid fa-chevron-right" id="ic${i}" style="font-size:10px;color:#94a3b8;transition:transform .2s;"></i></td>
       <td><span class="num">${IDEPI.faixaFase(r)}<a class="num-link" href="execucao.html?num=${encodeURIComponent(r.numero||'')}" title="Abrir a execução financeira deste instrumento">${esc(r.numero)||'—'}</a>${IDEPI.ficha.botao(r.numero||'')}</span></td>
       <td class="celula-destaque">
         <div class="obj txt-exp">${esc(r.objeto)||'—'}${IDEPI.municipioExtra(r)}</div>
-        ${r.autor_emenda?`<div style="font-size:10px;color:#94a3b8;margin-top:3px;"><i class="fa-solid fa-user" style="font-size:9px;"></i> ${esc(r.autor_emenda)}</div>`:''}
+        ${r.autor_emenda?`<div style="font-size:10px;color:#94a3b8;margin-top:3px;"><i class="fa-solid fa-user" style="font-size:10px;"></i> ${esc(r.autor_emenda)}</div>`:''}
       </td>
       <td style="white-space:nowrap;font-size:11px;">${r.vigencia_fmt||r.vigencia||'—'}</td>
       <td>${suspHtml}</td>
@@ -765,7 +766,7 @@ function render() {
       <td><span class="val">${r.v_total?'R$ '+r.v_total:'—'}</span></td>
       <td style="text-align:center;"><span class="val">${r.pct_exec||'—'}</span></td>
       <td>${seiHtml}</td>
-      <td><span class="badge ${cl}">${nm}${r._temSusp?'<i class="fa-solid fa-hourglass-half" style="font-size:8px;margin-left:2px;"></i>':''}</span></td>
+      <td><span class="badge ${cl}">${nm}${r._temSusp?'<i class="fa-solid fa-hourglass-half" style="font-size:10px;margin-left:2px;"></i>':''}</span></td>
     </tr>
     <tr class="erow" id="er${i}"><td colspan="10"><div class="ebody"><div class="egrid">
       <div class="ef"><label>Nº do instrumento</label><span>${IDEPI.faixaFase(r)}${esc(r.numero)||'—'}</span></div>

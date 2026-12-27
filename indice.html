@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<!-- IDEPI · Índice Geral IDTRU-DL, v20261227 -->
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Índice Geral IDTRU-DL · IDEPI</title>
+<meta name="description" content="Nota do IDEPI no IDTRU-DL, posição no Piauí e no Brasil e o que fazer para subir.">
+<meta name="theme-color" content="#0b1527">
+
+<!-- ── APP INSTALÁVEL (PWA) ────────────────────────────────────────────── -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png?v=2">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="IDEPI">
+
+<!-- ── FONTES E ÍCONES ─────────────────────────────────────────────────── -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- ── CASCA COMPARTILHADA ─────────────────────────────────────────────── -->
+<link rel="stylesheet" href="assets/app.css">
+
+<style>
+.ix-sec{background:var(--surface);border:1px solid var(--border);border-radius:12px;flex-shrink:0}
+.ix-h{padding:14px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ix-h h2{font-size:14px;font-weight:700;color:var(--text);margin:0}
+.ix-h p{font-size:12px;color:#5b6b80;margin:3px 0 0;line-height:1.45}
+.ix-c{padding:16px 20px}
+.ix-cards{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:12px;flex-shrink:0}
+.ix-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.ix-card span{display:block;font-size:12px;color:#5b6b80;line-height:1.4}
+.ix-card strong{display:block;font-family:'Sora',sans-serif;font-size:28px;font-weight:800;color:var(--text);line-height:1.15;margin:3px 0}
+.ix-card.pri{background:#1a3a6e;border-color:#1a3a6e}.ix-card.pri strong{color:#fff;font-size:38px}.ix-card.pri span{color:#d5e0f1}
+.ix-seg{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;flex-wrap:wrap}
+.ix-seg button{border:0;background:var(--surface);padding:9px 13px;font:600 12px 'DM Sans',sans-serif;color:#44546a;cursor:pointer;min-height:38px}
+.ix-seg button+button{border-left:1px solid var(--border)}
+.ix-seg button.on{background:var(--accent);color:#fff}
+.ix-seg button:focus-visible,.ix-tb tr:focus-visible{outline:2px solid #3b82f6;outline-offset:-2px}
+.ix-fil{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ix-fil input[type=search]{padding:9px 12px;border:1px solid var(--border);border-radius:9px;font:13px 'DM Sans',sans-serif;min-width:200px;min-height:38px}
+.ix-tw{overflow:auto;max-height:520px}
+.ix-tb{width:100%;border-collapse:collapse;font-size:13px}
+.ix-tb th{position:sticky;top:0;background:var(--surface2);text-align:left;font-size:11.5px;font-weight:700;color:#5b6b80;padding:9px 12px;white-space:nowrap;z-index:1}
+.ix-tb td{padding:9px 12px;border-top:1px solid var(--border);color:var(--text);vertical-align:top}
+.ix-tb .r{text-align:right;font-variant-numeric:tabular-nums}
+.ix-tb a{color:var(--accent);font-weight:700;text-decoration:none}.ix-tb a:hover{text-decoration:underline}.ix-tb tr.eu td{background:#e8f0fc;font-weight:700}
+.ix-ind{display:grid;grid-template-columns:minmax(190px,1.3fr) minmax(120px,2fr) 70px 110px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--border);font-size:13px}
+.ix-ind:first-child{border-top:0}
+.ix-ind small{display:block;color:#5b6b80;font-size:12px;margin-top:2px;line-height:1.4}
+.ix-tr{height:10px;background:#e6ecf5;border-radius:5px;overflow:hidden}.ix-tr i{display:block;height:100%;background:#2a78d6;border-radius:0 4px 4px 0}
+.ix-ind .r{text-align:right;font-variant-numeric:tabular-nums}
+.ix-sim{display:grid;grid-template-columns:1fr 230px;gap:26px;align-items:center}
+.ix-sim label{display:block;font-size:13px;color:var(--text);margin-bottom:15px}.ix-sim label b{float:right;font-variant-numeric:tabular-nums}
+.ix-sim input{width:100%;height:28px;accent-color:#1a3a6e}
+.ix-res{text-align:center}.ix-res strong{display:block;font:800 40px 'Sora',sans-serif;color:var(--text)}.ix-res span{font-size:12.5px;color:#5b6b80;line-height:1.5}
+.ix-tag{display:inline-block;font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:9px;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;margin:0 4px 4px 0;white-space:nowrap}
+.ix-svg{width:100%;height:auto;display:block}.ix-svg text{font:12px 'DM Sans',sans-serif;fill:#5b6b80}
+.ix-svg .p{fill:transparent;cursor:pointer}.ix-svg .p:hover+circle,.ix-svg .p:focus+circle{r:6}
+.ix-tip{min-height:20px;font-size:12.5px;color:var(--text);font-weight:600}
+@media(max-width:900px){.ix-cards{grid-template-columns:1fr 1fr}.ix-sim{grid-template-columns:1fr}
+ .ix-ind{grid-template-columns:1fr 70px 92px}.ix-ind .ix-tr{grid-column:1/-1;grid-row:2}}
+@media(max-width:560px){.ix-c,.ix-h{padding:13px 14px}.ix-seg{width:100%}.ix-seg button{flex:1}.ix-fil,.ix-fil input[type=search]{width:100%}
+ .ix-tb .opc{display:none}.ix-tb td,.ix-tb th{padding:9px 7px}}
+</style>
+</head>
+
+<body data-page="indice">
+
+<!-- HEADER -->
+<div class="hd">
+  <div class="hd-left">
+    <div class="hd-logo">
+      <div class="hd-logo-icon"><i class="fa-solid fa-star"></i></div>
+      <div>
+        <div class="hd-title">IDEPI</div>
+        <div class="hd-sub">Convênios Federais</div>
+      </div>
+    </div>
+    <div class="hd-sep"></div>
+    <div class="hd-pill"><i class="fa-solid fa-circle"></i> Índice Geral</div>
+  </div>
+  <div class="hd-right">
+    <div class="hd-stat"><strong id="hs-tot">—</strong><span>Nota IDEPI</span></div>
+    <div class="hd-div"></div>
+    <div class="hd-ts" id="hd-ts">—</div>
+  </div>
+</div>
+
+<!-- BODY -->
+<div class="body">
+  <nav class="sidebar" id="mainSidebar"></nav>
+  <div class="content">
+    <div class="pg-head-topo" style="padding:18px 27px 12px">
+      <div class="pg-title">Índice Geral do IDTRU-DL</div>
+      <div class="pg-sub" id="ix-sub">Nota do governo federal para quem recebe convênio</div>
+    </div>
+    <div class="scroll">
+      <div class="ix-cards" id="ix-cards"></div>
+
+      <section class="ix-sec"><div class="ix-h"><div><h2>Ranking</h2>
+        <p id="ix-lid">Carregando</p></div></div>
+        <div class="ix-c" style="padding-bottom:0"><div class="ix-fil">
+          <div class="ix-seg" id="ix-uf" role="group" aria-label="Onde"><button data-v="BR" class="seg on">Brasil</button><button class="seg" data-v="PI">Piauí</button></div>
+          <div class="ix-seg" id="ix-tam" role="group" aria-label="Quantidade de convênios"><button class="seg" data-v="0">Todos</button><button class="seg" data-v="20">20 ou mais</button><button class="seg" data-v="50">50 ou mais</button><button data-v="100" class="seg on">100 ou mais</button></div>
+          <input type="search" id="ix-q" placeholder="Buscar órgão ou UF" aria-label="Buscar órgão ou UF">
+        </div></div>
+        <div class="ix-c"><div class="ix-tw"><table class="ix-tb"><thead><tr><th class="r">Pos.</th><th>Órgão</th><th>UF</th><th class="r">Convênios</th><th class="r">Nota</th><th class="r opc">Diferença</th></tr></thead><tbody id="ix-rk"></tbody></table></div></div>
+      </section>
+
+      <section class="ix-sec"><div class="ix-h"><div><h2>Onde estão os pontos</h2><p>Cada indicador vale até 10 pontos. A lista começa pelo que mais pode render.</p></div></div><div class="ix-c" id="ix-ind"></div></section>
+
+      <section class="ix-sec"><div class="ix-h"><div><h2>Simular a nota</h2><p id="ix-simsub"></p></div></div>
+        <div class="ix-c ix-sim"><div>
+          <label>Convênios abertos que passam a ter foto pelo app <b id="v-foto">0</b><input type="range" id="s-foto" min="0" value="0"></label>
+          <label>Convênios novos assinados sem cláusula suspensiva <b id="v-novo">0</b><input type="range" id="s-novo" min="0" max="80" value="0"></label>
+          <label>Prestações de contas aprovadas sem ressalva <b id="v-pc">0</b><input type="range" id="s-pc" min="0" value="0"></label>
+        </div><div class="ix-res" aria-live="polite"><strong id="ix-nota">0</strong><span id="ix-ntxt"></span></div></div></section>
+
+      <section class="ix-sec"><div class="ix-h"><div><h2>O que fazer, convênio por convênio</h2><p id="ix-acsub"></p></div>
+          <div class="ix-seg" id="ix-ac" role="group" aria-label="Ação"><button data-v="" class="seg on">Tudo</button><button class="seg" data-v="foto">Foto pelo app</button><button class="seg" data-v="suspensiva">Suspensiva</button><button class="seg" data-v="contas">Contas</button></div></div>
+        <div class="ix-c"><div class="ix-tw"><table class="ix-tb"><thead><tr><th>Convênio</th><th>O que falta</th><th class="opc">Objeto</th><th class="r">Vence em</th></tr></thead><tbody id="ix-in"></tbody></table></div></div></section>
+
+      <section class="ix-sec"><div class="ix-h"><div><h2>Nota do IDEPI mês a mês</h2><p>Desde junho de 2023, quando a regra de cálculo mudou.</p></div></div><div class="ix-c"><div class="ix-tip" id="ix-tip" aria-live="polite"></div><div id="ix-svg"></div></div></section>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SDK do Firebase (login + banco) ══════════════════════════════════ -->
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
+<script src="assets/firebase-config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/auth.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/notificacoes.js"></script>
+<script src="assets/sobre.js"></script>
+<script src="assets/uso.js"></script>
+<script src="assets/filtros.js"></script>
+
+<script>
+/* ÍNDICE GERAL (27/12/2026). Fonte: painel/idtru, montado pelo publicar_idtru.py.
+   Nota e ranking são do painel oficial do mês. Simulação e lista de ações usam o
+   microdado aberto, e a tela diz que é estimativa. */
+var IX = {
+  AP01: ['Propostas aprovadas', 'Proposta enviada só quando está pronta para ser aceita', 0],
+  EX01: ['Fotos pelo app', 'Convênio com foto enviada pelo app Fiscalização', 0],
+  EX02: ['Assinado sem suspensiva', 'Convênio que já nasce com projeto, terreno e licença', 1],
+  EX03: ['Tempo em suspensiva', 'Quanto menos dias, melhor. Para de piorar em 730', 1],
+  EX04: ['Terminou no prazo original', 'Convênio encerrado sem aditivo de prazo', 0],
+  EX05: ['Poucos aditivos', 'Média de aditivos por convênio encerrado', 1],
+  EX06: ['Custo dentro do previsto', 'Gasto final comparado ao valor original', 0],
+  EX07: ['Prazo executado', 'Prazo original comparado ao que levou', 0],
+  PC01: ['Contas sem ressalva', 'Prestação de contas aprovada sem ressalva', 0],
+  PC02: ['Contas aprovadas e obra inteira', 'Conta aprovada com o objeto cumprido por inteiro', 0] };
+var _org = [], _est = null, _ind = [], _uf = 'BR', _tam = 100, _ac = '', _obj = {};
+var $ = IDEPI.$, esc = IDEPI.esc;
+function br(n, c) { return Number(n).toLocaleString('pt-BR', { minimumFractionDigits: c == null ? 2 : c, maximumFractionDigits: c == null ? 2 : c }); }
+function eu(x) { return x.o.indexOf('IDEPI') !== -1; }
+function nome(o) {
+  if (/IDEPI/.test(o)) return 'IDEPI';
+  return o.toLowerCase().replace(/(^|[\s(\-])(\S)/g, function (m, a, b) { return a + b.toUpperCase(); }).replace(/\b(D[aeo]s?|E|Em)\b/g, function (m) { return m.toLowerCase(); });
+}
+function grupo(uf, tam) { return _org.filter(function (x) { return (uf === 'BR' || x.u === uf) && x.i >= tam; }); }
+function pos(l) { return l.findIndex(eu) + 1; }
+
+function cards(serie, mes) {
+  var m = _org.find(eu), g = grupo('BR', 100), ant = serie.length > 1 ? m.n - serie[serie.length - 2][1] : 0;
+  var alvo = g[0] === m ? null : g[0];
+  $('ix-cards').innerHTML =
+    '<div class="ix-card pri"><span>Nota oficial de ' + mesTxt(mes) + '</span><strong>' + br(m.n) + '</strong><span>' + (ant >= 0 ? 'Subiu ' : 'Caiu ') + br(Math.abs(ant)) + ' em relação ao mês anterior. A meta da SEPLAN é 70.</span></div>' +
+    '<div class="ix-card"><span>Entre os grandes (100 ou mais convênios)</span><strong>' + pos(g) + 'º de ' + g.length + '</strong><span>' + (alvo ? 'O 1º tem ' + br(alvo.n) + '. Faltam ' + br(alvo.n - m.n) + ' pontos.' : 'É o 1º do país.') + '</span></div>' +
+    '<div class="ix-card"><span>No Piauí</span><strong>' + pos(grupo('PI', 0)) + 'º de ' + grupo('PI', 0).length + '</strong><span>O 1º tem ' + br(grupo('PI', 0)[0].n) + ' com ' + grupo('PI', 0)[0].i + ' convênios.</span></div>' +
+    '<div class="ix-card"><span>No Brasil</span><strong>' + pos(_org) + 'º de ' + _org.length + '</strong><span>O 1º tem ' + br(_org[0].n) + ' com ' + _org[0].i + ' convênios.</span></div>';
+  IDEPI.setTxt('hs-tot', br(m.n));
+}
+function mesTxt(ym) { return ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'][+ym.slice(5) - 1] + ' de ' + ym.slice(0, 4); }
+
+function ranking() {
+  var l = grupo(_uf, _tam), q = IDEPI.norm($('ix-q').value.trim()), m = _org.find(eu), p = pos(l);
+  $('ix-lid').textContent = (_uf === 'PI' ? 'Piauí' : 'Brasil') + (_tam ? ', órgãos com ' + _tam + ' convênios ou mais' : ', todos os órgãos') +
+    ': o IDEPI é o ' + p + 'º de ' + l.length + (p > 1 ? '. O 1º tem ' + br(l[0].n) + ' com ' + l[0].i + ' convênios.' : '.');
+  $('ix-rk').innerHTML = l.map(function (x, i) {
+    if (q && IDEPI.norm(x.o + ' ' + x.u + ' ' + nome(x.o)).indexOf(q) === -1) return '';
+    var d = x.n - m.n;
+    return '<tr' + (eu(x) ? ' class="eu"' : '') + '><td class="r">' + (i + 1) + 'º</td><td>' + esc(nome(x.o)) + '</td><td>' + x.u + '</td><td class="r">' + x.i + '</td><td class="r">' + br(x.n) + '</td><td class="r opc">' + (eu(x) ? '' : (d > 0 ? '+' : '') + br(d)) + '</td></tr>';
+  }).join('') || '<tr><td colspan="6">Nenhum órgão encontrado.</td></tr>';
+  var e = $('ix-rk').querySelector('.eu'), w = e && e.closest('.ix-tw');
+  if (w) w.scrollTop = q ? 0 : Math.max(0, e.offsetTop - w.clientHeight / 2);
+}
+
+function indicadores() {
+  var m = _org.find(eu), g = grupo('BR', 100);
+  $('ix-ind').innerHTML = _ind.map(function (k, i) {
+    var v = IX[k][2] ? 1 - m.x[i] : m.x[i];
+    var ou = g.filter(function (x) { return !eu(x) && x.x[i] != null; }).map(function (x) { return IX[k][2] ? 1 - x.x[i] : x.x[i]; });
+    return { k: k, v: v, falta: (1 - v) * 10, med: ou.reduce(function (a, b) { return a + b; }, 0) / (ou.length || 1) };
+  }).sort(function (a, b) { return b.falta - a.falta; }).map(function (x) {
+    return '<div class="ix-ind"><div><b>' + IX[x.k][0] + '</b><small>' + IX[x.k][1] + ' (' + x.k.replace('0', '-0') + ')</small></div>' +
+      '<div class="ix-tr" title="Tem ' + br(x.v * 10) + ' de 10 pontos"><i style="width:' + x.v * 100 + '%"></i></div>' +
+      '<div class="r"><b>' + br(x.v * 10, 1) + '</b><small>de 10</small></div><div class="r">' + br(x.med * 10, 1) + '<small>média grandes</small></div></div>';
+  }).join('');
+}
+
+function simular() {
+  var f = +$('s-foto').value, nv = +$('s-novo').value, pc = +$('s-pc').value, c = _est.conta, t = 0;
+  $('v-foto').textContent = f; $('v-novo').textContent = nv; $('v-pc').textContent = pc;
+  _ind.forEach(function (k) {
+    var a = c[k][0], b = c[k][1];
+    if (k === 'EX01') a += f;
+    if (k === 'AP01') { a += nv; b += nv; }
+    if (k === 'EX02') b += nv;
+    if (k === 'PC01' || k === 'PC02') { a += pc; b += pc; }
+    var x = a / b; if (k === 'EX03') x /= 730; if (k === 'EX05') x = Math.min(x, 4) / 4;
+    t += IX[k][2] ? 1 - x : x;
+  });
+  var nota = t * 100 / _ind.length, g = grupo('BR', 100).filter(function (x) { return !eu(x); }), p = g.filter(function (x) { return x.n > nota; }).length + 1;
+  $('ix-nota').textContent = br(nota);
+  $('ix-ntxt').textContent = (nota - _est.nota >= .005 ? '+' + br(nota - _est.nota) + ' pontos. ' : 'Nota estimada hoje. ') + 'Seria o ' + p + 'º entre os grandes' + (nota >= 70 ? ' e bateria a meta de 70.' : '. Faltam ' + br(70 - nota) + ' para 70.');
+}
+
+function acoes() {
+  var N = { foto: 'Mandar foto pelo app', suspensiva: 'Retirar a suspensiva', contas: 'Responder a análise das contas' };
+  var l = _est.instrumentos.filter(function (x) { return x.ac.length && (!_ac || x.ac.indexOf(_ac) !== -1); });
+  l.sort(function (a, b) { return (IDEPI.parseDateBR(a.fim) || 0) - (IDEPI.parseDateBR(b.fim) || 0); });
+  $('ix-acsub').textContent = l.length + ' convênios com algo a fazer. Quem vence antes aparece primeiro.';
+  $('ix-in').innerHTML = l.map(function (x) {
+    return '<tr><td><a href="execucao.html?num=' + encodeURIComponent(x.n) + '">' + esc(x.n) + '</a></td><td>' + x.ac.filter(function (a) { return !_ac || a === _ac; }).map(function (a) {
+      return '<span class="ix-tag">' + N[a] + (a === 'suspensiva' && x.dias ? ', ' + x.dias + ' dias' : '') + '</span>'; }).join('') + '</td><td class="opc">' + esc(_obj[x.n] || '') + '</td><td class="r">' + esc(x.fim || '') + '</td></tr>';
+  }).join('');
+}
+
+function grafico(serie) {
+  var W = 900, H = 250, L = 38, R = 70, T = 14, B = 30, v = serie.map(function (s) { return s[1]; });
+  var lo = Math.floor((Math.min.apply(null, v) - 2) / 5) * 5, hi = Math.max(75, Math.ceil(Math.max.apply(null, v) / 5) * 5);
+  var X = function (i) { return L + i * (W - L - R) / (serie.length - 1 || 1); }, Y = function (n) { return T + (hi - n) * (H - T - B) / (hi - lo); }, h = '';
+  for (var g = lo; g <= hi; g += 10) h += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(g) + '" y2="' + Y(g) + '" stroke="#e3eaf5"/><text x="' + (L - 8) + '" y="' + (Y(g) + 4) + '" text-anchor="end">' + g + '</text>';
+  h += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(70) + '" y2="' + Y(70) + '" stroke="#5b6b80" stroke-dasharray="5 4"/><text x="' + (W - R + 8) + '" y="' + (Y(70) + 4) + '">Meta 70</text>';
+  h += '<polyline fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" points="' + serie.map(function (s, i) { return X(i) + ',' + Y(s[1]); }).join(' ') + '"/>';
+  serie.forEach(function (s, i) {
+    if (i % Math.ceil(serie.length / 7) === 0) h += '<text x="' + X(i) + '" y="' + (H - 8) + '" text-anchor="middle">' + s[0].slice(5) + '/' + s[0].slice(2, 4) + '</text>';
+    h += '<circle class="p" tabindex="0" data-i="' + i + '" cx="' + X(i) + '" cy="' + Y(s[1]) + '" r="13"/><circle cx="' + X(i) + '" cy="' + Y(s[1]) + '" r="' + (i === serie.length - 1 ? 5 : 2.5) + '" fill="#2a78d6" stroke="#fff" stroke-width="' + (i === serie.length - 1 ? 2 : 0) + '" pointer-events="none"/>';
+  });
+  h += '<text x="' + (X(serie.length - 1) + 10) + '" y="' + (Y(v[v.length - 1]) + 4) + '" style="font-weight:700;fill:#1a2640">' + br(v[v.length - 1]) + '</text>';
+  $('ix-svg').innerHTML = '<svg class="ix-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Nota do IDEPI por mês">' + h + '</svg>';
+  var dica = function (i) { $('ix-tip').textContent = mesTxt(serie[i][0]) + ': ' + br(serie[i][1]); };
+  dica(serie.length - 1);
+  ['mouseover', 'focusin', 'click'].forEach(function (ev) { $('ix-svg').addEventListener(ev, function (e) { if (e.target.dataset && e.target.dataset.i) dica(+e.target.dataset.i); }); });
+}
+
+function seg(id, fn) {
+  $(id).addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    $(id).querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
+    fn(b.dataset.v);
+  });
+}
+seg('ix-uf', function (v) { _uf = v; ranking(); });
+seg('ix-tam', function (v) { _tam = +v; ranking(); });
+seg('ix-ac', function (v) { _ac = v; acoes(); });
+$('ix-q').addEventListener('input', ranking);
+['s-foto', 's-novo', 's-pc'].forEach(function (i) { $(i).addEventListener('input', simular); });
+
+IDEPI.auth.comPainel('fiscalgov', function () {
+IDEPI.dados.idtru().then(function (d) {
+  if (!d || !d.orgaos_json) throw new Error('o índice ainda não foi publicado');
+  _org = JSON.parse(d.orgaos_json); _est = JSON.parse(d.estimativa_json); _ind = d.indicadores;
+  var serie = JSON.parse(d.serie_json), q = function (a) { return _est.instrumentos.filter(function (x) { return x.ac.indexOf(a) !== -1; }).length; };
+  $('s-foto').max = q('foto'); $('s-pc').max = q('contas');
+  $('ix-sub').textContent = 'Nota e ranking oficiais de ' + mesTxt(d.mes) + '. Simulação pelos dados abertos de ' + _est.data + '.';
+  $('ix-simsub').textContent = 'Estimativa a partir da nota calculada hoje, ' + br(_est.nota) + '. Mexa nas barras.';
+  IDEPI.setTxt('hd-ts', 'Atualizado: ' + d.gerado_em);
+  cards(serie, d.mes); ranking(); indicadores(); simular(); acoes(); grafico(serie); IDEPI.esconderOverlay();
+  IDEPI.dados.carregar().then(function (j) { (j.convenios || []).forEach(function (c) { _obj[String(c.numero).split('/')[0]] = c.objeto || ''; }); acoes(); }).catch(function () {});
+}).catch(function (e) {
+  IDEPI.esconderOverlay(); $('ix-lid').textContent = 'Não foi possível carregar: ' + (e && e.message || e);
+});
+});
+</script>
+</body>
+</html>

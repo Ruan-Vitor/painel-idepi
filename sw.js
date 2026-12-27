@@ -336,7 +336,9 @@
 /* v74 - 27/12/2026 - Resumo a pagar: marcar ou desmarcar cada medicao. */
 /* v75 - 27/12/2026 - Menu inteiro no celular: o teto de 640px cortava os
                  ultimos itens. No computador, rola quando nao cabe. */
-const VERSAO = 'idepi-v75';
+/* v76 - 27/12/2026 - Indicadores do IDTRU-DL: numeros dos convenios que ainda
+                 dependem de acao nossa, com copiar para o WhatsApp. */
+const VERSAO = 'idepi-v76';
 const CACHE_SHELL = VERSAO + '-shell';
 const CACHE_PAGS  = VERSAO + '-paginas';
 

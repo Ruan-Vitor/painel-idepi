@@ -72,6 +72,11 @@
 .in-ch a{flex:0 0 auto;border:1px solid var(--border);background:var(--surface);border-radius:10px;padding:8px 13px;text-decoration:none;color:#44546a;font-size:12.5px;line-height:1.35}
 .in-ch a b{display:block;font-size:15px;color:var(--text);font-variant-numeric:tabular-nums}
 .in-ch a.on{background:#1a3a6e;border-color:#1a3a6e;color:#d5e0f1}.in-ch a.on b{color:#fff}
+.ac-g+.ac-g{border-top:1px solid var(--border);margin-top:16px;padding-top:16px}.ac-g h3{font-size:14px;color:var(--text);margin:0 0 3px}.ac-g p,.ac-p{font-size:13px;line-height:1.5;color:#44546a;margin:0}
+.ac-l{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:8px;margin-top:10px}
+.ac-l a{border:1px solid var(--border);border-radius:9px;padding:9px 12px;min-height:44px;text-decoration:none;color:#44546a;font-size:12.5px;line-height:1.4;background:var(--surface)}.ac-l a:hover{border-color:var(--accent)}
+.ac-l b{color:var(--accent);font-size:14px;font-variant-numeric:tabular-nums}.ac-l span{display:block;color:var(--text);font-weight:600}
+.ac-b{display:flex;gap:8px;flex-wrap:wrap}.ac-b button{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:9px;padding:9px 14px;min-height:40px;font:600 12.5px 'DM Sans',sans-serif;cursor:pointer}
 .in-ex{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.in-ex h3{font-size:13px;color:var(--text);margin:0 0 5px}.in-ex p{font-size:13px;line-height:1.55;color:#44546a;margin:0}
 .in-du{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex-shrink:0}
 .in-bom,.in-ruim{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:9px;white-space:nowrap}
@@ -119,6 +124,8 @@ document.body.setAttribute('data-page', 'ind-' + IND_ATUAL);
     <div class="scroll">
       <nav class="in-ch" id="in-ch" aria-label="Indicadores"></nav>
       <div class="ix-cards" id="in-cards"></div>
+      <section class="ix-sec"><div class="ix-h"><div><h2>O que resolver agora</h2><p>Só os convênios em que uma ação nossa ainda muda este indicador.</p></div>
+        <div class="ac-b"><button id="ac-um">Copiar este</button><button id="ac-tds">Copiar os 10 indicadores</button></div></div><div class="ix-c" id="in-ac"></div></section>
       <section class="ix-sec"><div class="ix-h"><h2>Como funciona</h2></div><div class="ix-c in-ex" id="in-ex"></div></section>
       <section class="ix-sec"><div class="ix-h"><div><h2 id="in-lt">Convênios que contam</h2><p id="in-lsub"></p></div>
         <div class="ix-seg" id="in-f" role="group" aria-label="Quais mostrar"><button class="seg on" data-v="ruim">Puxam para baixo</button><button class="seg" data-v="">Todos</button><button class="seg" data-v="prox">Vão entrar</button></div></div>
@@ -220,6 +227,68 @@ function lista() {
   $('in-th').innerHTML = '<tr><th>' + (K === 'AP01' ? 'Convênio ou proposta' : 'Convênio') + '</th><th style="width:32%">Como conta hoje</th><th class="r">Sai da conta</th></tr>';
   $('in-tb').innerHTML = l.map(function (x) { return '<tr><td>' + link(x) + '</td><td><span class="' + (x.p > .5 ? 'in-bom' : 'in-ruim') + '" style="white-space:normal">' + esc(comoConta(x)) + '</span></td><td class="r">' + esc(x.sai) + '</td></tr>'; }).join('') || '<tr><td colspan="3">Nenhum puxa a nota para baixo.</td></tr>';
 }
+/* O QUE RESOLVER AGORA (27/12/2026, pedido do Ruan). A lista de baixo mistura
+   quem ainda tem jeito com quem só sai da conta com o tempo. Aqui entra só quem
+   depende de ação nossa. Cada grupo: [título, por quê, [{n, t}]]. */
+function acoes(k) {
+  var I = _est.instrumentos, X = _est.proximos, g = [], hj = new Date(); hj.setHours(0, 0, 0, 0);
+  var fim = function (i) { return dt(i.fim); }, tem = function (a) { return I.filter(function (i) { return i.ac.indexOf(a) !== -1; }); };
+  var add = function (t, p, l) { if (l.length) g.push([t, p, l]); };
+  var porData = function (l) { return l.slice().sort(function (a, b) { return dt(a.em) - dt(b.em); }); };
+  var ate = function (x) { return 'vence em ' + x.em; };
+  /* Contas em análise de obra parcial ou não cumprida: nos dados abertos, a
+     parcial vale 0,25 no EX-06, e a não cumprida (ou em branco) fica fora do EX-07. */
+  var CUMP = ['Conferir o cumprimento do objeto informado', 'A prestação está em análise e a obra não consta como entregue por inteiro. Se estiver errado, corrigir antes da aprovação.'];
+  var parcial = function (i) { return !!i.x.EX06 && i.x.EX06[0] === .25; }, semObjeto = function (i) { return parcial(i) || (!i.x.EX07 && fim(i) < hj); };
+  var sitObj = function (i) { return { n: i.n, t: parcial(i) ? 'consta como obra parcial' : 'consta como não cumprido ou em branco' }; };
+  if (k === 'AP01') add('Acompanhar a análise', 'Responder rápido ao que o ministério pedir. Se for rejeitada, pesa por 5 anos.', X.AP01.map(function (x) { return { n: x.n, t: x.t, url: x.url }; }));
+  if (k === 'EX01') {
+    add('Mandar foto pelo app Fiscalização', 'Estão em vigor, já contam e não têm foto. Começar por quem vence primeiro.', tem('foto').sort(function (a, b) { return fim(a) - fim(b); }).map(function (i) { return { n: i.n, t: 'vence em ' + i.fim }; }));
+    add('Mandar foto antes de entrar na conta', 'Completam 6 meses de licitação aceita na data ao lado. Sem foto, entram contando contra.', porData(X.EX01).map(function (x) { return { n: x.n, t: 'entra em ' + x.em }; }));
+    add('Conferir se a foto foi reconhecida', 'O cadastro do convênio já indica foto, mas o indicador ainda conta como sem foto.', I.filter(function (i) { return i.x.EX01 && !i.x.EX01[1] && i.ac.indexOf('foto') === -1 && fim(i) >= hj && /Em execu/.test(i.sit); }).map(function (i) { return { n: i.n, t: 'vence em ' + i.fim }; }));
+  }
+  if (k === 'EX03') add('Retirar a cláusula suspensiva', 'Cada dia aberta piora a média, até o máximo de 730 dias. Começar por quem está há mais tempo.', I.filter(function (i) { return i.susp && i.x.EX03 && i.x.EX03[0] < 730; }).sort(function (a, b) { return b.x.EX03[0] - a.x.EX03[0]; }).map(function (i) { return { n: i.n, t: i.x.EX03[0] + ' dias em suspensiva' }; }));
+  if (k === 'EX04') add('Terminar no prazo, sem pedir aditivo', 'Acabam em até um ano e ainda não têm aditivo de prazo. Terminando assim, contam a favor.', porData(X.EX04.filter(function (x) { return x.ok; })).map(function (x) { return { n: x.n, t: ate(x) }; }));
+  if (k === 'EX05') {
+    add('Terminar sem novo aditivo', 'Acabam em até um ano com no máximo 1 aditivo.', porData(X.EX05.filter(function (x) { return x.ok; })).map(function (x) { return { n: x.n, t: x.t + ', ' + ate(x) }; }));
+    add('Se precisar mexer, juntar tudo num aditivo só', 'Acabam em até um ano e já têm 2 ou mais. Cada aditivo novo ainda piora a média.', porData(X.EX05.filter(function (x) { return !x.ok; })).map(function (x) { return { n: x.n, t: x.t + ', ' + ate(x) }; }));
+  }
+  if (k === 'EX06' || k === 'EX07') {
+    if (k === 'EX06') add(CUMP[0], CUMP[1], tem('contas').filter(semObjeto).map(sitObj));
+    if (k === 'EX06') add('Entregar a obra inteira, sem passar do valor previsto', 'Acabam em até um ano. Entram na conta quando a prestação de contas for enviada.', porData(X.EX04).map(function (x) { return { n: x.n, t: ate(x) }; }));
+    else {
+      add('Terminar na data original', 'Acabam em até um ano sem aditivo de prazo. Assim valem nota cheia.', porData(X.EX04.filter(function (x) { return x.ok; })).map(function (x) { return { n: x.n, t: ate(x) }; }));
+      add('Não esticar mais o prazo', 'Já passaram do prazo original. Cada dia a mais reduz a nota deles.', porData(X.EX04.filter(function (x) { return !x.ok; })).map(function (x) { return { n: x.n, t: ate(x) }; }));
+    }
+  }
+  if (k === 'PC01' || k === 'PC02') {
+    var c = tem('contas').filter(function (i) { return k === 'PC01' || !semObjeto(i); }), sit = function (i) { return { n: i.n, t: i.sit }; }, comp = function (i) { return /Complementa/.test(i.sit); };
+    add('Responder a complementação', 'A análise voltou e espera resposta do IDEPI.', c.filter(comp).map(sit));
+    add('Acompanhar a análise e responder rápido', k === 'PC01' ? 'Ainda podem ser aprovadas sem ressalva.' : 'Contam a favor se forem aprovadas com a obra inteira.', c.filter(function (i) { return !comp(i); }).map(sit));
+    if (k === 'PC02') add(CUMP[0], CUMP[1], tem('contas').filter(semObjeto).map(sitObj));
+  }
+  return g;
+}
+var SEM_ACAO = { AP01: 'Nenhuma proposta em análise nos dados de hoje. O cuidado é com as próximas.',
+  EX02: 'Nenhum convênio atual melhora este indicador. Retirar a suspensiva não muda, porque vale como ele foi assinado. Só melhora com convênio novo assinado sem suspensiva.' };
+function semAcao(k) { return SEM_ACAO[k] || 'Nenhum convênio depende de ação nossa neste indicador hoje.'; }
+function textoAcoes(ks) {
+  return '*IDTRU-DL do IDEPI: o que resolver*\nDados de ' + _est.data + ks.map(function (k) {
+    var g = acoes(k);
+    return '\n\n*' + IN[k].n + ' (' + cod(k) + ')*' + (g.length ? g.map(function (x) { return '\n' + x[0] + ':\n' + x[2].map(function (i) { return '• ' + i.n + ', ' + i.t; }).join('\n'); }).join('\n') : '\n' + semAcao(k));
+  }).join('');
+}
+function resolver() {
+  var g = acoes(K);
+  $('in-ac').innerHTML = g.map(function (x) {
+    return '<div class="ac-g"><h3>' + x[0] + ' (' + x[2].length + ')</h3><p>' + x[1] + '</p><div class="ac-l">' + x[2].map(function (i) {
+      var h = _obj[i.n] || !i.url ? 'execucao.html?num=' + encodeURIComponent(i.n) : /^https:\/\/[a-z.]*transferegov\.sistema\.gov\.br\//.test(i.url) ? i.url : '#';
+      return '<a href="' + esc(h) + '"' + (_obj[i.n] ? ' title="' + esc(_obj[i.n]) + '"' : '') + '><b>' + esc(i.n) + '</b><span>' + esc(i.t) + '</span>' + esc((_obj[i.n] || '').slice(0, 90)) + ((_obj[i.n] || '').length > 90 ? ' (continua)' : '') + '</a>'; }).join('') + '</div></div>'; }).join('') ||
+    '<p class="ac-p">' + semAcao(K) + '</p>';
+}
+$('ac-um').onclick = function () { if (_est) IDEPI.copiar(textoAcoes([K]), 'Copiado. É só colar no WhatsApp.'); };
+$('ac-tds').onclick = function () { if (_est) IDEPI.copiar(textoAcoes(_ord), 'Copiado. É só colar no WhatsApp.'); };
+
 function ranking() {
   var l = grupo(_g), m = l.find(eu), p = pos(l), ant = null, n = 0;
   $('in-rsub').textContent = (_g === 'PI' ? 'Piauí' : 'Brasil, 100 convênios ou mais') + ': ' + p + 'º de ' + l.length + '.';
@@ -260,8 +329,8 @@ IDEPI.dados.idtru().then(function (d) {
     '<div class="ix-card"><span>Ainda pode render</span><strong>' + br(10 - v, 2) + '</strong><span>pontos na nota geral, se chegasse ao máximo.</span></div>' +
     '<div class="ix-card"><span>Entre os grandes (100 ou mais)</span><strong>' + pos(g) + 'º de ' + g.length + '</strong><span>O 1º tem ' + br(pts(g[0].x[P]), 2) + '.</span></div>' +
     '<div class="ix-card"><span>No Piauí</span><strong>' + pos(pi) + 'º de ' + pi.length + '</strong><span>' + fr + ' hoje.</span></div>';
-  lista(); ranking(); IDEPI.esconderOverlay();
-  IDEPI.dados.carregar().then(function (j) { (j.convenios || []).forEach(function (x) { _obj[String(x.numero).split('/')[0]] = x.objeto || ''; }); lista(); }).catch(function () {});
+  lista(); resolver(); ranking(); IDEPI.esconderOverlay();
+  IDEPI.dados.carregar().then(function (j) { (j.convenios || []).forEach(function (x) { _obj[String(x.numero).split('/')[0]] = x.objeto || ''; }); lista(); resolver(); }).catch(function () {});
 }).catch(function (e) { IDEPI.esconderOverlay(); $('in-sub').textContent = 'Não foi possível carregar: ' + (e && e.message || e); });
 });
 </script>

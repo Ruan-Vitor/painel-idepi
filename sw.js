@@ -334,7 +334,9 @@
 /* v73 - 27/12/2026 - Relacao de Pagamentos: resumo do mes e resumo a pagar
                  prontos para o WhatsApp, com escolha do que entra. */
 /* v74 - 27/12/2026 - Resumo a pagar: marcar ou desmarcar cada medicao. */
-const VERSAO = 'idepi-v74';
+/* v75 - 27/12/2026 - Menu inteiro no celular: o teto de 640px cortava os
+                 ultimos itens. No computador, rola quando nao cabe. */
+const VERSAO = 'idepi-v75';
 const CACHE_SHELL = VERSAO + '-shell';
 const CACHE_PAGS  = VERSAO + '-paginas';
 

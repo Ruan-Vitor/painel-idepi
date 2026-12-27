@@ -934,7 +934,7 @@ function exportarPagamentos() {
    pessoa desmarca é citado no fim do texto, a não ser que ela tire.
    Valores BRUTOS: o líquido do mês corrente costuma estar em branco na
    planilha, e um total de líquido sairia menor do que o real. */
-function ehReajuste(p) { return /reajust/.test(IDEPI.norm(p.medicao || '')); }
+function ehReajuste(p) { return /reaj/.test(IDEPI.norm(p.medicao || '')); }
 
 /** Junta as linhas da mesma obra: 10 reajustes viram uma linha só. */
 function juntarObras(l) {
@@ -980,9 +980,15 @@ function resumoPagos(atras) {
 function resumoAPagar() {
   var fila = _pagamentos.filter(function (p) { return p.situacao === 'aguardando'; }), fora = {};
   var grupos = MOTIVOS.map(function (m) {
-    return { id: m[0], nome: m[1], o: juntarObras(fila.filter(function (p) { return motivoDe(p) === m[0]; })) };
+    /* Uma caixa por medição, com as da mesma obra juntas. No texto elas
+       continuam somadas em uma linha só. */
+    var o = [];
+    juntarObras(fila.filter(function (p) { return motivoDe(p) === m[0]; })).forEach(function (x) {
+      x.l.forEach(function (p) { o.push(juntarObras([p])[0]); });
+    });
+    return { id: m[0], nome: m[1], o: o };
   }).filter(function (g) { return g.o.length; });
-  grupos.forEach(function (g) { g.o.forEach(function (o) { o.id = g.id + '|' + o.k; }); });
+  grupos.forEach(function (g) { g.o.forEach(function (o, i) { o.id = g.id + '|' + i; }); });
   var todas = [].concat.apply([], grupos.map(function (g) { return g.o; }));
   var val = function (l) { return l.reduce(function (s, o) { return s + o.v; }, 0); };
   var qtd = function (l) { return l.reduce(function (s, o) { return s + o.l.length; }, 0); };
@@ -1014,7 +1020,7 @@ function resumoAPagar() {
     var t = '*Pagamentos a efetuar*\nPosição de ' + new Date().toLocaleDateString('pt-BR') + '\nTotal bruto: *' + fmtBR(val(vai)) + '* em ' + qtdTxt(qtd(vai), 'medição', 'medições');
     grupos.forEach(function (g) {
       var l = g.o.filter(function (o) { return !fora[o.id]; });
-      if (l.length) t += '\n\n*' + g.nome + ': ' + fmtBR(val(l)) + '*\n' + l.map(linhaResumo).join('\n');
+      if (l.length) t += '\n\n*' + g.nome + ': ' + fmtBR(val(l)) + '*\n' + juntarObras(l.map(function (o) { return o.l[0]; })).map(linhaResumo).join('\n');
     });
     if (nao.length && m.querySelector('[data-op=cita]').checked) {
       var r = nao.filter(function (o) { return o.reaj; }), x = nao.filter(function (o) { return !o.reaj; }), f = [];

@@ -48875,7 +48875,7 @@
     {
       "numero": "946738",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO NA ORLA DA BARRAGEM CENTRAL EM JUREMA DO PIAUI-PI",
-      "coletado_em": "14/12/2026 09:42",
+      "coletado_em": "26/12/2026 23:51",
       "valor_global": "R$ 501.000,00",
       "valor_repasse": "R$ 481.104,00",
       "valor_contrapartida": "R$ 19.896,00",
@@ -49108,12 +49108,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS  PÚBLICAS DO MUNICÍPIO DE JUREMA/PI",
               "valor": 146630.2,
               "id_item": "14502033",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS  PÚBLICAS DO MUNICÍPIO DE JUREMA/PI",
               "repasse": 146630.2,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -49132,12 +49132,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS  PÚBLICAS DO MUNICÍPIO DE JUREMA/PI",
               "valor": 19896.0,
               "id_item": "14365983",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS  PÚBLICAS DO MUNICÍPIO DE JUREMA/PI",
               "repasse": 0.0,
-              "contrapartida": 19896.0,
-              "rendimento": 0.0
+              "contrapartida": 19896.0
             }
           ]
         },
@@ -49156,12 +49156,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS  PÚBLICAS DO MUNICÍPIO DE JUREMA/PI",
               "valor": 143228.95,
               "id_item": "14365786",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS  PÚBLICAS DO MUNICÍPIO DE JUREMA/PI",
               "repasse": 143228.95,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -49180,12 +49180,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS  PÚBLICAS DO MUNICÍPIO DE JUREMA/PI",
               "valor": 58774.77,
               "id_item": "14271380",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS  PÚBLICAS DO MUNICÍPIO DE JUREMA/PI",
               "repasse": 58774.77,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -49198,7 +49198,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 43523.24,
+      "saldo_rendimentos": 44215.51,
       "repasse_desembolsado": {
         "previsto": 481104.0,
         "desembolsado": 481104.0,
@@ -55958,7 +55958,7 @@
       "aio": null
     }
   ],
-  "exec_atualizado_em": "21/12/2026 10:20",
+  "exec_atualizado_em": "26/12/2026 23:52",
   "historico_repasses": {
     "969555": {
       "objeto": "Construção e equipagem da Casa da Mulher Brasileira no Município de Parnaiba-PI",

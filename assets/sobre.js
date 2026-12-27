@@ -280,6 +280,7 @@
       cards: [
         ['Pago', 'medição com data de pagamento.'],
         ['Aguardando', 'medição com valor e sem data: está na fila e entra na previsão do mês.'],
+        ['Resumo do mês e Resumo a pagar', 'texto pronto para o WhatsApp. No de a pagar dá para desmarcar o que não deve ir, como os reajustes.'],
         ['Empresa', 'grafias diferentes da mesma empresa são juntadas; o balão da empresa mostra quais.']
       ],
       numeros: function () {

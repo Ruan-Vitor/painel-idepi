@@ -1194,7 +1194,8 @@
     }, 2200);
   }
 
-  function copiar(texto) {
+  function copiar(texto, aviso) {
+    aviso = aviso || texto + ' copiado!';
     if (!texto || texto === '—') return;
     /* O caminho clássico PRIMEIRO (01/10/2026): responde na hora, dentro do
        clique. A API moderna pode ficar pendurada esperando permissão, sem
@@ -1210,9 +1211,9 @@
     var foi = false;
     try { foi = document.execCommand('copy'); } catch (e) { foi = false; }
     document.body.removeChild(el);
-    if (foi) { toast(texto + ' copiado!'); return; }
+    if (foi) { toast(aviso); return; }
     if (navigator.clipboard && navigator.clipboard.writeText)
-      navigator.clipboard.writeText(texto).then(function () { toast(texto + ' copiado!'); }, function () {});
+      navigator.clipboard.writeText(texto).then(function () { toast(aviso); }, function () {});
   }
 
   /* ── EXPORTAÇÃO ────────────────────────────────────────────────────────── */

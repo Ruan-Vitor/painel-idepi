@@ -218,6 +218,23 @@
  .pv-tb thead{display:none}.pv-tb tr{display:block;padding:11px 14px;border-top:1px solid var(--border)}
  .pv-tb td{display:block;border:0;padding:1px 0}.pv-tb .r{text-align:left}.pv-tb td[data-l]:not(:empty)::before{content:attr(data-l) ": ";color:#5b6b80;font-size:12px}
  .pv-tb .fila td:first-child{box-shadow:none}.pv-tb tr.fila{box-shadow:inset 3px 0 0 #f97316}}
+
+/* ── RESUMO PARA ENVIAR (27/12/2026) ── */
+.rz-bts{display:flex;gap:8px;flex-wrap:wrap}
+.rz-bt{border:1px solid var(--accent);background:var(--surface);color:var(--accent);border-radius:9px;padding:9px 14px;min-height:40px;font:600 12.5px 'DM Sans',sans-serif;cursor:pointer}
+.rz-bt:hover{background:var(--accent);color:#fff}
+.rz-g{border:1px solid var(--border);border-radius:10px;margin-top:10px;overflow:hidden}
+.rz-l{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 12px;min-height:44px;cursor:pointer;font-size:13px;color:var(--text);line-height:1.35}
+.rz-l+.rz-l{border-top:1px solid var(--border)}
+.rz-l input{width:18px;height:18px;margin:0;accent-color:var(--accent)}
+.rz-l small{display:block;color:#5b6b80;font-size:12px}.rz-l b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.rz-l.cab{background:var(--surface2);font-weight:700}
+.rz-op{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px}.rz-op label{display:flex;align-items:center;gap:8px;min-height:40px;font-size:13px;color:var(--text);cursor:pointer}
+.rz-op input{width:18px;height:18px;margin:0;accent-color:var(--accent)}
+.rz-tt{font:700 12.5px 'DM Sans',sans-serif;color:#44546a;margin:16px 0 6px}
+.rz-tx{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:12px 14px;font:13px/1.5 'DM Sans',sans-serif;color:var(--text);margin:0}
+.rz-pe{position:sticky;bottom:-16px;background:var(--surface);padding:12px 0 14px;margin:12px 0 -16px;display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid var(--border);font-size:13px}
+.rz-cp{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:11px 18px;min-height:44px;font:700 13px 'DM Sans',sans-serif;cursor:pointer}.rz-cp:disabled{opacity:.5;cursor:default}
 </style>
 </head>
 
@@ -256,9 +273,13 @@
         <div class="pg-title">Relação de Pagamentos</div>
         <div class="pg-sub">Qual medição foi paga, em que processo SEI ela tramitou e quanto saiu · controle do setor</div>
       </div>
-      <button class="btn-excel" id="btnExcelPag" onclick="exportarPagamentos()">
-        <i class="fa-solid fa-file-excel"></i> Exportar
-      </button>
+      <div class="rz-bts">
+        <button class="rz-bt" onclick="resumoPagos(0)">Resumo do mês</button>
+        <button class="rz-bt" onclick="resumoAPagar()">Resumo a pagar</button>
+        <button class="btn-excel" id="btnExcelPag" onclick="exportarPagamentos()">
+          <i class="fa-solid fa-file-excel"></i> Exportar
+        </button>
+      </div>
     </div>
 
     <div class="scroll">
@@ -904,6 +925,114 @@ function exportarPagamentos() {
     XLSX.utils.book_append_sheet(wb, wsM, 'Por mês');
     XLSX.writeFile(wb, 'IDEPI_Relacao_Pagamentos_' + IDEPI.carimboData() + '.xlsx');
   });
+}
+
+/* ── RESUMO PARA ENVIAR ─────────────────────────────────────────────────────
+   Dois textos prontos para o WhatsApp: o que foi pago no mês (ou no anterior)
+   e o que ainda falta pagar. Sai da relação inteira, sem os filtros da
+   página, para ninguém mandar um total pela metade sem perceber. O que a
+   pessoa desmarca é citado no fim do texto, a não ser que ela tire.
+   Valores BRUTOS: o líquido do mês corrente costuma estar em branco na
+   planilha, e um total de líquido sairia menor do que o real. */
+function ehReajuste(p) { return /reajust/.test(IDEPI.norm(p.medicao || '')); }
+
+/** Junta as linhas da mesma obra: 10 reajustes viram uma linha só. */
+function juntarObras(l) {
+  var g = {}, ordem = [];
+  l.forEach(function (p) {
+    var k = [p.numero, chaveEmp(p), ehReajuste(p) ? 'r' : 'm'].join('|');
+    if (!g[k]) { g[k] = { k: k, numero: p.numero, obra: p.obra || '', empresa: p.empresa || '', reaj: ehReajuste(p), l: [], v: 0 }; ordem.push(g[k]); }
+    g[k].l.push(p); g[k].v += p.bruto || 0;
+  });
+  ordem.forEach(function (o) {
+    o.oque = o.l.length === 1 ? (o.l[0].medicao || 'medição sem número') : o.l.length + (o.reaj ? ' reajustes' : ' medições');
+  });
+  return ordem.sort(function (a, b) { return b.v - a.v; });
+}
+function linhaResumo(o) {
+  return '• ' + o.numero + ' ' + o.obra.trim() + ' (' + o.empresa.trim() + '), ' + o.oque.trim() + ': ' + fmtBR(o.v);
+}
+function abrirResumo(titulo, corpo) {
+  return IDEPI.abrirModal(titulo, corpo + '<div class="rz-tt">Como vai sair no WhatsApp</div><pre class="rz-tx" id="rzTx"></pre>' +
+    '<div class="rz-pe"><span id="rzTot"></span><button class="rz-cp" id="rzCp">Copiar texto</button></div>');
+}
+function porTexto(texto, total) {
+  IDEPI.$('rzTx').textContent = texto;
+  IDEPI.setTxt('rzTot', total);
+  IDEPI.$('rzCp').onclick = function () { IDEPI.copiar(texto, 'Copiado. É só colar no WhatsApp.'); };
+}
+
+function resumoPagos(atras) {
+  var d = new Date(); d.setDate(1); d.setMonth(d.getMonth() - atras);
+  var ym = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+  var nome = function (n) { var x = new Date(); x.setDate(1); x.setMonth(x.getMonth() - n); return x.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' }); };
+  /* O mês é o da DATA do pagamento, como no resto da página. */
+  var l = _pagamentos.filter(function (p) { return p.situacao === 'pago' && p.ym === ym; });
+  abrirResumo('Pagamentos do mês', '<div class="pv-seg" role="group" aria-label="Mês">' + [0, 1].map(function (n) {
+    return '<button class="' + (n === atras ? 'on' : '') + '" aria-pressed="' + (n === atras) + '" onclick="resumoPagos(' + n + ')">' + nome(n) + '</button>';
+  }).join('') + '</div>');
+  if (!l.length) { porTexto('Nenhum pagamento em ' + nome(atras) + ' na relação.', ''); IDEPI.$('rzCp').disabled = true; return; }
+  var tot = fmtBR(soma(l, 'bruto')), q = qtdTxt(l.length, 'pagamento', 'pagamentos');
+  porTexto('*Pagamentos de ' + nome(atras) + '*\n' + (atras ? '' : 'Até ' + new Date().toLocaleDateString('pt-BR') + '\n') +
+    'Total bruto: *' + tot + '* em ' + q + '\n\n' + juntarObras(l).map(linhaResumo).join('\n'), q + ', ' + tot);
+}
+
+function resumoAPagar() {
+  var fila = _pagamentos.filter(function (p) { return p.situacao === 'aguardando'; }), fora = {};
+  var grupos = MOTIVOS.map(function (m) {
+    return { id: m[0], nome: m[1], o: juntarObras(fila.filter(function (p) { return motivoDe(p) === m[0]; })) };
+  }).filter(function (g) { return g.o.length; });
+  grupos.forEach(function (g) { g.o.forEach(function (o) { o.id = g.id + '|' + o.k; }); });
+  var todas = [].concat.apply([], grupos.map(function (g) { return g.o; }));
+  var val = function (l) { return l.reduce(function (s, o) { return s + o.v; }, 0); };
+  var qtd = function (l) { return l.reduce(function (s, o) { return s + o.l.length; }, 0); };
+
+  var m = abrirResumo('Pagamentos a efetuar',
+    '<div style="font-size:13px;color:#44546a">Desmarque o que não deve ir no texto.</div><div class="rz-op">' +
+    '<label><input type="checkbox" data-op="reaj" checked>Incluir reajustes</label>' +
+    '<label><input type="checkbox" data-op="cita" checked>Citar no fim o que ficou de fora</label></div>' +
+    grupos.map(function (g) {
+      return '<div class="rz-g"><label class="rz-l cab"><input type="checkbox" data-g="' + g.id + '" checked><span>' + g.nome + '</span><b>' + fmtBR(val(g.o)) + '</b></label>' +
+        g.o.map(function (o) {
+          return '<label class="rz-l"><input type="checkbox" data-o="' + IDEPI.esc(o.id) + '" checked><span>' + IDEPI.esc(o.numero + ' ' + o.obra) +
+            '<small>' + IDEPI.esc(o.empresa + ', ' + o.oque) + '</small></span><b>' + fmtBR(o.v) + '</b></label>';
+        }).join('') + '</div>';
+    }).join(''));
+
+  function atualizar() {
+    m.querySelectorAll('[data-o]').forEach(function (c) { c.checked = !fora[c.dataset.o]; });
+    var marcar = function (c, l) {
+      var n = l.filter(function (o) { return !fora[o.id]; }).length;
+      c.checked = n > 0; c.indeterminate = n > 0 && n < l.length; c.disabled = !l.length;
+    };
+    grupos.forEach(function (g) { marcar(m.querySelector('[data-g="' + g.id + '"]'), g.o); });
+    marcar(m.querySelector('[data-op=reaj]'), todas.filter(function (o) { return o.reaj; }));
+
+    var vai = todas.filter(function (o) { return !fora[o.id]; }), nao = todas.filter(function (o) { return fora[o.id]; });
+    IDEPI.$('rzCp').disabled = !vai.length;
+    if (!vai.length) { porTexto('Marque pelo menos um item.', ''); return; }
+    var t = '*Pagamentos a efetuar*\nPosição de ' + new Date().toLocaleDateString('pt-BR') + '\nTotal bruto: *' + fmtBR(val(vai)) + '* em ' + qtdTxt(qtd(vai), 'medição', 'medições');
+    grupos.forEach(function (g) {
+      var l = g.o.filter(function (o) { return !fora[o.id]; });
+      if (l.length) t += '\n\n*' + g.nome + ': ' + fmtBR(val(l)) + '*\n' + l.map(linhaResumo).join('\n');
+    });
+    if (nao.length && m.querySelector('[data-op=cita]').checked) {
+      var r = nao.filter(function (o) { return o.reaj; }), x = nao.filter(function (o) { return !o.reaj; }), f = [];
+      if (r.length) f.push(qtdTxt(qtd(r), 'reajuste', 'reajustes') + ' (' + fmtBR(val(r)) + ')');
+      if (x.length) f.push(qtdTxt(qtd(x), 'medição', 'medições') + ' (' + fmtBR(val(x)) + ')');
+      t += '\n\nFora desta relação: ' + f.join(' e ') + '.';
+    }
+    porTexto(t, qtdTxt(qtd(vai), 'medição', 'medições') + ', ' + fmtBR(val(vai)));
+  }
+  m.addEventListener('change', function (e) {
+    var d = e.target.dataset, l = [];
+    if (d.o) l = todas.filter(function (o) { return o.id === d.o; });
+    if (d.g) l = todas.filter(function (o) { return o.id.indexOf(d.g + '|') === 0; });
+    if (d.op === 'reaj') l = todas.filter(function (o) { return o.reaj; });
+    l.forEach(function (o) { if (e.target.checked) delete fora[o.id]; else fora[o.id] = 1; });
+    atualizar();
+  });
+  atualizar();
 }
 
 IDEPI.dados.pagamentos()

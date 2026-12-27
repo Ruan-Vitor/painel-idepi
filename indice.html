@@ -205,7 +205,7 @@ function indicadores() {
     var ou = g.filter(function (x) { return !eu(x) && x.x[i] != null; }).map(function (x) { return IX[k][2] ? 1 - x.x[i] : x.x[i]; });
     return { k: k, v: v, falta: (1 - v) * 10, med: ou.reduce(function (a, b) { return a + b; }, 0) / (ou.length || 1) };
   }).sort(function (a, b) { return b.falta - a.falta; }).map(function (x) {
-    return '<div class="ix-ind"><div><b>' + IX[x.k][0] + '</b><small>' + IX[x.k][1] + ' (' + x.k.replace('0', '-0') + ')</small></div>' +
+    return '<div class="ix-ind"><div><a href="indicador.html?i=' + x.k + '" style="color:var(--accent);font-weight:700">' + IX[x.k][0] + '</a><small>' + IX[x.k][1] + ' (' + x.k.replace('0', '-0') + ')</small></div>' +
       '<div class="ix-tr" title="Tem ' + br(x.v * 10) + ' de 10 pontos"><i style="width:' + x.v * 100 + '%"></i></div>' +
       '<div class="r"><b>' + br(x.v * 10, 1) + '</b><small>de 10</small></div><div class="r">' + br(x.med * 10, 1) + '<small>média grandes</small></div></div>';
   }).join('');

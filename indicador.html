@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<!-- IDEPI · Indicadores do IDTRU-DL, v20261227 -->
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Indicador IDTRU-DL · IDEPI</title>
+<meta name="description" content="Nota do IDEPI no IDTRU-DL, posição no Piauí e no Brasil e o que fazer para subir.">
+<meta name="theme-color" content="#0b1527">
+
+<!-- ── APP INSTALÁVEL (PWA) ────────────────────────────────────────────── -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png?v=2">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="IDEPI">
+
+<!-- ── FONTES E ÍCONES ─────────────────────────────────────────────────── -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- ── CASCA COMPARTILHADA ─────────────────────────────────────────────── -->
+<link rel="stylesheet" href="assets/app.css">
+
+<style>
+.ix-sec{background:var(--surface);border:1px solid var(--border);border-radius:12px;flex-shrink:0}
+.ix-h{padding:14px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ix-h h2{font-size:14px;font-weight:700;color:var(--text);margin:0}
+.ix-h p{font-size:12px;color:#5b6b80;margin:3px 0 0;line-height:1.45}
+.ix-c{padding:16px 20px}
+.ix-cards{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:12px;flex-shrink:0}
+.ix-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.ix-card span{display:block;font-size:12px;color:#5b6b80;line-height:1.4}
+.ix-card strong{display:block;font-family:'Sora',sans-serif;font-size:28px;font-weight:800;color:var(--text);line-height:1.15;margin:3px 0}
+.ix-card.pri{background:#1a3a6e;border-color:#1a3a6e}.ix-card.pri strong{color:#fff;font-size:38px}.ix-card.pri span{color:#d5e0f1}
+.ix-seg{display:inline-flex;border:1px solid var(--border);border-radius:9px;overflow:hidden;flex-wrap:wrap}
+.ix-seg button{border:0;background:var(--surface);padding:9px 13px;font:600 12px 'DM Sans',sans-serif;color:#44546a;cursor:pointer;min-height:38px}
+.ix-seg button+button{border-left:1px solid var(--border)}
+.ix-seg button.on{background:var(--accent);color:#fff}
+.ix-seg button:focus-visible,.ix-tb tr:focus-visible{outline:2px solid #3b82f6;outline-offset:-2px}
+.ix-fil{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ix-fil input[type=search]{padding:9px 12px;border:1px solid var(--border);border-radius:9px;font:13px 'DM Sans',sans-serif;min-width:200px;min-height:38px}
+.ix-tw{overflow:auto;max-height:520px}
+.ix-tb{width:100%;border-collapse:collapse;font-size:13px}
+.ix-tb th{position:sticky;top:0;background:var(--surface2);text-align:left;font-size:11.5px;font-weight:700;color:#5b6b80;padding:9px 12px;white-space:nowrap;z-index:1}
+.ix-tb td{padding:9px 12px;border-top:1px solid var(--border);color:var(--text);vertical-align:top}
+.ix-tb .r{text-align:right;font-variant-numeric:tabular-nums}
+.ix-tb a{color:var(--accent);font-weight:700;text-decoration:none}.ix-tb a:hover{text-decoration:underline}.ix-tb tr.eu td{background:#e8f0fc;font-weight:700}
+.ix-ind{display:grid;grid-template-columns:minmax(190px,1.3fr) minmax(120px,2fr) 70px 110px;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--border);font-size:13px}
+.ix-ind:first-child{border-top:0}
+.ix-ind small{display:block;color:#5b6b80;font-size:12px;margin-top:2px;line-height:1.4}
+.ix-tr{height:10px;background:#e6ecf5;border-radius:5px;overflow:hidden}.ix-tr i{display:block;height:100%;background:#2a78d6;border-radius:0 4px 4px 0}
+.ix-ind .r{text-align:right;font-variant-numeric:tabular-nums}
+.ix-sim{display:grid;grid-template-columns:1fr 230px;gap:26px;align-items:center}
+.ix-sim label{display:block;font-size:13px;color:var(--text);margin-bottom:15px}.ix-sim label b{float:right;font-variant-numeric:tabular-nums}
+.ix-sim input{width:100%;height:28px;accent-color:#1a3a6e}
+.ix-res{text-align:center}.ix-res strong{display:block;font:800 40px 'Sora',sans-serif;color:var(--text)}.ix-res span{font-size:12.5px;color:#5b6b80;line-height:1.5}
+.ix-tag{display:inline-block;font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:9px;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;margin:0 4px 4px 0;white-space:nowrap}
+.ix-svg{width:100%;height:auto;display:block}.ix-svg text{font:12px 'DM Sans',sans-serif;fill:#5b6b80}
+.ix-svg .p{fill:transparent;cursor:pointer}.ix-svg .p:hover+circle,.ix-svg .p:focus+circle{r:6}
+.ix-tip{min-height:20px;font-size:12.5px;color:var(--text);font-weight:600}
+@media(max-width:900px){.ix-cards{grid-template-columns:1fr 1fr}.ix-sim{grid-template-columns:1fr}
+ .ix-ind{grid-template-columns:1fr 70px 92px}.ix-ind .ix-tr{grid-column:1/-1;grid-row:2}}
+@media(max-width:560px){.ix-c,.ix-h{padding:13px 14px}.ix-seg{width:100%}.ix-seg button{flex:1}.ix-fil,.ix-fil input[type=search]{width:100%}
+ .ix-tb .opc{display:none}.ix-tb td,.ix-tb th{padding:9px 7px}}
+.in-ch{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;flex-shrink:0}
+.in-ch a{flex:0 0 auto;border:1px solid var(--border);background:var(--surface);border-radius:10px;padding:8px 13px;text-decoration:none;color:#44546a;font-size:12.5px;line-height:1.35}
+.in-ch a b{display:block;font-size:15px;color:var(--text);font-variant-numeric:tabular-nums}
+.in-ch a.on{background:#1a3a6e;border-color:#1a3a6e;color:#d5e0f1}.in-ch a.on b{color:#fff}
+.in-ex{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.in-ex h3{font-size:13px;color:var(--text);margin:0 0 5px}.in-ex p{font-size:13px;line-height:1.55;color:#44546a;margin:0}
+.in-du{display:grid;grid-template-columns:1fr 1fr;gap:14px;flex-shrink:0}
+.in-bom,.in-ruim{display:inline-block;font-size:12px;font-weight:600;padding:3px 9px;border-radius:9px;white-space:nowrap}
+.in-bom{background:#f0fdf4;color:#166534;border:1px solid #86efac}.in-ruim{background:#fef2f2;color:#991b1b;border:1px solid #fca5a5}
+@media(max-width:900px){.in-ex,.in-du{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body data-page="indice">
+<script>
+/* Uma página só para os indicadores: indicador.html?i=EX02. O menu marca o item
+   certo porque o data-page é trocado antes de o nav.js rodar. */
+var IND_ATUAL = ((location.search.match(/[?&]i=([A-Z]{2}\d\d)/) || [])[1]) || 'EX02';
+document.body.setAttribute('data-page', 'ind-' + IND_ATUAL);
+</script>
+
+<!-- HEADER -->
+<div class="hd">
+  <div class="hd-left">
+    <div class="hd-logo">
+      <div class="hd-logo-icon"><i class="fa-solid fa-chart-simple"></i></div>
+      <div>
+        <div class="hd-title">IDEPI</div>
+        <div class="hd-sub">Convênios Federais</div>
+      </div>
+    </div>
+    <div class="hd-sep"></div>
+    <div class="hd-pill"><i class="fa-solid fa-circle"></i> <span id="ix-pill">Indicador</span></div>
+  </div>
+  <div class="hd-right">
+    <div class="hd-stat"><strong id="hs-tot">—</strong><span>Nota IDEPI</span></div>
+    <div class="hd-div"></div>
+    <div class="hd-ts" id="hd-ts">—</div>
+  </div>
+</div>
+
+<!-- BODY -->
+<div class="body">
+  <nav class="sidebar" id="mainSidebar"></nav>
+  <div class="content">
+    <div class="pg-head-topo" style="padding:18px 27px 12px">
+      <div class="pg-title" id="in-tit">Indicador</div>
+      <div class="pg-sub" id="in-sub">Carregando</div>
+    </div>
+    <div class="scroll">
+      <nav class="in-ch" id="in-ch" aria-label="Indicadores"></nav>
+      <div class="ix-cards" id="in-cards"></div>
+      <section class="ix-sec"><div class="ix-h"><h2>Como funciona</h2></div><div class="ix-c in-ex" id="in-ex"></div></section>
+      <section class="ix-sec"><div class="ix-h"><div><h2 id="in-lt">Convênios que contam</h2><p id="in-lsub"></p></div>
+        <div class="ix-seg" id="in-f" role="group" aria-label="Quais mostrar"><button class="seg on" data-v="ruim">Puxam para baixo</button><button class="seg" data-v="">Todos</button><button class="seg" data-v="prox">Vão entrar</button></div></div>
+        <div class="ix-c"><div class="ix-tw"><table class="ix-tb"><thead id="in-th"></thead><tbody id="in-tb"></tbody></table></div></div></section>
+      <div class="in-du">
+        <section class="ix-sec"><div class="ix-h"><div><h2>Ranking neste indicador</h2><p id="in-rsub"></p></div>
+          <div class="ix-seg" id="in-g" role="group" aria-label="Grupo"><button class="seg on" data-v="100">100 ou mais</button><button class="seg" data-v="PI">Piauí</button></div></div>
+          <div class="ix-c"><div class="ix-tw" style="max-height:400px"><table class="ix-tb"><thead><tr><th class="r">Pos.</th><th>Órgão</th><th>UF</th><th class="r">Pontos</th></tr></thead><tbody id="in-rk"></tbody></table></div></div></section>
+        <section class="ix-sec"><div class="ix-h"><div><h2>Mês a mês</h2><p>Pontos do IDEPI neste indicador, de 0 a 10.</p></div></div><div class="ix-c"><div class="ix-tip" id="in-tip" aria-live="polite"></div><div id="in-svg"></div></div></section>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ SDK do Firebase (login + banco) ══════════════════════════════════ -->
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
+<script src="assets/firebase-config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/auth.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/nav.js"></script>
+<script src="assets/notificacoes.js"></script>
+<script src="assets/sobre.js"></script>
+<script src="assets/uso.js"></script>
+<script src="assets/filtros.js"></script>
+
+<script>
+/* INDICADORES DO IDTRU-DL (27/12/2026). Fonte: painel/idtru (publicar_idtru.py).
+   Regras do Manual Metodológico v2.0, conferidas com o painel de set, nov e dez/2026.
+   Pontos, ranking e histórico são oficiais; a lista de convênios é do microdado. */
+var IN = {
+  AP01: { n: 'Propostas aprovadas', inv: 0, u: 'propostas', c: '{a} de {b} propostas aprovadas',
+    q: 'Toda proposta que o ministério analisou nos últimos 5 anos, aprovada ou rejeitada.', b: 'Aprovada soma, rejeitada pesa por 5 anos.', f: 'Corrigir a proposta antes de enviar. Depois da rejeição não dá para tirar da conta.' },
+  EX01: { n: 'Fotos pelo app', inv: 0, u: 'convênios', c: '{a} de {b} convênios com foto',
+    q: 'Convênio em vigor com 6 meses ou mais desde o aceite da licitação, e os que terminaram nos últimos 5 anos.', b: 'Ter foto enviada pelo app Fiscalização nos últimos 5 anos.', f: 'Mandar a foto logo depois do aceite da licitação. O acompanhamento de quem falta está em FiscalGov.' },
+  EX02: { n: 'Assinado sem suspensiva', inv: 1, u: 'convênios', c: '{a} de {b} assinados com suspensiva',
+    q: 'Todo convênio assinado nos últimos 5 anos, inclusive cancelado.', b: 'Assinar já com projeto, terreno e licença prontos, sem cláusula suspensiva.', f: 'Só melhora com convênio novo sem suspensiva. Quem já foi assinado com ela conta contra até sair da janela, mesmo depois de retirada.' },
+  EX03: { n: 'Tempo em suspensiva', inv: 1, u: 'convênios', c: 'Média de {m} dias em suspensiva',
+    q: 'Convênio assinado com suspensiva nos últimos 5 anos. Cancelado sai.', b: 'Poucos dias entre a assinatura e a retirada. O máximo que conta é 730.', f: 'Retirar as que estão abertas. Cada dia piora a média até chegar em 730. Retirar para a contagem, mas não apaga os dias que passaram.' },
+  EX04: { n: 'Terminou no prazo original', inv: 0, u: 'convênios', c: '{a} de {b} sem aditivo de prazo',
+    q: 'Convênio que terminou a vigência nos últimos 5 anos e já está em prestação de contas.', b: 'Não ter nenhum aditivo de prazo. Prorrogação de ofício não conta.', f: 'Pedir prazo realista na assinatura. Para quem ainda não tem aditivo, terminar no prazo dá ponto cheio.' },
+  EX05: { n: 'Poucos aditivos', inv: 1, u: 'convênios', c: 'Média de {m} aditivos por convênio',
+    q: 'Convênio que terminou a vigência nos últimos 5 anos e já está em prestação de contas.', b: 'Quanto menos aditivos, de qualquer tipo, melhor. Com média 4 a nota zera.', f: 'Juntar as mudanças num aditivo só.' },
+  EX06: { n: 'Custo dentro do previsto', inv: 0, u: 'convênios', c: 'Nota média de {b} convênios',
+    q: 'Convênio com o cumprimento do objeto preenchido e que gastou algum valor.', b: 'Obra inteira gastando menos que o previsto vale 1. Igual vale 0,75. Mais vale 0,5. Obra parcial vale 0,25.', f: 'Concluir a obra inteira dentro do valor. Entra na conta quando a prestação de contas é enviada.' },
+  EX07: { n: 'Prazo executado', inv: 0, u: 'convênios', c: 'Nota média de {b} convênios',
+    q: 'Convênio com o cumprimento do objeto preenchido. Quem não cumpriu o objeto fica fora.', b: 'O prazo real ficar perto do original.', f: 'Evitar esticar o prazo. Cada dia a mais reduz a nota daquele convênio.' },
+  PC01: { n: 'Contas sem ressalva', inv: 0, u: 'convênios', c: '{a} de {b} contas sem ressalva',
+    q: 'Prestação de contas finalizada nos últimos 5 anos.', b: 'Ser aprovada sem nenhuma ressalva.', f: 'Enviar a prestação completa e responder rápido ao que a Caixa ou o ministério pedir.' },
+  PC02: { n: 'Contas aprovadas e obra inteira', inv: 0, u: 'convênios', c: '{a} de {b} aprovadas com a obra inteira',
+    q: 'Prestação de contas finalizada nos últimos 5 anos.', b: 'Conta aprovada, com ou sem ressalva, e o objeto cumprido por inteiro.', f: 'Entregar o objeto completo. Obra parcial conta contra.' } };
+var K = IN[IND_ATUAL] ? IND_ATUAL : 'EX02', D = IN[K], P, _org, _est, _ord, _obj = {}, _url = {}, _f = 'ruim', _g = '100';
+var $ = IDEPI.$, esc = IDEPI.esc;
+function br(n, c) { return Number(n).toLocaleString('pt-BR', { minimumFractionDigits: c == null ? 1 : c, maximumFractionDigits: c == null ? 1 : c }); }
+function pts(v, k) { return v == null ? null : 10 * (IN[k || K].inv ? 1 - v : v); }
+function cod(k) { return k.slice(0, 2) + '-' + k.slice(2); }
+function eu(x) { return x.o.indexOf('IDEPI') !== -1; }
+function nome(o) { return /IDEPI/.test(o) ? 'IDEPI' : o.toLowerCase().replace(/(^|[\s(\-])(\S)/g, function (m, a, b) { return a + b.toUpperCase(); }).replace(/\b(D[aeo]s?|E|Em)\b/g, function (m) { return m.toLowerCase(); }); }
+function grupo(g) { return _org.filter(function (x) { return (g === 'PI' ? x.u === 'PI' : x.i >= 100) && x.x[P] != null; }).sort(function (a, b) { return pts(b.x[P]) - pts(a.x[P]); }); }
+/* Empate divide a mesma posição: em suspensiva há vários com zero. */
+function pos(l) { var m = pts(l.find(eu).x[P]); return l.filter(function (x) { return pts(x.x[P]) > m + 1e-9; }).length + 1; }
+function mesTxt(ym) { return ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'][+ym.slice(5) - 1] + ' de ' + ym.slice(0, 4); }
+function dt(s) { return IDEPI.parseDateBR(s) || new Date(9999, 0, 1); }
+
+function comoConta(x) {
+  var v = x.v;
+  if (K === 'EX03') return IDEPI.fmtNum ? v + ' dias' + (x.susp ? ', ainda aberta' : '') : v + ' dias';
+  if (K === 'EX05') return v + (v === 1 ? ' aditivo' : ' aditivos');
+  if (K === 'EX06') return { '1': 'Gastou menos que o previsto', '0.75': 'Gastou o previsto', '0.5': 'Gastou mais que o previsto', '0.25': 'Obra parcial', '0': 'Não cumpriu o objeto' }[String(v)] || v;
+  if (K === 'EX07') return v >= .999 ? 'Dentro do prazo original' : 'Levou ' + br(1 / v, 1) + ' vezes o prazo original';
+  return { aprovada: 'Aprovada', REJEITADA: 'Rejeitada', 'com foto': 'Com foto', 'SEM FOTO': 'Sem foto', 'COM SUSPENSIVA': 'Com suspensiva', 'sem suspensiva': 'Sem suspensiva', 'no prazo': 'Sem aditivo de prazo', 'TA DE VIGENCIA': 'Teve aditivo de prazo', 'sem ressalva': 'Sem ressalva', 'NAO APROVADA SEM RESSALVA': 'Com ressalva, rejeitada ou concluída sem aprovação', 'aprovada e integral': 'Aprovada, obra inteira', NAO: 'Obra parcial ou conta não aprovada' }[v] || v;
+}
+function itens() {
+  if (K === 'AP01') return _est.propostas.map(function (p) { return { n: p.n, c: p.c, v: p.v, p: p.v === 'aprovada' ? 1 : 0, sai: p.sai, url: p.url }; });
+  return _est.instrumentos.filter(function (i) { return i.x[K]; }).map(function (i) { return { n: i.n, c: true, v: i.x[K][0], p: i.x[K][1], sai: i.x[K][2], susp: i.susp, url: i.url }; });
+}
+function link(x) {
+  var u = x.url || (_url[x.n] || '');
+  if (_obj[x.n] || !u && !/^Proposta/.test(x.n)) return '<a href="execucao.html?num=' + encodeURIComponent(x.n) + '">' + esc(x.n) + '</a>' + (_obj[x.n] ? '<small style="display:block;color:#5b6b80;font-size:12px;line-height:1.4">' + esc(_obj[x.n]) + '</small>' : '');
+  return /^https:\/\/[a-z.]*transferegov\.sistema\.gov\.br\//.test(u) ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(x.n) + '</a><small style="display:block;color:#5b6b80;font-size:12px">Ver no Transferegov</small>' : esc(x.n);
+}
+function lista() {
+  if (_f === 'prox') {
+    var q = _est.proximos[K] || [], temData = q.some(function (x) { return x.em; });
+    q = q.slice().sort(function (a, b) { return dt(a.em) - dt(b.em); });
+    $('in-lsub').textContent = q.length ? 'Ainda não contam. ' + ({ EX01: 'Completam 6 meses de licitação aceita na data ao lado.', EX04: 'A vigência acaba em até um ano.', EX05: 'A vigência acaba em até um ano.' }[K] || 'Entram quando a análise terminar.') : '';
+    $('in-th').innerHTML = '<tr><th>Convênio</th><th style="width:40%">Situação</th>' + (temData ? '<th class="r">Data</th>' : '') + '</tr>';
+    $('in-tb').innerHTML = q.map(function (x) { return '<tr><td>' + link(x) + '</td><td>' + (x.ok == null ? esc(x.t) : '<span class="' + (x.ok ? 'in-bom' : 'in-ruim') + '" style="white-space:normal">' + esc(x.t) + '</span>') + '</td>' + (temData ? '<td class="r">' + esc(x.em || '') + '</td>' : '') + '</tr>'; }).join('') ||
+      '<tr><td colspan="3">Ninguém previsto para entrar com os dados de hoje.' + ({ EX02: ' Só entra convênio novo, na assinatura.', EX03: ' Só entra convênio novo assinado com suspensiva.', EX06: ' Entra quando o IDEPI envia a prestação de contas.', EX07: ' Entra quando o IDEPI envia a prestação de contas.' }[K] || '') + '</td></tr>';
+    return;
+  }
+  var t = itens(), l = t.filter(function (x) { return !_f || x.p <= .5; });
+  l.sort(function (a, b) { return a.p - b.p || dt(a.sai) - dt(b.sai); });
+  var r = t.filter(function (x) { return x.p <= .5; }).length;
+  $('in-lsub').textContent = r + ' de ' + t.length + ' ' + D.u + ' puxam a nota para baixo. "Sai da conta" é o dia em que deixa de valer.';
+  $('in-th').innerHTML = '<tr><th>' + (K === 'AP01' ? 'Convênio ou proposta' : 'Convênio') + '</th><th style="width:32%">Como conta hoje</th><th class="r">Sai da conta</th></tr>';
+  $('in-tb').innerHTML = l.map(function (x) { return '<tr><td>' + link(x) + '</td><td><span class="' + (x.p > .5 ? 'in-bom' : 'in-ruim') + '" style="white-space:normal">' + esc(comoConta(x)) + '</span></td><td class="r">' + esc(x.sai) + '</td></tr>'; }).join('') || '<tr><td colspan="3">Nenhum puxa a nota para baixo.</td></tr>';
+}
+function ranking() {
+  var l = grupo(_g), m = l.find(eu), p = pos(l), ant = null, n = 0;
+  $('in-rsub').textContent = (_g === 'PI' ? 'Piauí' : 'Brasil, 100 convênios ou mais') + ': ' + p + 'º de ' + l.length + '.';
+  $('in-rk').innerHTML = l.map(function (x, i) { var v = pts(x.x[P]); if (ant === null || v < ant - 1e-9) n = i + 1; ant = v;
+    return '<tr' + (x === m ? ' class="eu"' : '') + '><td class="r">' + n + 'º</td><td>' + esc(nome(x.o)) + '</td><td>' + x.u + '</td><td class="r">' + br(v, 2) + '</td></tr>'; }).join('');
+}
+function grafico(s) {
+  s = s.filter(function (x) { return x[P + 1] != null; }).map(function (x) { return [x[0], pts(x[P + 1])]; });
+  var W = 520, H = 250, L = 30, R = 44, T = 12, B = 28, X = function (i) { return L + i * (W - L - R) / (s.length - 1 || 1); }, Y = function (v) { return T + (10 - v) * (H - T - B) / 10; }, h = '';
+  [0, 5, 10].forEach(function (g) { h += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(g) + '" y2="' + Y(g) + '" stroke="#e3eaf5"/><text x="' + (L - 8) + '" y="' + (Y(g) + 4) + '" text-anchor="end">' + g + '</text>'; });
+  h += '<polyline fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" points="' + s.map(function (x, i) { return X(i) + ',' + Y(x[1]); }).join(' ') + '"/>';
+  s.forEach(function (x, i) { var u = i === s.length - 1;
+    if (i % Math.ceil(s.length / 5) === 0) h += '<text x="' + X(i) + '" y="' + (H - 8) + '" text-anchor="middle">' + x[0].slice(5) + '/' + x[0].slice(2, 4) + '</text>';
+    h += '<circle class="p" tabindex="0" data-i="' + i + '" cx="' + X(i) + '" cy="' + Y(x[1]) + '" r="11"/><circle cx="' + X(i) + '" cy="' + Y(x[1]) + '" r="' + (u ? 5 : 2) + '" fill="#2a78d6" stroke="#fff" stroke-width="' + (u ? 2 : 0) + '" pointer-events="none"/>'; });
+  h += '<text x="' + (X(s.length - 1) + 9) + '" y="' + (Y(s[s.length - 1][1]) + 4) + '" style="font-weight:700;fill:#1a2640">' + br(s[s.length - 1][1]) + '</text>';
+  $('in-svg').innerHTML = '<svg class="ix-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Pontos do IDEPI por mês">' + h + '</svg>';
+  var dica = function (i) { $('in-tip').textContent = mesTxt(s[i][0]) + ': ' + br(s[i][1], 2) + ' de 10'; }; dica(s.length - 1);
+  ['mouseover', 'focusin', 'click'].forEach(function (ev) { $('in-svg').addEventListener(ev, function (e) { if (e.target.dataset && e.target.dataset.i) dica(+e.target.dataset.i); }); });
+  return s;
+}
+function seg(id, fn) { $(id).addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; $(id).querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); }); fn(b.dataset.v); }); }
+seg('in-f', function (v) { _f = v; lista(); }); seg('in-g', function (v) { _g = v; ranking(); });
+
+$('in-tit').textContent = D.n + ' (' + cod(K) + ')'; $('ix-pill').textContent = cod(K); document.title = D.n + ' · IDEPI';
+$('in-ex').innerHTML = [['Quem entra na conta', D.q], ['O que é bom', D.b], ['O que fazer', D.f]].map(function (x) { return '<div><h3>' + x[0] + '</h3><p>' + x[1] + '</p></div>'; }).join('');
+IDEPI.auth.comPainel('fiscalgov', function () {
+IDEPI.dados.idtru().then(function (d) {
+  if (!d || !d.porind_json) throw new Error('os indicadores ainda não foram publicados');
+  _org = JSON.parse(d.orgaos_json); _est = JSON.parse(d.estimativa_json); _ord = d.indicadores; P = _ord.indexOf(K);
+  _est.instrumentos.forEach(function (i) { _url[i.n] = i.url; });
+  var m = _org.find(eu), v = pts(m.x[P]), g = grupo('100'), pi = grupo('PI'), c = _est.conta[K], s = grafico(JSON.parse(d.porind_json));
+  IDEPI.setTxt('hs-tot', br(m.n, 2)); IDEPI.setTxt('hd-ts', 'Atualizado: ' + d.gerado_em);
+  $('in-sub').textContent = 'Pontos e ranking oficiais de ' + mesTxt(d.mes) + '. Convênios pelos dados abertos de ' + _est.data + '.';
+  $('in-ch').innerHTML = _ord.map(function (k, i) { return '<a href="indicador.html?i=' + k + '"' + (k === K ? ' class="on" aria-current="page"' : '') + '><b>' + br(pts(m.x[i], k)) + '</b>' + IN[k].n + '</a>'; }).join('');
+  var on = $('in-ch').querySelector('.on'); $('in-ch').scrollLeft = on.offsetLeft - 60;
+  var dif = s.length > 1 ? v - s[s.length - 2][1] : 0, fr = D.c.replace('{a}', c[0]).replace('{b}', c[1]).replace('{m}', br(c[0] / c[1], K === 'EX03' ? 0 : 1));
+  $('in-cards').innerHTML = '<div class="ix-card pri"><span>Pontos do IDEPI</span><strong>' + br(v, 2) + ' de 10</strong><span>' + (Math.abs(dif) < .005 ? 'Igual ao mês anterior.' : (dif > 0 ? 'Subiu ' : 'Caiu ') + br(Math.abs(dif), 2) + ' no mês.') + '</span></div>' +
+    '<div class="ix-card"><span>Ainda pode render</span><strong>' + br(10 - v, 2) + '</strong><span>pontos na nota geral, se chegasse ao máximo.</span></div>' +
+    '<div class="ix-card"><span>Entre os grandes (100 ou mais)</span><strong>' + pos(g) + 'º de ' + g.length + '</strong><span>O 1º tem ' + br(pts(g[0].x[P]), 2) + '.</span></div>' +
+    '<div class="ix-card"><span>No Piauí</span><strong>' + pos(pi) + 'º de ' + pi.length + '</strong><span>' + fr + ' hoje.</span></div>';
+  lista(); ranking(); IDEPI.esconderOverlay();
+  IDEPI.dados.carregar().then(function (j) { (j.convenios || []).forEach(function (x) { _obj[String(x.numero).split('/')[0]] = x.objeto || ''; }); lista(); }).catch(function () {});
+}).catch(function (e) { IDEPI.esconderOverlay(); $('in-sub').textContent = 'Não foi possível carregar: ' + (e && e.message || e); });
+});
+</script>
+</body>
+</html>

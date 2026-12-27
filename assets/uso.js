@@ -9,7 +9,7 @@
   if (!IDEPI) return;
   var NOMES = { index: 'Painel Geral', vigencias: 'Vigências', instrumentos: 'Todos os Instrumentos',
     execucao: 'Execução Financeira', ingressos: 'Ingressos de Recurso', pcf: 'Prestação de Contas',
-    pagamentos: 'Relação de Pagamentos', fiscalgov: 'FiscalGov', indice: 'Índice Geral', admin: 'Usuários e Acessos' };
+    pagamentos: 'Relação de Pagamentos', fiscalgov: 'FiscalGov', indice: 'Índice Geral', 'ind-AP01': 'AP-01', 'ind-EX01': 'EX-01', 'ind-EX02': 'EX-02', 'ind-EX03': 'EX-03', 'ind-EX04': 'EX-04', 'ind-EX05': 'EX-05', 'ind-EX06': 'EX-06', 'ind-EX07': 'EX-07', 'ind-PC01': 'PC-01', 'ind-PC02': 'PC-02', admin: 'Usuários e Acessos' };
   // vale o primeiro que casar
   var TOQUES = [
     ['a[href*="sei.pi.gov.br"]', 'abrir_sei', 'Abrir no SEI'],

@@ -29,8 +29,17 @@
     { id: 'mapa',       icone: 'fa-map-location-dot',     rotulo: 'Mapa de Obras',         embreve: true },
 
     { secao: 'Desempenho IDTRU-DL' },
+    { id: 'indice', painel: 'fiscalgov', icone: 'fa-star',  rotulo: 'Índice Geral e Ranking', href: 'indice.html' },
+    { id: 'ind-AP01', painel: 'fiscalgov', icone: 'fa-thumbs-up', rotulo: 'Propostas · AP-01', href: 'indicador.html?i=AP01' },
     { id: 'fiscalgov',  icone: 'fa-camera',               rotulo: 'FiscalGov · EX-01',     href: 'fiscalgov.html' },
-    { id: 'indice', painel: 'fiscalgov', icone: 'fa-star',  rotulo: 'Índice Geral e Ranking', href: 'indice.html' }
+    { id: 'ind-EX02', painel: 'fiscalgov', icone: 'fa-lock', rotulo: 'Suspensiva · EX-02', href: 'indicador.html?i=EX02' },
+    { id: 'ind-EX03', painel: 'fiscalgov', icone: 'fa-hourglass-half', rotulo: 'Tempo em suspensiva · EX-03', href: 'indicador.html?i=EX03' },
+    { id: 'ind-EX04', painel: 'fiscalgov', icone: 'fa-calendar-check', rotulo: 'Prazo original · EX-04', href: 'indicador.html?i=EX04' },
+    { id: 'ind-EX05', painel: 'fiscalgov', icone: 'fa-file-circle-plus', rotulo: 'Aditivos · EX-05', href: 'indicador.html?i=EX05' },
+    { id: 'ind-EX06', painel: 'fiscalgov', icone: 'fa-coins', rotulo: 'Custo · EX-06', href: 'indicador.html?i=EX06' },
+    { id: 'ind-EX07', painel: 'fiscalgov', icone: 'fa-stopwatch', rotulo: 'Prazo executado · EX-07', href: 'indicador.html?i=EX07' },
+    { id: 'ind-PC01', painel: 'fiscalgov', icone: 'fa-file-circle-check', rotulo: 'Contas sem ressalva · PC-01', href: 'indicador.html?i=PC01' },
+    { id: 'ind-PC02', painel: 'fiscalgov', icone: 'fa-clipboard-check', rotulo: 'Contas e obra inteira · PC-02', href: 'indicador.html?i=PC02' }
   ];
 
   /* Itens que só aparecem para quem tem papel "admin". Ficam fora do MENU

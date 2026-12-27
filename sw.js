@@ -331,7 +331,9 @@
                  gravado com um caractere de controle (0x0C) no lugar da
                  barra invertida, e o navegador descartou as ~230 regras dali
                  para baixo (v60 a v62, das 12:45 ate agora). */
-const VERSAO = 'idepi-v72';
+/* v73 - 27/12/2026 - Relacao de Pagamentos: resumo do mes e resumo a pagar
+                 prontos para o WhatsApp, com escolha do que entra. */
+const VERSAO = 'idepi-v73';
 const CACHE_SHELL = VERSAO + '-shell';
 const CACHE_PAGS  = VERSAO + '-paginas';
 

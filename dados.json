@@ -49226,7 +49226,7 @@
     {
       "numero": "945158",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE INHUMA - PI.",
-      "coletado_em": "14/12/2026 09:43",
+      "coletado_em": "26/12/2026 23:53",
       "valor_global": "R$ 700.700,00",
       "valor_repasse": "R$ 674.903,00",
       "valor_contrapartida": "R$ 25.797,00",
@@ -49247,6 +49247,51 @@
         }
       ],
       "movimentacoes": [
+        {
+          "num": "10938681",
+          "data": "22/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 3019.09,
+          "v_liq": 3019.09,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "ISS",
+          "ndl": "9",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Incluída"
+        },
+        {
+          "num": "10938646",
+          "data": "22/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 1811.45,
+          "v_liq": 1811.45,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "IR",
+          "ndl": "9",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Incluída"
+        },
+        {
+          "num": "10929508",
+          "data": "18/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 150954.54,
+          "v_bruto": 150954.54,
+          "v_liq": 146124.0,
+          "v_retencao": 4830.54,
+          "favorecido": "BARBOSA EMPREENDIMENTOS LTDA (54.938.651/0001-56)",
+          "cnpj": "54.938.651/0001-56",
+          "tributo": "",
+          "ndl": "9",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Conciliada"
+        },
         {
           "num": "10655597",
           "data": "11/09/2026",
@@ -49415,6 +49460,30 @@
       ],
       "notas_fiscais": [
         {
+          "num": "9",
+          "data": "11/12/2026",
+          "tipo": "NOTA FISCAL",
+          "razao": "BARBOSA EMPREENDIMENTOS LTDA",
+          "v_orig": 150954.54,
+          "v_bruto": 150954.54,
+          "tributos": 4830.54,
+          "v_liq": 146124.0,
+          "status": "Ativo",
+          "id_nf": "8782433",
+          "id_item": "",
+          "origem_recurso": "Repasse",
+          "itens": [
+            {
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
+              "valor": 150954.54,
+              "id_item": "14927494",
+              "repasse": 150954.54,
+              "contrapartida": 0.0,
+              "rendimento": 0.0
+            }
+          ]
+        },
+        {
           "num": "51",
           "data": "01/09/2026",
           "tipo": "NOTA FISCAL",
@@ -49429,12 +49498,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
               "valor": 82018.53,
               "id_item": "14519477",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
               "repasse": 82018.53,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -49453,12 +49522,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
               "valor": 188083.67,
               "id_item": "14317395",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
               "repasse": 188083.67,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -49477,12 +49546,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
               "valor": 25797.0,
               "id_item": "14170950",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
               "repasse": 0.0,
-              "contrapartida": 25797.0,
-              "rendimento": 0.0
+              "contrapartida": 25797.0
             }
           ]
         },
@@ -49501,12 +49570,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
               "valor": 166791.56,
               "id_item": "14170936",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIMENTAÇÃO EM PARALELEPÍPEDO EM VIAS PUBLICAS DO MUNICÍPIO DE INHUMA - PI, CR n° 945158/2023/MCIDADES.",
               "repasse": 166791.56,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -49519,7 +49588,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 45449.26,
+      "saldo_rendimentos": 46372.09,
       "repasse_desembolsado": {
         "previsto": 674903.0,
         "desembolsado": 674903.0,
@@ -49535,7 +49604,7 @@
       "exec_fisica_sem_medicao": false,
       "exec_fisica_metas_parciais": true,
       "exec_fisica_valor_fora_obras": "R$ 55.951,02 (8.0% do global nao cobre aba obras)",
-      "exec_fisica_pct_financeiro": 62.4,
+      "exec_fisica_pct_financeiro": 83.9,
       "exec_fisica_medicao_travada": false,
       "valor_global_calculado": false,
       "aio": {
@@ -49838,7 +49907,7 @@
     {
       "numero": "946367",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE PICOS - PI.",
-      "coletado_em": "14/12/2026 09:45",
+      "coletado_em": "26/12/2026 23:55",
       "valor_global": "R$ 502.500,00",
       "valor_repasse": "R$ 477.500,00",
       "valor_contrapartida": "R$ 25.000,00",
@@ -49859,6 +49928,21 @@
         }
       ],
       "movimentacoes": [
+        {
+          "num": "10941600",
+          "data": "23/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 62065.36,
+          "v_bruto": 62065.36,
+          "v_liq": 60824.05,
+          "v_retencao": 1241.31,
+          "favorecido": "EXECUTIVA CONSTRUTORA LTDA (54.802.065/0001-80)",
+          "cnpj": "54.802.065/0001-80",
+          "tributo": "",
+          "ndl": "18",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Conciliada"
+        },
         {
           "num": "10415648",
           "data": "12/06/2026",
@@ -50012,6 +50096,30 @@
       ],
       "notas_fiscais": [
         {
+          "num": "18",
+          "data": "21/12/2026",
+          "tipo": "NOTA FISCAL",
+          "razao": "EXECUTIVA CONSTRUTORA LTDA",
+          "v_orig": 62065.36,
+          "v_bruto": 62065.36,
+          "tributos": 1241.31,
+          "v_liq": 60824.05,
+          "status": "Ativo",
+          "id_nf": "8790788",
+          "id_item": "",
+          "origem_recurso": "Repasse",
+          "itens": [
+            {
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
+              "valor": 62065.36,
+              "id_item": "14943631",
+              "repasse": 62065.36,
+              "contrapartida": 0.0,
+              "rendimento": 0.0
+            }
+          ]
+        },
+        {
           "num": "98",
           "data": "02/06/2026",
           "tipo": "NOTA FISCAL",
@@ -50026,12 +50134,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "valor": 53063.89,
               "id_item": "14202945",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "repasse": 53063.89,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -50050,12 +50158,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "valor": 7304.48,
               "id_item": "14202910",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "repasse": 0.0,
-              "contrapartida": 7304.48,
-              "rendimento": 0.0
+              "contrapartida": 7304.48
             }
           ]
         },
@@ -50074,12 +50182,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "valor": 5628.97,
               "id_item": "14102103",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "repasse": 0.0,
-              "contrapartida": 5628.97,
-              "rendimento": 0.0
+              "contrapartida": 5628.97
             }
           ]
         },
@@ -50098,12 +50206,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "valor": 88720.83,
               "id_item": "14102084",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "repasse": 88720.83,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -50122,12 +50230,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "valor": 190186.42,
               "id_item": "13849393",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "repasse": 190186.42,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -50146,12 +50254,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "valor": 12066.55,
               "id_item": "13849368",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE PAVIAMENTAÇÃO EM PARALELEPÍPADO EM VIAS PÚBLICAS NO MUNICÍPO DE PICOS/PI, CONTRATO DE REPASSE MCIDADES 946367/2023, ÁREA = 2.220,00 M²",
               "repasse": 0.0,
-              "contrapartida": 12066.55,
-              "rendimento": 0.0
+              "contrapartida": 12066.55
             }
           ]
         }
@@ -50164,7 +50272,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 42747.71,
+      "saldo_rendimentos": 43488.3,
       "repasse_desembolsado": {
         "previsto": 477500.0,
         "desembolsado": 477500.0,
@@ -50180,7 +50288,7 @@
       "exec_fisica_sem_medicao": false,
       "exec_fisica_metas_parciais": true,
       "exec_fisica_valor_fora_obras": "R$ 83.463,50 (16.6% do global nao cobre aba obras)",
-      "exec_fisica_pct_financeiro": 71.0,
+      "exec_fisica_pct_financeiro": 83.4,
       "exec_fisica_medicao_travada": false,
       "valor_global_calculado": false,
       "aio": {
@@ -50192,7 +50300,7 @@
     {
       "numero": "951016",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE PAQUETA - PI.",
-      "coletado_em": "14/12/2026 09:46",
+      "coletado_em": "26/12/2026 23:57",
       "valor_global": "R$ 520.896,00",
       "valor_repasse": "R$ 500.000,00",
       "valor_contrapartida": "R$ 20.896,00",
@@ -50455,12 +50563,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "valor": 1504.44,
               "id_item": "14149902",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "repasse": 0.0,
-              "contrapartida": 1504.44,
-              "rendimento": 0.0
+              "contrapartida": 1504.44
             }
           ]
         },
@@ -50479,12 +50587,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "valor": 25270.3,
               "id_item": "14149898",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "repasse": 25270.3,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -50503,12 +50611,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "valor": 4159.87,
               "id_item": "13848478",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "repasse": 0.0,
-              "contrapartida": 4159.87,
-              "rendimento": 0.0
+              "contrapartida": 4159.87
             }
           ]
         },
@@ -50527,12 +50635,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "valor": 69873.75,
               "id_item": "13848468",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "repasse": 69873.75,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -50551,12 +50659,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "valor": 5642.57,
               "id_item": "13848464",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "repasse": 0.0,
-              "contrapartida": 5642.57,
-              "rendimento": 0.0
+              "contrapartida": 5642.57
             }
           ]
         },
@@ -50575,12 +50683,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "valor": 94778.85,
               "id_item": "13848458",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "repasse": 94778.85,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -50599,12 +50707,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "valor": 7260.65,
               "id_item": "13682300",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "repasse": 0.0,
-              "contrapartida": 7260.65,
-              "rendimento": 0.0
+              "contrapartida": 7260.65
             }
           ]
         },
@@ -50623,12 +50731,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "valor": 121957.91,
               "id_item": "13682297",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo de Vias Públicas no Município de Paquetá do Piauí - PI.",
               "repasse": 121957.91,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -50641,7 +50749,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 45471.17,
+      "saldo_rendimentos": 46399.16,
       "repasse_desembolsado": {
         "previsto": 500000.0,
         "desembolsado": 500000.0,
@@ -51104,7 +51212,7 @@
     {
       "numero": "952006",
       "objeto": "PAVIMENTACAO EM PARALELEPIPEDO EM VIAS PUBLICAS DO MUNICIPIO DE CORRENTE - PI.",
-      "coletado_em": "14/12/2026 09:48",
+      "coletado_em": "26/12/2026 23:58",
       "valor_global": "R$ 424.993,00",
       "valor_repasse": "R$ 402.993,00",
       "valor_contrapartida": "R$ 22.000,00",
@@ -51126,6 +51234,21 @@
       ],
       "movimentacoes": [
         {
+          "num": "10909147",
+          "data": "14/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 4247.43,
+          "v_liq": 4247.43,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "ISS",
+          "ndl": "7, 6",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
           "num": "10905292",
           "data": "11/12/2026",
           "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
@@ -51138,7 +51261,7 @@
           "tributo": "",
           "ndl": "7",
           "tdl": "NOTA FISCAL",
-          "situacao": "Movimentação Financeira Concluída"
+          "situacao": "Movimentação Financeira Conciliada"
         },
         {
           "num": "10905259",
@@ -51153,7 +51276,7 @@
           "tributo": "",
           "ndl": "6",
           "tdl": "NOTA FISCAL",
-          "situacao": "Movimentação Financeira Concluída"
+          "situacao": "Movimentação Financeira Conciliada"
         },
         {
           "num": "10116206",
@@ -51232,12 +51355,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo no Município de Corrente-PI, com área total de 2.795,10 m².",
               "valor": 129613.84,
               "id_item": "14847861",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo no Município de Corrente-PI, com área total de 2.795,10 m².",
               "repasse": 129613.84,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -51256,12 +51379,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo no Município de Corrente-PI, com área total de 2.795,10 m².",
               "valor": 11966.94,
               "id_item": "14847842",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo no Município de Corrente-PI, com área total de 2.795,10 m².",
               "repasse": 0.0,
-              "contrapartida": 11966.94,
-              "rendimento": 0.0
+              "contrapartida": 11966.94
             }
           ]
         },
@@ -51280,12 +51403,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo no Município de Corrente-PI, com área total de 2.795,10 m².",
               "valor": 8623.59,
               "id_item": "13739569",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo no Município de Corrente-PI, com área total de 2.795,10 m².",
               "repasse": 0.0,
-              "contrapartida": 8623.59,
-              "rendimento": 0.0
+              "contrapartida": 8623.59
             }
           ]
         },
@@ -51304,12 +51427,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo no Município de Corrente-PI, com área total de 2.795,10 m².",
               "valor": 147292.93,
               "id_item": "13739513",
+              "rendimento": 0.0,
+              "desc": "Execução dos Serviços de Pavimentação em Paralelepípedo no Município de Corrente-PI, com área total de 2.795,10 m².",
               "repasse": 147292.93,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -51322,7 +51445,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 185346.76,
+      "saldo_rendimentos": 48766.48,
       "repasse_desembolsado": {
         "previsto": 402993.0,
         "desembolsado": 402993.0,
@@ -51350,7 +51473,7 @@
     {
       "numero": "967173",
       "objeto": "IMPLANTACAO DE SISTEMAS DE ABASTECIMENTO DE AGUA NA ZONA RURAL DO MUNICIPIO DE ESPERANTINA-PI.",
-      "coletado_em": "14/12/2026 09:49",
+      "coletado_em": "27/12/2026 00:00",
       "valor_global": "R$ 3.237.371,00",
       "valor_repasse": "R$ 3.237.371,00",
       "valor_contrapartida": "R$ 0,00",
@@ -51404,7 +51527,7 @@
     {
       "numero": "967182",
       "objeto": "IMPLANTACAO DE SISTEMAS DE ABASTECIMENTO DE AGUA NA ZONA RURAL DO MUNICIPIO DE LAGOA DO SITIO-PI.",
-      "coletado_em": "14/12/2026 09:51",
+      "coletado_em": "27/12/2026 00:02",
       "valor_global": "R$ 675.294,81",
       "valor_repasse": "R$ 587.232,90",
       "valor_contrapartida": "R$ 88.061,91",
@@ -51671,12 +51794,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "valor": 5016.6,
               "id_item": "14445363",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "repasse": 5016.6,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -51695,12 +51818,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "valor": 216325.05,
               "id_item": "14052949",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "repasse": 216325.05,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -51719,12 +51842,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "valor": 67470.5,
               "id_item": "13993435",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "repasse": 0.0,
-              "contrapartida": 67470.5,
-              "rendimento": 0.0
+              "contrapartida": 67470.5
             }
           ]
         },
@@ -51743,12 +51866,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "valor": 46805.52,
               "id_item": "13993323",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "repasse": 46805.52,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -51767,12 +51890,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "valor": 20591.41,
               "id_item": "13901130",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "repasse": 0.0,
-              "contrapartida": 20591.41,
-              "rendimento": 0.0
+              "contrapartida": 20591.41
             }
           ]
         },
@@ -51791,12 +51914,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "valor": 137311.95,
               "id_item": "13901117",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE IMPLANTAÇÃO DE SISTEMAS DE ABASTECIMENTO DE ÁGUA NA ZONA RURAL DO MUNICÍPIO DE LAGOA DO SITIO-PI",
               "repasse": 137311.95,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -51809,7 +51932,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 84026.25,
+      "saldo_rendimentos": 85071.78,
       "repasse_desembolsado": {
         "previsto": 587232.9,
         "desembolsado": 587232.9,
@@ -51837,7 +51960,7 @@
     {
       "numero": "945303",
       "objeto": "Construcao de um Campo Society no Municipio de Lagoa Alegre-PI.",
-      "coletado_em": "14/12/2026 09:52",
+      "coletado_em": "27/12/2026 00:03",
       "valor_global": "R$ 425.900,01",
       "valor_repasse": "R$ 382.000,00",
       "valor_contrapartida": "R$ 43.900,01",
@@ -51965,12 +52088,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇO DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE LAGOA ALEGRE-PI",
               "valor": 43900.0,
               "id_item": "14881130",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇO DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE LAGOA ALEGRE-PI",
               "repasse": 0.0,
-              "contrapartida": 43900.0,
-              "rendimento": 0.0
+              "contrapartida": 43900.0
             }
           ]
         },
@@ -51989,12 +52112,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇO DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE LAGOA ALEGRE-PI",
               "valor": 1805.91,
               "id_item": "14881092",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇO DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE LAGOA ALEGRE-PI",
               "repasse": 1805.91,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -52007,7 +52130,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 24383.78,
+      "saldo_rendimentos": 24163.5,
       "repasse_desembolsado": {
         "previsto": 382000.0,
         "desembolsado": 382000.0,
@@ -52035,7 +52158,7 @@
     {
       "numero": "945299",
       "objeto": "Construcao de um Campo Society no Municipio de Pedro II-PI.",
-      "coletado_em": "14/12/2026 09:54",
+      "coletado_em": "27/12/2026 00:05",
       "valor_global": "R$ 416.700,00",
       "valor_repasse": "R$ 382.000,00",
       "valor_contrapartida": "R$ 34.700,00",
@@ -52167,12 +52290,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE PEDRO II-PI",
               "valor": 34700.0,
               "id_item": "14763458",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE PEDRO II-PI",
               "repasse": 0.0,
-              "contrapartida": 34700.0,
-              "rendimento": 0.0
+              "contrapartida": 34700.0
             }
           ]
         },
@@ -52191,12 +52314,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE PEDRO II-PI",
               "valor": 41366.07,
               "id_item": "14763455",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE UM CAMPO SOCIETY NO  MUNICÍPIO DE PEDRO II-PI",
               "repasse": 41366.07,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -52209,7 +52332,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 21329.02,
+      "saldo_rendimentos": 22752.81,
       "repasse_desembolsado": {
         "previsto": 382000.0,
         "desembolsado": 382000.0,
@@ -52558,7 +52681,7 @@
     {
       "numero": "969555",
       "objeto": "Construcao e equipagem da Casa da Mulher Brasileira no Municipio de Parnaiba-PI.",
-      "coletado_em": "14/12/2026 09:56",
+      "coletado_em": "27/12/2026 00:06",
       "valor_global": "R$ 9.510.000,00",
       "valor_repasse": "R$ 9.500.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -52579,6 +52702,51 @@
         }
       ],
       "movimentacoes": [
+        {
+          "num": "10928365",
+          "data": "18/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 20502.77,
+          "v_liq": 20502.77,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "ISS",
+          "ndl": "583",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
+          "num": "10928362",
+          "data": "18/12/2026",
+          "tipo": "PAGAMENTO DE TRIBUTOS",
+          "v_orig": null,
+          "v_bruto": 8201.11,
+          "v_liq": 8201.11,
+          "v_retencao": 0.0,
+          "favorecido": "",
+          "cnpj": "",
+          "tributo": "IR",
+          "ndl": "583",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Concluída"
+        },
+        {
+          "num": "10914246",
+          "data": "16/12/2026",
+          "tipo": "PAGAMENTO A FAVORECIDO COM OBTV",
+          "v_orig": 683425.9,
+          "v_bruto": 683425.9,
+          "v_liq": 654722.02,
+          "v_retencao": 28703.88,
+          "favorecido": "CAP ENGENHARIA LTDA (19.451.961/0001-40)",
+          "cnpj": "19.451.961/0001-40",
+          "tributo": "",
+          "ndl": "583",
+          "tdl": "NOTA FISCAL",
+          "situacao": "Movimentação Financeira Conciliada"
+        },
         {
           "num": "10862055",
           "data": "01/12/2026",
@@ -53137,6 +53305,30 @@
       ],
       "notas_fiscais": [
         {
+          "num": "583",
+          "data": "11/12/2026",
+          "tipo": "NOTA FISCAL",
+          "razao": "CAP ENGENHARIA LTDA",
+          "v_orig": 683425.9,
+          "v_bruto": 683425.9,
+          "tributos": 28703.88,
+          "v_liq": 654722.02,
+          "status": "Ativo",
+          "id_nf": "8766879",
+          "id_item": "",
+          "origem_recurso": "Repasse",
+          "itens": [
+            {
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
+              "valor": 683425.9,
+              "id_item": "14898161",
+              "repasse": 683425.9,
+              "contrapartida": 0.0,
+              "rendimento": 0.0
+            }
+          ]
+        },
+        {
           "num": "579",
           "data": "13/11/2026",
           "tipo": "NOTA FISCAL",
@@ -53151,12 +53343,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 202067.65,
               "id_item": "14781937",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 202067.65,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53175,12 +53367,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 201398.69,
               "id_item": "14727309",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 201398.69,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53199,12 +53391,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 247957.18,
               "id_item": "14608455",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 247957.18,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53223,12 +53415,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 249236.09,
               "id_item": "14508152",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 249236.09,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53247,12 +53439,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 552964.45,
               "id_item": "14394134",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 552964.45,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53271,12 +53463,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 174959.52,
               "id_item": "14285196",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 174959.52,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53295,12 +53487,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 180255.66,
               "id_item": "14245337",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 180255.66,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53319,12 +53511,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 94920.45,
               "id_item": "14245316",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 94920.45,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53343,12 +53535,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 640247.46,
               "id_item": "14245295",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 640247.46,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53367,12 +53559,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 78826.25,
               "id_item": "13939220",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 78826.25,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -53391,12 +53583,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 7928.49,
               "id_item": "13920791",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 0.0,
-              "contrapartida": 7928.49,
-              "rendimento": 0.0
+              "contrapartida": 7928.49
             }
           ]
         },
@@ -53415,12 +53607,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 2071.51,
               "id_item": "13920737",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 0.0,
-              "contrapartida": 2071.51,
-              "rendimento": 0.0
+              "contrapartida": 2071.51
             }
           ]
         },
@@ -53439,12 +53631,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "valor": 396173.75,
               "id_item": "13920742",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO E EQUIPAGEM DA CASA DA MULHER BRASILEIRA DO MUNICÍPIO DE PARNAÍBA - PI.",
               "repasse": 396173.75,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -53457,11 +53649,11 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 138423.15,
+      "saldo_rendimentos": 151363.44,
       "repasse_desembolsado": {
         "previsto": 9500000.0,
-        "desembolsado": 6378500.0,
-        "a_desembolsar": 3121500.0
+        "desembolsado": 6582000.0,
+        "a_desembolsar": 2918000.0
       },
       "_id_convenio": "1157728",
       "_id_proposta": "2025171",
@@ -53473,7 +53665,7 @@
       "exec_fisica_sem_medicao": false,
       "exec_fisica_metas_parciais": false,
       "exec_fisica_valor_fora_obras": "",
-      "exec_fisica_pct_financeiro": 31.9,
+      "exec_fisica_pct_financeiro": 39.0,
       "exec_fisica_medicao_travada": false,
       "valor_global_calculado": false,
       "aio": {
@@ -53485,7 +53677,7 @@
     {
       "numero": "973618",
       "objeto": "Implantacao da 1a Etapa do Sistema Adutor da regiao da Serra da Capivara.",
-      "coletado_em": "14/12/2026 09:57",
+      "coletado_em": "27/12/2026 00:08",
       "valor_global": "R$ 249.724.680,59",
       "valor_repasse": "R$ 249.564.680,59",
       "valor_contrapartida": "R$ 160.000,00",
@@ -53520,7 +53712,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 37336.12,
+      "saldo_rendimentos": 38112.35,
       "repasse_desembolsado": null,
       "_id_convenio": "1167026",
       "_id_proposta": "2039861",
@@ -53540,7 +53732,7 @@
     {
       "numero": "965789",
       "objeto": "ELABORACAO DE ESTUDOS E PROJETOS PARA CONSTRUCAO DA BARRAGEM DE CASTELO NO MUNICIPIO DE JUAZEIRO DO PIAUI- PI",
-      "coletado_em": "14/12/2026 09:59",
+      "coletado_em": "27/12/2026 00:09",
       "valor_global": "R$ 21.250.000,00",
       "valor_repasse": "R$ 21.240.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -53578,15 +53770,15 @@
         }
       ],
       "notas_fiscais": [],
-      "exec_fisica_pct": 0,
-      "exec_fisica_str": "0%",
-      "exec_fisica_valor_realizado": "",
+      "exec_fisica_pct": 1.53,
+      "exec_fisica_str": "1,53%",
+      "exec_fisica_valor_realizado": "R$ 281.627,85",
       "exec_fisica_valor_total": "R$ 18.396.303,69",
       "ateste_convenente": false,
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 9668.14,
+      "saldo_rendimentos": 13679.03,
       "repasse_desembolsado": {
         "previsto": 21240000.0,
         "desembolsado": 1000000.0,
@@ -53614,7 +53806,7 @@
     {
       "numero": "992850",
       "objeto": "IMPLANTACAO DE SISTEMA DE ABASTECIMENTO DE AGUA NA ZONA RURAL DO MUNICIPIO DE BELEM DO PIAUI - PI",
-      "coletado_em": "14/12/2026 10:01",
+      "coletado_em": "27/12/2026 00:11",
       "valor_global": "R$ 4.880.521,26",
       "valor_repasse": "R$ 4.880.521,26",
       "valor_contrapartida": "R$ 0,00",
@@ -53633,7 +53825,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 10628.22,
+      "saldo_rendimentos": 11629.91,
       "repasse_desembolsado": {
         "previsto": 4880521.26,
         "desembolsado": 244026.0,
@@ -53657,7 +53849,7 @@
     {
       "numero": "992940",
       "objeto": "IMPLANTACAO DE SISTEMA DE ABASTECIMENTO DE AGUA NA ZONA RURAL DO MUNICIPIO DE CURRAL NOVO DO PIAUI - PI.",
-      "coletado_em": "14/12/2026 10:03",
+      "coletado_em": "27/12/2026 00:13",
       "valor_global": "R$ 3.411.319,48",
       "valor_repasse": "R$ 3.411.319,48",
       "valor_contrapartida": "R$ 0,00",
@@ -53676,7 +53868,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 6758.78,
+      "saldo_rendimentos": 7456.29,
       "repasse_desembolsado": {
         "previsto": 3411319.48,
         "desembolsado": 170565.97,
@@ -53700,7 +53892,7 @@
     {
       "numero": "980844",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE ALTOS-PI.",
-      "coletado_em": "14/12/2026 10:04",
+      "coletado_em": "27/12/2026 00:14",
       "valor_global": "R$ 484.686,62",
       "valor_repasse": "R$ 462.875,72",
       "valor_contrapartida": "R$ 21.810,90",
@@ -53746,7 +53938,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 10172.63,
+      "saldo_rendimentos": 12121.88,
       "repasse_desembolsado": {
         "previsto": 462875.72,
         "desembolsado": 462875.22,
@@ -53774,7 +53966,7 @@
     {
       "numero": "981146",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE FRANCISCO SANTOS-PI.",
-      "coletado_em": "14/12/2026 10:06",
+      "coletado_em": "27/12/2026 00:16",
       "valor_global": "R$ 400.000,00",
       "valor_repasse": "R$ 382.000,00",
       "valor_contrapartida": "R$ 18.000,00",
@@ -53809,7 +54001,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 1284.01,
+      "saldo_rendimentos": 1359.86,
       "repasse_desembolsado": null,
       "_id_convenio": "1211944",
       "_id_proposta": "2131522",
@@ -53829,7 +54021,7 @@
     {
       "numero": "983950",
       "objeto": "Execucao de obras e servicos de engenharia emestradas vicinais no Municipio de Barras - PI.",
-      "coletado_em": "14/12/2026 10:08",
+      "coletado_em": "27/12/2026 00:17",
       "valor_global": "R$ 400.000,00",
       "valor_repasse": "R$ 382.000,00",
       "valor_contrapartida": "R$ 18.000,00",
@@ -53864,7 +54056,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 1757.79,
+      "saldo_rendimentos": 1835.51,
       "repasse_desembolsado": null,
       "_id_convenio": "1218891",
       "_id_proposta": "2144089",
@@ -53884,7 +54076,7 @@
     {
       "numero": "986179",
       "objeto": "Execucao de obras e servicos de engenharia em estradas vicinais no Municipio de Sao Jose do Piaui.",
-      "coletado_em": "14/12/2026 10:09",
+      "coletado_em": "27/12/2026 00:19",
       "valor_global": "R$ 1.000.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 45.000,00",
@@ -53930,8 +54122,12 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 4180.66,
-      "repasse_desembolsado": null,
+      "saldo_rendimentos": 4374.11,
+      "repasse_desembolsado": {
+        "previsto": 955000.0,
+        "desembolsado": 0.0,
+        "a_desembolsar": 955000.0
+      },
       "_id_convenio": "1224522",
       "_id_proposta": "2140838",
       "erro": "",
@@ -53954,7 +54150,7 @@
     {
       "numero": "986155",
       "objeto": "Execucao de obras e servicos de engenharia em estradas vicinais no Municipio de Massape do Piaui.",
-      "coletado_em": "14/12/2026 10:11",
+      "coletado_em": "27/12/2026 00:21",
       "valor_global": "R$ 600.000,00",
       "valor_repasse": "R$ 573.829,90",
       "valor_contrapartida": "R$ 26.170,10",
@@ -53989,7 +54185,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 2555.65,
+      "saldo_rendimentos": 2668.64,
       "repasse_desembolsado": null,
       "_id_convenio": "1224429",
       "_id_proposta": "2140848",
@@ -54009,7 +54205,7 @@
     {
       "numero": "985797",
       "objeto": "CONSTRUCAO DE PRACAS PUBLICAS NO MUNICIPIO DE SAO RAIMUNDO NONATO/PI.",
-      "coletado_em": "14/12/2026 10:12",
+      "coletado_em": "27/12/2026 00:22",
       "valor_global": "R$ 1.216.103,00",
       "valor_repasse": "R$ 1.168.800,00",
       "valor_contrapartida": "R$ 47.303,00",
@@ -54167,12 +54363,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE DUAS PRAÇAS  PÚBLICAS NA ZONA RURAL DO MUNICÍPIO DE SÃO RAIMUNDO NONATO/PI.",
               "valor": 400059.97,
               "id_item": "14579408",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE DUAS PRAÇAS  PÚBLICAS NA ZONA RURAL DO MUNICÍPIO DE SÃO RAIMUNDO NONATO/PI.",
               "repasse": 400059.97,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -54191,12 +54387,12 @@
           "origem_recurso": "Contrapartida",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE DUAS PRAÇAS  PÚBLICAS NA ZONA RURAL DO MUNICÍPIO DE SÃO RAIMUNDO NONATO/PI.",
               "valor": 47303.0,
               "id_item": "14415112",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE DUAS PRAÇAS  PÚBLICAS NA ZONA RURAL DO MUNICÍPIO DE SÃO RAIMUNDO NONATO/PI.",
               "repasse": 0.0,
-              "contrapartida": 47303.0,
-              "rendimento": 0.0
+              "contrapartida": 47303.0
             }
           ]
         },
@@ -54215,12 +54411,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE DUAS PRAÇAS  PÚBLICAS NA ZONA RURAL DO MUNICÍPIO DE SÃO RAIMUNDO NONATO/PI.",
               "valor": 254444.73,
               "id_item": "14415079",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE DUAS PRAÇAS  PÚBLICAS NA ZONA RURAL DO MUNICÍPIO DE SÃO RAIMUNDO NONATO/PI.",
               "repasse": 254444.73,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         },
@@ -54239,12 +54435,12 @@
           "origem_recurso": "Repasse",
           "itens": [
             {
-              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE DUAS PRAÇAS  PÚBLICAS NA ZONA RURAL DO MUNICÍPIO DE SÃO RAIMUNDO NONATO/PI.",
               "valor": 195225.25,
               "id_item": "14288275",
+              "rendimento": 0.0,
+              "desc": "EXECUÇÃO DOS SERVIÇOS DE CONSTRUÇÃO DE DUAS PRAÇAS  PÚBLICAS NA ZONA RURAL DO MUNICÍPIO DE SÃO RAIMUNDO NONATO/PI.",
               "repasse": 195225.25,
-              "contrapartida": 0.0,
-              "rendimento": 0.0
+              "contrapartida": 0.0
             }
           ]
         }
@@ -54257,7 +54453,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": true,
-      "saldo_rendimentos": 45989.31,
+      "saldo_rendimentos": 47425.28,
       "repasse_desembolsado": {
         "previsto": 1168800.0,
         "desembolsado": 1168800.0,
@@ -54285,7 +54481,7 @@
     {
       "numero": "986602",
       "objeto": "Construcao e equipagem do Centro de referencia da Mulher Brasileira no Municipio de Piripiri-PI.",
-      "coletado_em": "14/12/2026 10:14",
+      "coletado_em": "27/12/2026 00:24",
       "valor_global": "R$ 2.551.020,41",
       "valor_repasse": "R$ 2.500.000,00",
       "valor_contrapartida": "R$ 51.020,41",
@@ -54320,7 +54516,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 16753.26,
+      "saldo_rendimentos": 17511.54,
       "repasse_desembolsado": {
         "previsto": 2500000.0,
         "desembolsado": 125000.0,
@@ -54344,7 +54540,7 @@
     {
       "numero": "988101",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE SAO JOSE DO PIAUI/PI",
-      "coletado_em": "14/12/2026 10:15",
+      "coletado_em": "27/12/2026 00:25",
       "valor_global": "R$ 1.333.333,33",
       "valor_repasse": "R$ 1.273.333,33",
       "valor_contrapartida": "R$ 60.000,00",
@@ -54379,7 +54575,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 4220.45,
+      "saldo_rendimentos": 4473.06,
       "repasse_desembolsado": null,
       "_id_convenio": "1228167",
       "_id_proposta": "2154206",
@@ -54399,7 +54595,7 @@
     {
       "numero": "988500",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE IPIRANGA DO PIAUI/PI",
-      "coletado_em": "14/12/2026 10:17",
+      "coletado_em": "27/12/2026 00:27",
       "valor_global": "R$ 1.333.333,33",
       "valor_repasse": "R$ 1.273.333,33",
       "valor_contrapartida": "R$ 60.000,00",
@@ -54413,16 +54609,6 @@
           "situacao": "Concluído",
           "valor": "R$ 1.299.185,58",
           "valor_repasse": "R$ 1.299.185,58",
-          "dt_inicio": "10/11/2026",
-          "dt_fim": "31/12/2027",
-          "cnpj": "36.222.989/0001-25",
-          "razao_social": "CECY CONSTRUTORA LTDA"
-        },
-        {
-          "numero_contrato": "146/2026",
-          "situacao": "Em Rascunho",
-          "valor": "R$ 1.299.185,58",
-          "valor_repasse": "R$ 0,00",
           "dt_inicio": "10/11/2026",
           "dt_fim": "31/12/2027",
           "cnpj": "36.222.989/0001-25",
@@ -54447,16 +54633,20 @@
         }
       ],
       "notas_fiscais": [],
-      "exec_fisica_pct": 0,
-      "exec_fisica_str": "0%",
-      "exec_fisica_valor_realizado": "",
+      "exec_fisica_pct": 76.44,
+      "exec_fisica_str": "76,44%",
+      "exec_fisica_valor_realizado": "R$ 993.045,97",
       "exec_fisica_valor_total": "R$ 1.299.185,58",
       "ateste_convenente": false,
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 4220.45,
-      "repasse_desembolsado": null,
+      "saldo_rendimentos": 6648.47,
+      "repasse_desembolsado": {
+        "previsto": 1273333.33,
+        "desembolsado": 1240722.23,
+        "a_desembolsar": 32611.1
+      },
       "_id_convenio": "1229265",
       "_id_proposta": "2154419",
       "erro": "",
@@ -54479,7 +54669,7 @@
     {
       "numero": "989250",
       "objeto": "Pavimentacao de estradas vicinais",
-      "coletado_em": "14/12/2026 10:19",
+      "coletado_em": "27/12/2026 00:29",
       "valor_global": "R$ 1.333.333,34",
       "valor_repasse": "R$ 1.273.333,34",
       "valor_contrapartida": "R$ 60.000,00",
@@ -54514,7 +54704,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 5733.27,
+      "saldo_rendimentos": 5991.84,
       "repasse_desembolsado": null,
       "_id_convenio": "1231074",
       "_id_proposta": "2154455",
@@ -54534,7 +54724,7 @@
     {
       "numero": "988784",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "14/12/2026 10:20",
+      "coletado_em": "27/12/2026 00:30",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54569,7 +54759,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 955.55,
+      "saldo_rendimentos": 998.64,
       "repasse_desembolsado": null,
       "_id_convenio": "1229936",
       "_id_proposta": "2156706",
@@ -54589,7 +54779,7 @@
     {
       "numero": "988634",
       "objeto": "PAVIMENTACAO DE VIAS VICINAIS NO MUNICIPIO DE BARRA DALCANTARA/PI",
-      "coletado_em": "14/12/2026 10:22",
+      "coletado_em": "27/12/2026 00:32",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54624,7 +54814,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 929.04,
+      "saldo_rendimentos": 972.03,
       "repasse_desembolsado": null,
       "_id_convenio": "1229519",
       "_id_proposta": "2156809",
@@ -54644,7 +54834,7 @@
     {
       "numero": "988972",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "14/12/2026 10:23",
+      "coletado_em": "27/12/2026 00:33",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54679,7 +54869,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 955.55,
+      "saldo_rendimentos": 998.64,
       "repasse_desembolsado": null,
       "_id_convenio": "1230293",
       "_id_proposta": "2157010",
@@ -54699,7 +54889,7 @@
     {
       "numero": "988779",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "14/12/2026 10:25",
+      "coletado_em": "27/12/2026 00:35",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54734,7 +54924,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 929.04,
+      "saldo_rendimentos": 972.03,
       "repasse_desembolsado": null,
       "_id_convenio": "1229927",
       "_id_proposta": "2157022",
@@ -54754,7 +54944,7 @@
     {
       "numero": "988901",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "14/12/2026 10:26",
+      "coletado_em": "27/12/2026 00:36",
       "valor_global": "R$ 965.000,00",
       "valor_repasse": "R$ 955.000,00",
       "valor_contrapartida": "R$ 10.000,00",
@@ -54789,7 +54979,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 934.38,
+      "saldo_rendimentos": 977.39,
       "repasse_desembolsado": null,
       "_id_convenio": "1230211",
       "_id_proposta": "2157030",
@@ -54809,7 +54999,7 @@
     {
       "numero": "998329",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS",
-      "coletado_em": "14/12/2026 10:28",
+      "coletado_em": "27/12/2026 00:38",
       "valor_global": "R$ 500.000,00",
       "valor_repasse": "R$ 477.500,00",
       "valor_contrapartida": "R$ 22.500,00",
@@ -54844,7 +55034,7 @@
       "ateste_concedente": false,
       "status_obra": "",
       "tem_medicao": false,
-      "saldo_rendimentos": 660.09,
+      "saldo_rendimentos": 751.19,
       "repasse_desembolsado": null,
       "_id_convenio": "1266541",
       "_id_proposta": "2195574",
@@ -54864,7 +55054,7 @@
     {
       "numero": "999001",
       "objeto": "CONSTRUCAO DE PEQUENAS BARRAGENS NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "14/12/2026 10:29",
+      "coletado_em": "27/12/2026 00:39",
       "valor_global": "R$ 2.865.270,00",
       "valor_repasse": "R$ 2.859.270,00",
       "valor_contrapartida": "R$ 6.000,00",
@@ -54903,7 +55093,7 @@
     {
       "numero": "999050",
       "objeto": "CONSTRUCAO DE PASSAGEM MOLHADA NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "14/12/2026 10:31",
+      "coletado_em": "27/12/2026 00:41",
       "valor_global": "R$ 1.910.180,00",
       "valor_repasse": "R$ 1.906.180,00",
       "valor_contrapartida": "R$ 4.000,00",
@@ -54942,7 +55132,7 @@
     {
       "numero": "999010",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "14/12/2026 10:32",
+      "coletado_em": "27/12/2026 00:42",
       "valor_global": "R$ 2.865.270,00",
       "valor_repasse": "R$ 2.859.270,00",
       "valor_contrapartida": "R$ 6.000,00",
@@ -54981,7 +55171,7 @@
     {
       "numero": "999021",
       "objeto": "PAVIMENTACAO DE ESTRADAS VICINAIS NO MUNICIPIO DE BELEM DO PIAUI/PI",
-      "coletado_em": "14/12/2026 10:34",
+      "coletado_em": "27/12/2026 00:44",
       "valor_global": "R$ 955.090,00",
       "valor_repasse": "R$ 953.090,00",
       "valor_contrapartida": "R$ 2.000,00",
@@ -55958,7 +56148,7 @@
       "aio": null
     }
   ],
-  "exec_atualizado_em": "26/12/2026 23:52",
+  "exec_atualizado_em": "27/12/2026 00:46",
   "historico_repasses": {
     "969555": {
       "objeto": "Construção e equipagem da Casa da Mulher Brasileira no Município de Parnaiba-PI",

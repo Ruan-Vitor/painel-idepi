@@ -100,6 +100,9 @@
     '.flt-res strong{color:#1a2640;font-weight:700}',
     '.flt-limpar{border:0;background:none;color:#1a3a6e;font:inherit;font-size:12px;font-weight:600;cursor:pointer;padding:4px 2px;text-decoration:underline;text-underline-offset:3px}',
     '@media (max-width:640px){.flt-barra{flex-wrap:nowrap;overflow-x:auto;min-width:0;max-width:100%;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.flt-barra::-webkit-scrollbar{display:none}.flt-tit span{display:none}.flt-res{margin-left:6px}}',
+    /* dentro de painel (Vigências) e solta na página (Execução) a barra encostava
+       na borda e cortava o contador à direita (23/12/2026) */
+    '.panel>.flt-barra{padding:10px 14px 0;margin-bottom:10px}.inst-bar+.flt-barra{padding:10px 24px 0;box-sizing:border-box;max-width:100%}',
     '@media print{.flt-barra{display:none!important}}'
   ].join('\n');
   function injetarEstilo() {

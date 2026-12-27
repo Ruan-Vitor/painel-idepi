@@ -603,6 +603,7 @@
 <script src="assets/nav.js"></script>
 <script src="assets/notificacoes.js"></script>
 <script src="assets/sobre.js"></script>
+<script src="assets/uso.js"></script>
 
 <script>
 /* ══════════════════════════════════════════════════════════════════════
@@ -991,6 +992,11 @@ IDEPI.dados.carregar()
   .then(function (j) {
     IDEPI.setHtml('hd-ts', IDEPI.dados.rotuloOrigem(j).replace('Atualizado ', 'Atualizado<br>'));
 
+    /* Registra o histórico ANTES de qualquer cálculo: é ele que faz
+       liberadoDe() usar o Transferegov em vez da CGU. Subiu em 23/12/2026: estava depois da
+       soma do topo, que mostrava R$ 456,4 mi aqui e R$ 442,1 mi em Vigências. */
+    IDEPI.usarHistorico(j.historico_repasses || {});
+
     var conv = j.convenios || [];
     _dadosGerais = conv;
 
@@ -1024,10 +1030,6 @@ IDEPI.dados.carregar()
     renderPropostas(j.propostas || []);
     carregarExecucao(conv);
     ajustarBuscas();
-    /* Registra o histórico ANTES de qualquer cálculo: é ele que faz
-       liberadoDe() usar o Transferegov em vez da CGU. */
-    IDEPI.usarHistorico(j.historico_repasses || {});
-
     renderRepasse(conv);
     renderContrapartida(conv);
     ajustarBuscas();

@@ -417,6 +417,7 @@ tr.drow:hover td{background:var(--surface2);cursor:pointer}
 <script src="assets/nav.js"></script>
 <script src="assets/notificacoes.js"></script>
 <script src="assets/sobre.js"></script>
+<script src="assets/uso.js"></script>
 <script src="assets/filtros.js"></script>
 
 <script>
@@ -705,7 +706,8 @@ function render() {
   } else {
     rows = [...rows].sort((a,b) => {
       const o={critico:0,vencido:1,atencao:2,alerta:3,normal:4,finalizado:5};
-      return ((o[a._st]||9)-(o[b._st]||9)) || ((a._dias??9999)-(b._dias??9999));
+      /* ?? e nao ||: critico vale 0, e 0||9 jogava os criticos para o fim (23/12/2026) */
+      return ((o[a._st]??9)-(o[b._st]??9)) || ((a._dias??9999)-(b._dias??9999));
     });
   }
 
